@@ -5876,5 +5876,215 @@
     }
    ]
   }
+ },
+ "2026-12-28": {
+  "textes": {
+   "liturgie": {
+    "nom": "Les saints Innocents",
+    "qualite": "Martyrs",
+    "classe": "IIe classe",
+    "couleur": "rouge",
+    "commemoraisons": [
+     "l’octave de la Nativité"
+    ]
+   },
+   "propre": {
+    "lecon": {
+     "reference": "Apocalypse 14, 1-5",
+     "incipit": "En ces jours-là :",
+     "latin": [
+      "In diébus illis: Vidi supra montem Sion Agnum stantem, et cum eo centum quadragínta quatuor mília, habéntes nomen eius, et nomen Patris eius scriptum in fróntibus suis. Et audívi vocem de cœlo, tamquam vocem aquárum multárum, et tamquam vocem tonítrui magni: et vocem, quam audívi, sicut citharœdórum citharizántium in cítharis suis. Et cantábant quasi cánticum novum ante sedem, et ante quátuor animália, et senióres: et nemo póterat dícere cánticum, nisi illa centum quadragínta quátuor mília, qui empti sunt de terra. Hi sunt, qui cum muliéribus non sunt coinquináti: vírgines enim sunt. Hi sequúntur Agnum, quocúmque íerit. Hi empti sunt ex homínibus primítiæ Deo, et Agno: et in ore eórum non est invéntum mendácium: sine mácula enim sunt ante thronum Dei."
+     ],
+     "francais": [
+      "Voici que l’Agneau se tenait sur la montagne de Sion, et avec lui cent quarante-quatre mille personnes, qui avaient son nom et le nom de son Père écrits sur le front. Et j’entendis un son qui venait du ciel, pareil au bruit de grandes eaux et à la voix d’un puissant tonnerre ; et le son que j’entendis ressemblait à un concert de harpistes jouant de leurs instruments. Et ils chantaient comme un cantique nouveau devant le trône, et devant les quatre animaux et les vieillards ; et nul ne pouvait apprendre ce cantique, si ce n’est les cent quarante-quatre mille qui ont été rachetés de la terre. Ce sont ceux qui ne se sont pas souillés avec des femmes, car ils sont vierges. Ce sont eux qui accompagnent l’Agneau partout où il va. Ils ont été rachetés d’entre les hommes, comme des prémices pour Dieu et pour l’Agneau ; et il ne s’est point trouvé de mensonge dans leur bouche, car ils sont irréprochables."
+     ],
+     "note": "La Crampon ouvre le verset 1 par « Je regardai encore et », que le missel remplace par « In diebus illis : Vidi » (En ces jours-là, je vis), rendu dans l’incipit. Au verset 5, le latin dit « sine macula enim sunt ante thronum Dei » (car ils sont sans tache devant le trône de Dieu)."
+    },
+    "evangile": {
+     "reference": "Matthieu 2, 13-18",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Angelus Dómini appáruit in somnis Ioseph, dicens: Surge, et áccipe Púerum et Matrem eius, et fuge in Ægýptum, et esto ibi, usque dum dicam tibi. Futúrum est enim, ut Heródes quærat Púerum ad perdéndum eum. Qui consúrgens accépit Púerum et Matrem eius nocte, et secéssit in Ægýptum: et erat ibi usque ad óbitum Heródis: ut adimplerétur quod dictum est a Dómino per Prophétam dicéntem: Ex Ægýpto vocávi Fílium meum. Tunc Heródes videns, quóniam illúsus esset a Magis, irátus est valde, et mittens occídit omnes púeros, qui erant in Béthlehem et in ómnibus fínibus eius, a bimátu et infra, secúndum tempus, quod exquisíerat a Magis. Tunc adimplétum est, quod dictum est per Ieremíam Prophetam dicéntem: Vox in Rama audíta est, plorátus et ululátus multus: Rachel plorans fílios suos, et nóluit consolári, quia non sunt."
+     ],
+     "francais": [
+      "Un ange du Seigneur apparut à Joseph pendant son sommeil, et lui dit : « Lève-toi, prends l’Enfant et sa mère, fuis en Égypte et restes-y jusqu’à ce que je t’avertisse ; car Hérode va rechercher l’Enfant pour le faire périr. » Joseph se leva, et la nuit même, prenant l’Enfant avec sa mère, il se retira en Égypte. Et il y resta jusqu’à la mort d’Hérode, afin que s’accomplît ce qu’avait dit le Seigneur par le Prophète : « J’ai rappelé mon fils d’Égypte. » Alors Hérode, voyant que les Mages s’étaient joués de lui, entra dans une grande colère, et envoya tuer tous les enfants qui étaient dans Bethléem et dans les environs, depuis l’âge de deux ans et au-dessous, d’après la date qu’il connaissait exactement par les Mages. Alors fut accompli l’oracle du prophète Jérémie disant : Une voix a été entendue dans Rama, des plaintes et des cris lamentables : Rachel pleure ses enfants ; et elle n’a pas voulu être consolée, parce qu’ils ne sont plus."
+     ],
+     "note": "La Crampon ouvre le verset 13 par « Après leur départ, voici qu’ », que le missel ne lit pas : il commence à « Angelus Domini apparuit in somnis Ioseph »."
+    }
+   },
+   "verset": {
+    "texte": "« Une voix a été entendue dans Rama, des plaintes et des cris lamentables : Rachel pleure ses enfants ; et elle n’a pas voulu être consolée, parce qu’ils ne sont plus. »",
+    "ref": "Matthieu 2, 18"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Leçon, Apocalypse 14, 1-5, et Évangile, Matthieu 2, 13-18",
+    "verif": "Textes relus : saint Thomas, Somme théologique, III, q. 66, a. 11 et 12 ; Super Matthaeum, cap. 2, lect. 4 ; Somme théologique, II-II, q. 124, a. 1, ad 1 (Corpus Thomisticum) ; messe des saints Innocents avec commémoraison de l’octave de Noël, leçons du bréviaire (saint Augustin) (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "La Leçon : lavés dans le sang de l’Agneau",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Leçon montre autour de l’Agneau ceux qui ont été « rachetés d’entre les hommes, comme des prémices ». Saint Thomas explique comment le sang versé pour le Christ tient lieu du baptême. Le baptême d’eau tire son efficacité de la passion du Christ, à laquelle il nous conforme ; mais la cause dépasse son effet : **on peut donc recevoir l’effet du sacrement en étant configuré à la passion du Christ par la souffrance endurée pour lui**, selon l’Apocalypse : « ils ont lavé leurs robes et les ont blanchies dans le sang de l’Agneau ». Saint Augustin voit même dans la passion, dit-il, ce qui supplée le baptême (III, q. 66, a. 11)."
+      ],
+      "citation": {
+       "texte": "« Outre le baptême d’eau, on peut recevoir l’effet du sacrement par la passion du Christ, en tant qu’on lui est configuré en souffrant pour le Christ. »",
+       "ref": "Somme théologique, III, q. 66, a. 11",
+       "url": "https://www.corpusthomisticum.org/sth4066.html#49975"
+      }
+     },
+     {
+      "titre": "L’Évangile : la fuite et le massacre",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Pourquoi le Seigneur fuit-il ? Saint Thomas donne trois raisons : **pour manifester son humanité**, comme sa divinité était apparue dans l’étoile ; pour nous donner l’exemple de fuir la persécution, comme il l’enseignera ; et par mystère, **car il a voulu fuir pour rappeler ceux qui fuyaient sa face à cause du péché**. Il fuit en Égypte, parce que Dieu se souvient de sa miséricorde dans sa colère. Puis la colère d’Hérode le rend cruel, et pour atteindre un seul il les tue tous. Mais saint Augustin remarque qu’**il n’aurait jamais pu leur être aussi utile par son service qu’il le fut par sa haine** : ils ont souffert comme martyrs, et confessé le Christ en mourant, bien que sans parler (Super Matthaeum, ch. 2, leçon 4)."
+      ]
+     },
+     {
+      "titre": "Ce que la Leçon et l’Évangile disent ensemble : la gloire donnée aux petits",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Comment de tout petits enfants peuvent-ils être martyrs, eux qui n’ont pas choisi ? Saint Thomas écarte l’idée d’un usage de la liberté miraculeusement hâté, que l’Écriture n’enseigne pas, et répond : **la gloire du martyre, que la volonté propre mérite chez les autres, ces petits l’ont obtenue par la grâce de Dieu**. Car le sang répandu pour le Christ tient lieu de baptême : comme chez les enfants baptisés le mérite du Christ opère pour obtenir la gloire, ainsi **chez ceux qui sont tués à cause du Christ, le mérite de son martyre opère pour leur obtenir la palme** (II-II, q. 124, a. 1, ad 1). Ils suivent l’Agneau partout où il va."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : le plus excellent des baptêmes",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La collecte dit que les Innocents ont confessé Dieu « non en parlant, mais en mourant ». Saint Thomas montre que des trois baptêmes, d’eau, de désir et de sang, **le baptême de sang est le plus excellent** : dans le baptême d’eau, la passion du Christ agit par une représentation figurée ; dans celui de désir, par l’affection ; **dans celui de sang, par l’imitation même de l’œuvre** ; et l’Esprit Saint y agit par la plus grande ferveur de l’amour, car « nul n’a plus grand amour que de donner sa vie pour ses amis » (III, q. 66, a. 12). La collecte en tire notre part : que notre vie confesse par ses mœurs la foi que notre langue proclame."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Le sang versé pour le Christ tient lieu du baptême : on est lavé dans le sang de l’Agneau.",
+    "Hérode n’aurait jamais pu leur être aussi utile par son service que par sa haine.",
+    "Ce que les autres martyrs méritent par leur volonté, les Innocents l’ont reçu par la grâce."
+   ],
+   "resolution": "Prier aujourd’hui pour les enfants à naître et les enfants persécutés, et faire mourir un défaut précis pour que ma vie confesse ce que dit ma langue.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 66, a. 11 et 12",
+     "detail": "Le baptême de sang et le baptême de désir, et le plus excellent des trois ; texte latin, Corpus Thomisticum (III, q. 66-71) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4066.html#49975"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Evangelium Matthaei, cap. 2, lect. 4",
+     "detail": "Commentaire direct de l’Évangile : la fuite en Égypte, le massacre des Innocents ; texte latin de l’édition de Turin 1951 (reportation de Pierre d’Andria), Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cma01.html#87333"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 124, a. 1, ad 1",
+     "detail": "Les Innocents ont obtenu par la grâce la gloire du martyre ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44148"
+    },
+    {
+     "label": "Missel romain de 1962, les saints Innocents (28 décembre)",
+     "detail": "IIe classe, rouge ; introït « Ex ore infantium », collecte « Deus, cuius hodierna die praeconium Innocentes Martyres non loquendo, sed moriendo confessi sunt », commémoraison de l’octave de la Nativité, communion « Vox in Rama », d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/12-28.txt"
+    },
+    {
+     "label": "Missel romain, les saints Innocents (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/12-28.txt"
+    },
+    {
+     "label": "Bréviaire romain, office des saints Innocents",
+     "detail": "Sermon de saint Augustin (leçons 4 à 6), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/12-28.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Apocalypse 14, 1-5",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Apocalypse"
+    },
+    {
+     "label": "Bible Crampon 1923, Matthieu 2, 13-18",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Matthieu"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "Les saints Innocents sont les enfants de Bethléem et des environs, âgés de deux ans et au-dessous, que le roi Hérode fit massacrer pour atteindre l’Enfant Jésus, que les Mages lui avaient annoncé. L’Église les honore comme martyrs : la collecte dit qu’ils ont confessé la gloire de Dieu « non en parlant, mais en mourant ». Au bréviaire, saint Augustin s’écrie : « Ce tyran impie n’aurait jamais pu être aussi utile à ces bienheureux enfants par son affection qu’il leur a été utile par sa haine. » Il les appelle les fleurs des martyrs, « premiers tendres bourgeons de l’Église » brûlés par le froid de la persécution, et dit que le monde, en les faisant naître à la vie éternelle, les a rendus plus heureux que leurs mères en les enfantant pour la terre. L’introït chante : « De la bouche des enfants et de ceux qui sont encore allaités, vous avez tiré une louange parfaite » ; la communion reprend la plainte de Rachel. L’Église fait aussi mémoire de l’octave de Noël."
+   }
+  },
+  "meditation": {
+   "titre": "Quatre utilités dans la naissance de Jésus-Christ",
+   "reserve": "Cette méditation ne repose pas sur une œuvre de saint Thomas : le traité <i>De humanitate Domini nostri Iesu Christi</i>, que La Moelle cite sous son nom, est publié par le Corpus Thomisticum comme l’œuvre d’un auteur inconnu ; le passage s’y lit à l’article 4. Le texte de La Moelle est donné tel quel ; le commentaire d’Ad Fontes, lui, ne s’appuie que sur des œuvres authentiques.",
+   "texte": [
+    "Un enfant nous est né pour que nous imitions sa pureté et son humilité ; pour que nous soyons touchés de son amabilité, pour que nous ayons confiance dans sa douceur bienveillante.",
+    "1° Ce petit enfant nous est né dans le sacrement de la pureté : *Il sauvera son peuple de ses péchés,* est-il dit en saint Matthieu (I, 21). Et saint Bernard : « Le voici ce Christ qui fait le nettoyage de nos péchés ; voici qu’il vient pour purifier notre misère ». Et saint Augustin : « Ô bienheureux enfant qui répare la vie de notre espèce ! Ô gracieux et agréables vagissements, qui nous font échapper aux grincements de dents et aux pleurs éternels ! Ô heureux langes qui nous débarrassent des souillures de nos péchés ! ».",
+    "2° Il nous est né en exemple d’humilité. « Apprenons de lui qu’il est doux et humble de cœur, dit saint Bernard, et que ce n’est pas sans cause que Dieu si grand s’est fait petit enfant. Ô intolérable impudence du vermisseau qui s’enfle et se gonfle quand la Majesté s’est anéantie. »",
+    "3° Il nous est né en accroissement de charité : *Je suis venu jeter le feu sur la terre,* est-il dit en saint Luc (XII, 49). « Le Dieu grand et au-dessus de toute louange s’est fait tout petit et tout aimable. Il est père, frère, maître, serviteur, récompense et exemple. Plus il s’est fait petit dans son humanité, plus il se montre grand en bonté. Et plus il montre sa bonté, plus il allume notre amour. » (Saint Bernard.)",
+    "4° Il nous est né en consolation d’espoir et de sécurité : *Approchons-nous donc avec assurance du trône de la grâce,* c’est-à-dire du Christ en qui règne la grâce, *afin d’obtenir miséricorde,* c’est-à-dire la rémission de nos péchés passés, *et de trouver grâce pour être secourus en temps opportun.* (Heb., VI, 16.) Saint Augustin s’écrie : « Ô jour très doux de la naissance du Christ ! En ce jour les infidèles eux-mêmes, sont touchés de componction, l’impie, est ému par la miséricorde, le repenti, espère le pardon, le captif, ne désespère pas de la délivrance, le blessé désire le remède ».",
+    "« En ce jour naît l’Agneau qui enlève le péché du monde. En ce jour, celui qui a la conscience pure, se réjouit plus doucement ; celui qui l’a mauvaise, craint avec plus de souci ; celui qui est bon, prie plus amoureusement ; le pécheur supplie plus dévotement ». (Saint Augustin.)",
+    "« Jour doux et très doux pour les pénitents, jour qui apporte le pardon. Je vous assure, mes petits enfants, et je suis certain, que si quelqu’un aujourd’hui se repent de tout son cœur, et s’il ne retourne pas à son vomissement de péché, que tout ce qu’il demandera il l’obtiendra. » (Saint Augustin.)",
+    "*(De l’humanité du Christ.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Un nom donné par Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Il sauvera son peuple de ses péchés » : c’est la raison du nom de Jésus. Saint Thomas montre que les noms des hommes viennent de quelque propriété : du jour de la naissance, de la parenté, d’un événement, d’une qualité. Mais **les noms imposés par Dieu signifient toujours un don gratuit fait par lui**, comme pour Abraham ou pour Pierre. Et parce qu’à l’homme Christ fut donné dès sa conception le don de grâce **que par lui tous soient sauvés**, il convenait qu’il fût appelé Jésus, c’est-à-dire Sauveur, nom que l’ange annonça non seulement à sa mère, mais aussi à Joseph, qui devait l’élever (III, q. 37, a. 2)."
+      ],
+      "citation": {
+       "texte": "« Les noms imposés divinement à quelques-uns signifient toujours quelque don gratuit que Dieu leur a fait. »",
+       "ref": "Somme théologique, III, q. 37, a. 2",
+       "url": "https://www.corpusthomisticum.org/sth4027.html#48482"
+      }
+     },
+     {
+      "titre": "Il s’est anéanti",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle rappelle que la Majesté s’est anéantie. Saint Thomas commente « il s’est anéanti » : non en déposant la nature divine, mais **en prenant la nature humaine**, comme il est descendu du ciel sans cesser d’y être. Le mot est juste : le vide s’oppose au plein ; la nature divine est pleine de toute perfection, tandis que la nature humaine est comme une tablette vierge, en attente de sa plénitude. Il a pris la forme de l’esclave, une nature semblable à la nôtre, et **toutes nos faiblesses, sauf le péché** (Super Phil., ch. 2, leçon 2)."
+      ]
+     },
+     {
+      "titre": "Le trône de la grâce",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Approchons-nous avec assurance du trône de la grâce. » Saint Thomas commente : le Christ a été tenté en tout comme nous, excepté le péché, pour pouvoir compatir ; aussi devons-nous venir à lui avec confiance. **Son trône a deux états : celui de la justice, à venir, et celui de la grâce, maintenant, quand c’est le temps de faire miséricorde.** Par sa grâce nous sommes délivrés du péché, qui rend les peuples misérables, et aidés à bien agir ; et ce secours doit venir en son temps : **le temps présent est le temps de la miséricorde** (Super Heb., ch. 4, leçon 3)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Le nom de Jésus signifie le don fait par Dieu : que tous soient sauvés par lui.",
+    "Le Fils de Dieu s’est anéanti en prenant notre nature, sans rien perdre de la sienne.",
+    "Le temps présent est celui du trône de la grâce : le temps de la miséricorde."
+   ],
+   "resolution": "Invoquer aujourd’hui le nom de Jésus à chaque tentation, et m’approcher avec confiance du sacrement de pénitence pendant ce temps de Noël.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 72-74",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif. La référence « Heb., VI, 16 » est inexacte : la citation est en Hébreux 4, 16 (le latin du traité porte « Ad Hebr. 5 »). « Dans le sacrement de la pureté » rend « in sacramentum pietatis » (dans le mystère de la piété).",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Référence imprimée par l’ouvrage : De l’humanité du Christ",
+     "detail": "Le Corpus Thomisticum publie ce traité (De humanitate Domini nostri Iesu Christi), d’après l’édition de Parme (1864), comme l’œuvre d’un auteur inconnu (« Ignotus Auctor ») ; le passage traduit se lit à l’article 4, à la suite de celui du 25 décembre (« Primo ergo puer iste natus est nobis… »).",
+     "url": "https://www.corpusthomisticum.org/xth.html#91166"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 37, a. 2",
+     "detail": "Pourquoi le Christ a reçu le nom de Jésus ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48482"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Philippenses, cap. 2, lect. 2",
+     "detail": "« Semetipsum exinanivit » ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cpl.html#87837"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Hebraeos, cap. 4, lect. 3",
+     "detail": "« Adeamus cum fiducia ad thronum gratiae » ; texte latin, Corpus Thomisticum (la page couvre Hébreux 1 à 6) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/che01.html#87943"
+    }
+   ]
+  }
  }
 }
