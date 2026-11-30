@@ -6086,5 +6086,224 @@
     }
    ]
   }
+ },
+ "2026-12-29": {
+  "textes": {
+   "liturgie": {
+    "nom": "Cinquième jour dans l’octave de la Nativité",
+    "qualite": "Jour dans l’octave",
+    "classe": "IIe classe",
+    "couleur": "blanc",
+    "commemoraisons": [
+     "saint Thomas Becket, évêque et martyr"
+    ]
+   },
+   "propre": {
+    "epitre": {
+     "reference": "Tite 3, 4-7",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Appáruit benígnitas et humánitas Salvatóris nostri Dei: non ex opéribus iustítiæ, quæ fécimus nos, sed secúndum suam misericórdiam salvos nos fecit, per lavácrum regeneratiónis et renovatiónis Spíritus Sancti, quem effúdit in nos abúnde per Iesum Christum, Salvatórem nostrum: ut, iustificáti grátia ipsíus, herédes simus secúndum spem vitæ ætérnæ: in Christo Iesu, Dómino nostro."
+     ],
+     "francais": [
+      "Lorsque Dieu notre Sauveur a fait paraître sa bonté et son amour pour les hommes, il nous a sauvés, non à cause des œuvres de justice que nous faisions, mais selon sa miséricorde, par le bain de la régénération et en nous renouvelant par le Saint-Esprit, qu’il a répandu sur nous largement par Jésus-Christ notre Sauveur, afin que, justifiés par sa grâce, nous devenions héritiers de la vie éternelle selon notre espérance, dans le Christ Jésus, notre Seigneur."
+     ],
+     "note": "La Crampon ouvre le verset 4 par « Mais », que le missel ne lit pas : il commence à « Apparuit benignitas et humanitas Salvatoris nostri Dei ». Il conclut par « in Christo Iesu, Domino nostro » (dans le Christ Jésus, notre Seigneur), traduit par Ad Fontes."
+    },
+    "evangile": {
+     "reference": "Luc 2, 15-20",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Pastóres loquebántur ad ínvicem: Transeámus usque Béthlehem, et videámus hoc verbum, quod factum est, quod Dóminus osténdit nobis. Et venérunt festinántes, et invenérunt Maríam, et Ioseph, et Infántem pósitum in præsépio. Vidéntes autem cognovérunt de verbo, quod dictum erat illis de Púero hoc. Et omnes, qui audiérunt, miráti sunt: et de his, quæ dicta erant a pastóribus ad ipsos. María autem conservábat ómnia verba hæc, cónferens in corde suo. Et revérsi sunt pastores, glorificántes et laudántes Deum in ómnibus, quæ audíerant et víderant, sicut dictum est ad illos."
+     ],
+     "francais": [
+      "Les bergers se dirent les uns aux autres : « Passons jusqu’à Bethléem, et voyons cet événement qui est arrivé, et que le Seigneur nous a fait savoir. » Ils s’y rendirent en toute hâte, et trouvèrent Marie, Joseph, et le nouveau-né couché dans la crèche. Après l’avoir vu, ils publièrent la révélation qui leur avait été faite au sujet de cet Enfant. Et tous ceux qui les entendirent furent dans l’admiration de ce que leur disaient les bergers. Or Marie conservait avec soin toutes ces choses, les méditant dans son cœur. Et les bergers s’en retournèrent, glorifiant et louant Dieu de tout ce qu’ils avaient vu et entendu, selon ce qui leur avait été annoncé."
+     ],
+     "note": "Le missel ne lit pas le début du verset 15 (« Lorsque les anges, remontant au ciel, les eurent quittés ») : il commence à « Pastores loquebantur ad invicem ». Au même verset, le latin dit « videamus hoc verbum quod factum est » (voyons cette parole qui s’est accomplie), que commentent les Pères."
+    }
+   },
+   "verset": {
+    "texte": "« Or Marie conservait avec soin toutes ces choses, les méditant dans son cœur. »",
+    "ref": "Luc 2, 19"
+   },
+   "commentaire": {
+    "mode": "direct",
+    "portee": "Épître, Tite 3, 4-7, et Évangile, Luc 2, 15-20",
+    "verif": "Textes relus : saint Thomas, Super Epistolam ad Titum, cap. 3, lect. 1 ; Catena aurea in Lucam, cap. 2, lect. 5 (saint Bède, saint Ambroise, Origène, un auteur grec) ; Somme théologique, III, q. 36, a. 6 ; Expositio super Isaiam, cap. 9 (Corpus Thomisticum) ; messe du jour dans l’octave de Noël (introït « Puer natus est », épître et évangile de la messe de l’aurore), commémoraison de saint Thomas Becket, calendrier de 1960, leçons du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : régénérés et renouvelés",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Il nous a sauvés, non à cause des œuvres de justice que nous faisions, mais selon sa miséricorde. » Saint Thomas écarte la raison présumée, nos mérites : **la vraie raison est la seule miséricorde de Dieu**. Puis il explique « le bain de la régénération et du renouvellement ». L’homme perdu avait besoin de deux choses : participer à la nature divine, dont il était séparé, et déposer sa vétusté. Or une nature nouvelle ne s’acquiert que par génération : c’est la **régénération**, qui ajoute à notre nature sans la détruire, car on devient fils de Dieu sans cesser d’être homme ; et c’est le **renouvellement**, qui rend à la nature son intégrité (Super Tit., ch. 3, leçon 1)."
+      ],
+      "citation": {
+       "texte": "« La vraie raison de notre salut est la seule miséricorde de Dieu. »",
+       "ref": "Super ad Titum, cap. 3, lect. 1",
+       "url": "https://www.corpusthomisticum.org/ctt.html#87922"
+      }
+     },
+     {
+      "titre": "L’Évangile avec les Pères : voir la Parole qui s’est faite",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Catena aurea, où saint Thomas recueille les Pères, s’arrête sur la parole des bergers. Saint Bède remarque qu’ils ne disent pas « voyons l’enfant », mais **« voyons cette parole qui s’est faite »** : voyons comment le Verbe qui était toujours s’est fait chair pour nous. Saint Ambroise loue leur simplicité, car **on ne cherche pas le Christ avec nonchalance** : ils vinrent en hâte. Et quand Marie « conservait toutes ces paroles en son cœur », dit-il, apprenons d’elle à être chaste en paroles autant qu’en son corps ; saint Bède ajoute qu’elle confrontait ce qu’elle avait lu devoir arriver avec ce qu’elle voyait accompli (Catena in Lucam, ch. 2, leçon 5)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : les premiers à qui il est apparu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La bonté de Dieu « a paru », et les bergers sont les premiers à la voir. Saint Thomas explique l’ordre de la manifestation : aux bergers le jour même, aux mages le treizième jour, aux justes du Temple le quarantième. **Les bergers figurent les apôtres et les premiers croyants venus des Juifs, parmi lesquels il n’y eut pas beaucoup de puissants ni de nobles** ; les mages, la plénitude des nations ; Siméon et Anne, la plénitude d’Israël à la fin (III, q. 36, a. 6). La miséricorde qui sauve « non à cause des œuvres » se montre d’abord aux petits."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : l’Enfant et le pasteur",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’introït chante : « Un enfant nous est né, un fils nous a été donné. » Commentant Isaïe, saint Thomas montre que nous recevons cet Enfant **dans notre nature par sa naissance**, dans notre connaissance par le témoignage du Père, dans la révérence due à Dieu par sa passion. Il lit dans ses noms la sagesse, la puissance et la bonté, divines et humaines : **« Prince de la paix », en tant que médiateur**, lui qui des deux peuples n’en a fait qu’un (Super Isaiam, ch. 9). L’Église fait aussi mémoire de saint Thomas Becket, archevêque de Cantorbéry, tué dans son église pour la liberté de l’Église : le bon pasteur donne sa vie pour ses brebis."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La seule raison de notre salut est la miséricorde de Dieu.",
+    "Voyons cette parole qui s’est faite : le Verbe éternel devenu chair pour nous.",
+    "La miséricorde de Dieu se montre d’abord aux petits : les bergers furent les premiers."
+   ],
+   "resolution": "Garder aujourd’hui une parole de l’Évangile de Noël et la méditer, comme Marie, à trois moments de la journée.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Titum, cap. 3, lect. 1",
+     "detail": "Commentaire direct de l’Épître : la miséricorde, la régénération et le renouvellement ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/ctt.html#87922"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Catena aurea in Lucam, cap. 2, lect. 5",
+     "detail": "Recueil des Pères sur Luc 2, 15-20 : saint Bède, saint Ambroise, Origène, un auteur grec ; texte latin, Corpus Thomisticum (la page couvre Luc 1, 5 à 2) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/clc012.html#85769"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 36, a. 6",
+     "detail": "L’ordre dans lequel la naissance du Christ fut manifestée ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48447"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Expositio super Isaiam, cap. 9",
+     "detail": "« Parvulus natus est nobis » ; texte latin, Corpus Thomisticum (la page couvre Isaïe 1, 2 à 33) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cis01b.html#84968"
+    },
+    {
+     "label": "Missel romain de 1962, cinquième jour dans l’octave de la Nativité (29 décembre)",
+     "detail": "IIe classe, blanc ; introït « Puer natus est nobis », collecte « Concede, quaesumus, omnipotens Deus : ut nos Unigeniti tui nova per carnem Nativitas liberet », épître et évangile de la messe de l’aurore, communion « Viderunt omnes fines terrae », d’après les données libres du projet Divinum Officium (texte latin ; le 29 décembre renvoie au formulaire du 30).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat30.txt"
+    },
+    {
+     "label": "Missel romain, jours dans l’octave de Noël (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Tempora/Nat30.txt"
+    },
+    {
+     "label": "Divinum Officium, calendrier de 1960 (29 décembre)",
+     "detail": "« Die quinta infra octavam Nativitatis », IIe classe, avec commémoraison de saint Thomas, évêque et martyr.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/Tabulae/Kalendaria/1960.txt"
+    },
+    {
+     "label": "Missel romain et bréviaire, saint Thomas Becket, évêque et martyr",
+     "detail": "Collecte « Deus, pro cuius Ecclesia gloriosus Pontifex Thomas gladiis impiorum occubuit » ; vie du saint (leçons 4 à 6), d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/12-29.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Tite 3, 4-7",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Tite"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 2, 15-20",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "Dans l’octave de Noël, l’Église reprend chaque jour la messe de la Nativité. L’introït de la messe du jour revient : « Un enfant nous est né, un fils nous a été donné ; il porte sur ses épaules l’insigne de la royauté. » La collecte demande que la naissance nouvelle du Fils unique dans la chair nous délivre de l’antique servitude qui nous tient sous le joug du péché. Saint Paul, dans l’épître de la messe de l’aurore, chante la bonté et l’amour de Dieu notre Sauveur pour les hommes ; l’Évangile montre les bergers allant en hâte à Bethléem, et Marie qui conserve toutes ces choses dans son cœur. L’Église fait aussi mémoire de saint Thomas Becket, archevêque de Cantorbéry : le bréviaire raconte qu’il résista au roi Henri II qui voulait porter des lois contraires à la liberté de l’Église, et qu’il fut tué dans sa cathédrale à l’heure des vêpres, après avoir dit : « Je subirai volontiers la mort pour l’Église de Dieu. »"
+   }
+  },
+  "meditation": {
+   "titre": "L’enfantement de l’âme pénitente",
+   "reserve": "Cette méditation ne repose pas sur une œuvre de saint Thomas : le traité <i>De humanitate Domini nostri Iesu Christi</i>, que La Moelle cite sous son nom, est publié par le Corpus Thomisticum comme l’œuvre d’un auteur inconnu ; le passage s’y lit à l’article 4. Le texte de La Moelle est donné tel quel ; le commentaire d’Ad Fontes, lui, ne s’appuie que sur des œuvres authentiques.",
+   "texte": [
+    "Au sens mystique, nous pouvons considérer que l’enfantement de Marie signifie l’enfantement de l’âme pénitente, selon ce que dit Isaïe (26, 17) : *Nous sommes devant vous, Seigneur, comme une femme qui a conçu, et qui étant prête d’enfanter, jette de grands cris dans ses douleurs.*",
+    "À cet enfantement mystique, convient le lieu de la naissance du Christ, à savoir, Bethléem. C’est saint Bernard qui dit : « Vous aussi, si vous êtes Bethléem par la contrition du cœur, et qu’ainsi vos larmes soient votre pain nuit et jour, et que cette réfection vous cause une joie continuelle (Bethléem veut dire : maison du pain) ; et si vous êtes Juda par la confession (Juda veut dire : confession) ; et si vous êtes une cité de David, par les œuvres de la satisfaction, le Christ naîtra en vous, et remplira votre cœur d’allégresse par la grâce, dans le présent, et de joie par la gloire, dans l’avenir ».",
+    "Remarquons encore qu’après l’enfantement de la pénitence, l’âme pénitente doit être enveloppée des langes de la charité, contre la turpitude du péché, laquelle consiste dans le désordre intérieur de l’âme ; elle doit être abaissée, par l’amour de l’humilité, contre l’orgueil qui est une aversion contre Dieu ; c’est-à-dire un détournement, le dos tourné à Dieu et déposée dans la crèche de l’austérité, par une pénitence proportionnée, contre le plaisir du péché, lequel est une orientation sur le mal.",
+    "La première condition est exprimée dans les Proverbes (X, 12) : *La charité couvre la multitude des péchés.* Et nous devons être enveloppés tout à fait de ce lange, afin d’aimer Dieu qui est au-dessus de nous, notre âme ensuite, puis notre prochain, et après, notre corps. « Ce sont là les quatre choses à aimer », dit saint Augustin.",
+    "La seconde condition est exprimée par le Psaume (50, 19) : *Un cœur contrit et humilié, vous ne le mépriserez pas, Seigneur.* Et saint Bernard dit : « L’humilité mérite l’estime de Dieu, nous fait ses sujets, attire ses complaisances, selon ce que disait la Bienheureuse Vierge : *Il a regardé l’humilité de sa servante.* »",
+    "La troisième condition est exprimée en saint Luc : *Faites de dignes fruits de pénitence.* (III, 8.) « Fuyez la volupté, dit saint Bernard, car la mort de l’âme est en embuscade aux portes du plaisir. Faites pénitence, car c’est par là qu’on approche du règne de Dieu. L’étable vous prêche cela, la crèche vous le crie, ces membres d’enfant vous le disent, ces larmes et ces vagissements vous l’évangélisent. »",
+    "*(De l’humanité du Christ.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Les quatre choses à aimer",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle cite les « quatre choses à aimer » de saint Augustin : Dieu, notre âme, le prochain, notre corps. Saint Thomas en donne la raison. L’amitié de charité est fondée sur le partage de la béatitude. **Dieu est aimé comme celui d’où découle la béatitude** ; l’homme et l’ange y participent directement, et on les aime soit parce qu’ils sont un avec nous, nous-mêmes, soit parce qu’ils nous sont associés dans ce partage, le prochain ; enfin **le corps humain reçoit la béatitude par une sorte de rejaillissement**, et la charité l’aime aussi (II-II, q. 25, a. 12)."
+      ],
+      "citation": {
+       "texte": "« L’amitié de charité est fondée sur la communication de la béatitude. »",
+       "ref": "Somme théologique, II-II, q. 25, a. 12",
+       "url": "https://www.corpusthomisticum.org/sth3025.html#39984"
+      }
+     },
+     {
+      "titre": "L’orgueil qui tourne le dos à Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’orgueil, dit La Moelle, est une aversion contre Dieu. Saint Thomas distingue dans tout péché la conversion vers un bien périssable et l’aversion du bien immuable, qui achève le péché. Dans les autres péchés, l’homme se détourne de Dieu par ignorance, par faiblesse ou par désir d’un autre bien ; mais **l’orgueil se détourne de Dieu par cela même qu’il ne veut pas se soumettre à Dieu et à sa règle**. Ainsi, dit Boèce, tandis que tous les vices fuient Dieu, **seul l’orgueil s’oppose à lui** : c’est pourquoi « Dieu résiste aux superbes », et l’orgueil est par son genre le plus grave des péchés (II-II, q. 162, a. 6)."
+      ]
+     },
+     {
+      "titre": "L’humilité, vertu qui retient",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Il a regardé l’humilité de sa servante. » Saint Thomas montre que l’humilité est une vertu. Devant un bien élevé et difficile, l’âme est à la fois attirée et retenue ; il faut donc deux vertus : **l’humilité, qui modère l’âme et la retient de tendre sans mesure vers les choses élevées**, et la magnanimité, qui l’affermit contre le désespoir et la pousse vers les grandes choses selon la droite raison (II-II, q. 161, a. 1). L’humilité de la crèche n’est pas petitesse : elle met l’âme à sa juste place devant Dieu."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La charité aime Dieu, source de la béatitude, puis soi-même, le prochain et son corps.",
+    "Tous les vices fuient Dieu ; seul l’orgueil s’oppose à lui.",
+    "L’humilité retient l’âme de tendre sans mesure vers les choses élevées."
+   ],
+   "resolution": "Faire aujourd’hui un examen de conscience sur l’orgueil, et accomplir un acte d’humilité caché : accepter une correction, céder sa place, reconnaître une erreur.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 74-75",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; seules les erreurs manifestes de numérisation ou d’impression ont été corrigées (guillemet fermant ajouté à la citation de saint Bernard sur l’humilité).",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Référence imprimée par l’ouvrage : De l’humanité du Christ",
+     "detail": "Le Corpus Thomisticum publie ce traité (De humanitate Domini nostri Iesu Christi), d’après l’édition de Parme (1864), comme l’œuvre d’un auteur inconnu (« Ignotus Auctor ») ; le passage traduit se lit à l’article 4 (« Possumus autem mystice notare, quod partus beatae Mariae significat partum poenitentis animae »).",
+     "url": "https://www.corpusthomisticum.org/xth.html#91166"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 25, a. 12",
+     "detail": "L’ordre des quatre choses que la charité doit aimer ; texte latin, Corpus Thomisticum (II-II, q. 25-26) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3025.html#39984"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 162, a. 6",
+     "detail": "L’orgueil, le plus grave des péchés par son genre ; texte latin, Corpus Thomisticum (II-II, q. 155-169) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3155.html#45564"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 161, a. 1",
+     "detail": "L’humilité est une vertu ; texte latin, Corpus Thomisticum (II-II, q. 155-169) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3155.html#45460"
+    }
+   ]
+  }
  }
 }
