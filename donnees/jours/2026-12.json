@@ -6305,5 +6305,220 @@
     }
    ]
   }
+ },
+ "2026-12-30": {
+  "textes": {
+   "liturgie": {
+    "nom": "Sixième jour dans l’octave de la Nativité",
+    "qualite": "Jour dans l’octave",
+    "classe": "IIe classe",
+    "couleur": "blanc",
+    "commemoraisons": []
+   },
+   "propre": {
+    "epitre": {
+     "reference": "Tite 3, 4-7",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Appáruit benígnitas et humánitas Salvatóris nostri Dei: non ex opéribus iustítiæ, quæ fécimus nos, sed secúndum suam misericórdiam salvos nos fecit, per lavácrum regeneratiónis et renovatiónis Spíritus Sancti, quem effúdit in nos abúnde per Iesum Christum, Salvatórem nostrum: ut, iustificáti grátia ipsíus, herédes simus secúndum spem vitæ ætérnæ: in Christo Iesu, Dómino nostro."
+     ],
+     "francais": [
+      "Lorsque Dieu notre Sauveur a fait paraître sa bonté et son amour pour les hommes, il nous a sauvés, non à cause des œuvres de justice que nous faisions, mais selon sa miséricorde, par le bain de la régénération et en nous renouvelant par le Saint-Esprit, qu’il a répandu sur nous largement par Jésus-Christ notre Sauveur, afin que, justifiés par sa grâce, nous devenions héritiers de la vie éternelle selon notre espérance, dans le Christ Jésus, notre Seigneur."
+     ],
+     "note": "La Crampon ouvre le verset 4 par « Mais », que le missel ne lit pas : il commence à « Apparuit benignitas et humanitas Salvatoris nostri Dei ». Il conclut par « in Christo Iesu, Domino nostro » (dans le Christ Jésus, notre Seigneur), traduit par Ad Fontes."
+    },
+    "evangile": {
+     "reference": "Luc 2, 15-20",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Pastóres loquebántur ad ínvicem: Transeámus usque Béthlehem, et videámus hoc verbum, quod factum est, quod Dóminus osténdit nobis. Et venérunt festinántes, et invenérunt Maríam, et Ioseph, et Infántem pósitum in præsépio. Vidéntes autem cognovérunt de verbo, quod dictum erat illis de Púero hoc. Et omnes, qui audiérunt, miráti sunt: et de his, quæ dicta erant a pastóribus ad ipsos. María autem conservábat ómnia verba hæc, cónferens in corde suo. Et revérsi sunt pastores, glorificántes et laudántes Deum in ómnibus, quæ audíerant et víderant, sicut dictum est ad illos."
+     ],
+     "francais": [
+      "Les bergers se dirent les uns aux autres : « Passons jusqu’à Bethléem, et voyons cet événement qui est arrivé, et que le Seigneur nous a fait savoir. » Ils s’y rendirent en toute hâte, et trouvèrent Marie, Joseph, et le nouveau-né couché dans la crèche. Après l’avoir vu, ils publièrent la révélation qui leur avait été faite au sujet de cet Enfant. Et tous ceux qui les entendirent furent dans l’admiration de ce que leur disaient les bergers. Or Marie conservait avec soin toutes ces choses, les méditant dans son cœur. Et les bergers s’en retournèrent, glorifiant et louant Dieu de tout ce qu’ils avaient vu et entendu, selon ce qui leur avait été annoncé."
+     ],
+     "note": "Le missel ne lit pas le début du verset 15 (« Lorsque les anges, remontant au ciel, les eurent quittés ») : il commence à « Pastores loquebantur ad invicem ». Au même verset, le latin dit « videamus hoc verbum quod factum est » (voyons cette parole qui s’est accomplie), que commentent les Pères."
+    }
+   },
+   "verset": {
+    "texte": "« Et les bergers s’en retournèrent, glorifiant et louant Dieu de tout ce qu’ils avaient vu et entendu, selon ce qui leur avait été annoncé. »",
+    "ref": "Luc 2, 20"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Épître, Tite 3, 4-7, et Évangile, Luc 2, 15-20",
+    "verif": "Textes relus : saint Thomas, Somme théologique, I-II, q. 114, a. 3 et III, q. 36, a. 5 ; Catena aurea in Lucam, cap. 2, lect. 5 (saint Athanase, saint Bède) ; Super Ioannem, cap. 1, lect. 7 (Corpus Thomisticum) ; messe du jour dans l’octave de Noël (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : héritiers par la grâce",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Afin que, justifiés par sa grâce, nous devenions héritiers de la vie éternelle. » Saint Thomas explique comment nos œuvres peuvent mériter la vie éternelle. Considérées comme venant de notre libre arbitre, il n’y a entre elles et la vie éternelle aucune égalité, mais seulement une convenance. Mais **considérées comme venant de la grâce de l’Esprit Saint, elles la méritent en justice**, car leur valeur se mesure à la puissance de l’Esprit qui nous meut vers la vie éternelle, et à la dignité de la grâce **par laquelle l’homme, devenu participant de la nature divine, est adopté comme fils de Dieu, à qui l’héritage est dû par le droit même de l’adoption** (I-II, q. 114, a. 3)."
+      ],
+      "citation": {
+       "texte": "« L’homme, devenu participant de la nature divine, est adopté comme fils de Dieu, à qui l’héritage est dû par le droit même de l’adoption. »",
+       "ref": "Somme théologique, I-II, q. 114, a. 3",
+       "url": "https://www.corpusthomisticum.org/sth2109.html#38675"
+      }
+     },
+     {
+      "titre": "L’Évangile avec les Pères : passer jusqu’à Bethléem",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Catena aurea, où saint Thomas recueille les Pères, rapporte saint Athanase : les bergers ne se réjouissaient pas à la manière humaine d’une naissance, mais **de la présence du Christ et de l’éclat de la lumière divine**. Saint Bède en tire une leçon pour tous : passons, nous aussi, par la pensée jusqu’à Bethléem, **la maison du pain vivant**, afin que celui qu’ils virent vagissant dans la crèche, nous méritions de le voir régnant sur le trône du Père ; une telle béatitude ne se cherche pas dans la paresse. Et il ajoute : **chacun, même s’il vit en simple particulier, tient l’office de pasteur** s’il rassemble ses bonnes actions et ses pensées pures, les gouverne avec justice et les garde contre les embûches du démon (Catena in Lucam, ch. 2, leçon 5)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : une bonté manifestée à chacun selon sa mesure",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« La bonté de Dieu notre Sauveur a paru. » Saint Thomas explique pourquoi elle fut manifestée aux bergers par des anges. Une manifestation par signes doit se faire par ce qui est familier à ceux qui la reçoivent. **Aux justes, comme Siméon et Anne, il suffisait de l’instinct intérieur de l’Esprit Saint** ; les autres, attachés aux choses sensibles, sont conduits par le sensible à l’intelligible. Or les Juifs avaient coutume de recevoir les réponses de Dieu par les anges, et les païens, surtout les astronomes, d’observer les étoiles : **aux bergers les anges, aux mages l’étoile** (III, q. 36, a. 5). Dieu se fait connaître à chacun par le chemin qui lui est accessible."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : le Verbe s’est fait chair",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La messe de Noël, que reprend l’octave, se clôt chaque jour par le prologue de saint Jean. Commentant « le Verbe s’est fait chair », saint Thomas rapporte saint Jean Chrysostome : si l’on demande d’où le Christ a pu donner aux hommes le pouvoir de devenir fils de Dieu, l’Évangéliste répond : **parce que le Verbe s’est fait chair, il nous a donné de pouvoir devenir fils de Dieu**. Et il écarte l’erreur d’Eutychès : le Verbe n’a pas été changé en chair, car Dieu est immuable ; **il a pris la chair, comme on dit qu’un homme est devenu blanc, non qu’il soit la blancheur, mais parce qu’il l’a reçue** (Super Ioannem, ch. 1, leçon 7)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Par la grâce, l’homme devient fils de Dieu, et l’héritage lui est dû par le droit de l’adoption.",
+    "Chacun tient l’office de pasteur sur ses actes et ses pensées.",
+    "Le Verbe s’est fait chair : il nous a donné le pouvoir de devenir fils de Dieu."
+   ],
+   "resolution": "Rendre grâces aujourd’hui pour le baptême reçu, par exemple en renouvelant les promesses du baptême devant l’eau bénite, et veiller, comme un pasteur, sur une pensée qui revient souvent me troubler.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 114, a. 3",
+     "detail": "Le mérite de la vie éternelle, par la grâce de l’adoption ; texte latin, Corpus Thomisticum (I-II, q. 109-114) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2109.html#38675"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Catena aurea in Lucam, cap. 2, lect. 5",
+     "detail": "Recueil des Pères sur Luc 2, 20 : saint Athanase, saint Bède ; texte latin, Corpus Thomisticum (la page couvre Luc 1, 5 à 2) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/clc012.html#85769"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 36, a. 5",
+     "detail": "Par quels signes la naissance du Christ fut manifestée ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48438"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 1, lect. 7",
+     "detail": "« Et Verbum caro factum est » ; texte latin, Corpus Thomisticum (la page couvre le chapitre 1) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cih01.html#87425"
+    },
+    {
+     "label": "Missel romain de 1962, sixième jour dans l’octave de la Nativité (30 décembre)",
+     "detail": "IIe classe, blanc ; introït « Puer natus est nobis », collecte « Concede, quaesumus, omnipotens Deus : ut nos Unigeniti tui nova per carnem Nativitas liberet », épître et évangile de la messe de l’aurore, graduel « Viderunt omnes », offertoire « Tui sunt caeli », communion « Viderunt omnes fines terrae », d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat30.txt"
+    },
+    {
+     "label": "Missel romain, jours dans l’octave de Noël (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Tempora/Nat30.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Tite 3, 4-7",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Tite"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 2, 15-20",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "Dans l’octave de Noël, l’Église ne se lasse pas de chanter le même mystère : chaque jour revient la messe de la Nativité, avec son introït : « Un enfant nous est né, un fils nous a été donné. » Le graduel proclame : « Les extrémités de la terre ont vu le salut de notre Dieu », et ajoute : « Un jour saint a brillé sur nous : nations, venez adorer le Seigneur, car aujourd’hui une grande lumière est descendue sur la terre. » L’offertoire reconnaît que les cieux et la terre sont au Seigneur, qui a fondé l’univers. Saint Paul rappelle que Dieu nous a sauvés non à cause de nos œuvres, mais par sa miséricorde, pour faire de nous ses héritiers ; l’Évangile montre les bergers qui s’en retournent en glorifiant Dieu. La postcommunion demande que le Sauveur du monde, né aujourd’hui, qui nous a fait naître à la vie divine, nous donne aussi l’immortalité."
+   }
+  },
+  "meditation": {
+   "titre": "Circonstances de la naissance de N.-S. Jésus-Christ",
+   "texte": [
+    "**I**",
+    "*Le Christ a voulu naître à Bethléem.*",
+    "Pour deux raisons :",
+    "La première, parce qu’il *est né de la race de David selon la chair,* comme saint Paul l’écrit aux Romains (I, v, 3), et qu’à David avait été faite, d’après le Livre des Rois (2 Reg., 23, 1), une promesse spéciale au sujet du Christ. David étant né à Bethléem, le Christ a voulu y naître aussi, afin de montrer par le lieu même de sa naissance, que la promesse faite à son ancêtre était accomplie. C’est ce que l’Évangéliste a en vue, quand il écrit : *Joseph se rendit dans la ville de David, à Bethléem, parce qu’il était de la maison et de la famille de David.* (Luc, 2, 4.)",
+    "La seconde raison pour laquelle le Christ a voulu naître à Bethléem est donnée par saint Grégoire (Hom. 8 in Evang.) : « Bethléem, dit-il, signifie « maison de pain ». N’est-ce pas le Christ lui-même qui a dit : *Je suis le pain vivant qui suis descendu du ciel* ». (Jo., 41, 51.)",
+    "C’est à Bethléem qu’est né David, mais il a choisi Jérusalem, pour y établir le siège de sa royauté, y édifier le temple de Dieu, et faire ainsi de Jérusalem, une ville, à la fois, royale et sacerdotale. Or, le sacerdoce du Christ et sa royauté ont surtout trouvé leur achèvement dans sa Passion. Aussi est-ce avec raison, que le Christ a choisi Bethléem comme lieu de sa naissance, et Jérusalem comme lieu de sa Passion.",
+    "En outre, le Christ n’a-t-il pas confondu par là, la vaine gloire des hommes, qui s’enorgueillissent de naître dans des villes réputées, et y recherchent les honneurs ? Tel est le contraste : le Christ a voulu naître dans une cité sans gloire, et souffrir l’opprobre dans une ville illustre.",
+    "**II**",
+    "De plus, le Christ est né au moment le plus opportun. Telle est la différence entre le Christ et nous : nous, nous naissons soumis à la nécessité du temps ; mais le Christ qui est le Maître et le Créateur de tous les temps, s’est choisi la date où il naîtrait, ainsi que sa mère et le lieu de sa naissance. Or, ce qui vient de Dieu *est fait avec ordre* et avec toutes dispositions voulues. Il s’ensuit que le Christ est né au moment le mieux désigné.",
+    "Le Christ est venu pour nous arracher à notre état de servitude et nous rendre la liberté. Tout est symbolique : le Christ a pris notre mortalité afin de nous ramener à la vie ; pareillement, comme le dit saint Bède (in Luc), « il a daigné s’incarner au moment où, à peine né, il serait saisi par le recensement de César, et, pour notre libération, tomberait lui-même sous la servitude ».",
+    "D’ailleurs, à cette époque où tout l’univers vivait sous un seul Prince, régnait pleinement la paix. Il convenait donc que ce temps vît naître le Christ. N’est-il pas *notre paix, qui de deux peuples n’en a fait qu’un,* ainsi qu’on le lit dans l’Épître aux Éphésiens ? (2, 14.)",
+    "Autre motif de convenance : Au temps où un seul Prince dominait dans le monde, le Christ est né, car, *il venait rassembler les siens en un seul groupe afin qu’il n’y eût plus qu’un seul troupeau et un seul Pasteur,* comme parle saint Jean. (X, 16.)",
+    "Si le Christ a voulu naître au temps où un roi étranger commandait en Judée, c’était afin d’accomplir la prophétie de Jacob, que rapporte la Genèse : *Le sceptre ne sera pas enlevé de Juda, ni le chef de sa race, jusqu’à ce que vienne celui qui doit être envoyé.* Saint Jean Chrysostome explique : « Tant que la nation juive fut régie par des rois juifs, même pécheurs, des prophètes lui furent envoyés, pour lui porter remède. Mais lorsque la loi de Dieu fut sous le pouvoir d’un roi inique, le Christ naquit ; car un mal souverain et implacable appelait un médecin d’autant plus habile ».",
+    "Ce fut quand la lumière du jour commence à croître, que le Christ a voulu naître. N’était-ce point afin de montrer que lui-même venait pour faire croître les hommes dans la lumière divine, selon le mot de saint Luc : *Il illuminera tous ceux qui sont assis dans les ténèbres et à l’ombre de la mort ?* (Luc, I, 79.)",
+    "En même temps, le Christ a choisi pour naître, les rigueurs de l’hiver, afin de souffrir pour nous, dès ce moment, l’affliction de la chair.",
+    "*(III q. 35, a. 7 et 8.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Bethléem, figure de l’Église",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Dans son commentaire de saint Matthieu, saint Thomas reprend la signification de Bethléem : **elle figure l’Église, dans laquelle naît Jésus, le vrai pain**, « le pain vivant descendu du ciel » ; aussi n’y a-t-il de salut pour personne s’il n’est dans la maison du Seigneur. Il donne aussi les raisons pour lesquelles l’Évangéliste nomme le roi Hérode : pour montrer accomplie la prophétie de Jacob, car Hérode fut le premier étranger à régner en Judée ; et parce que **la plus grande maladie demandait le plus grand médecin** : aux autres afflictions d’Israël Dieu envoyait des prophètes, il envoie maintenant le Seigneur des prophètes (Super Matthaeum, ch. 2, leçon 1)."
+      ],
+      "citation": {
+       "texte": "« Bethléem signifie l’Église, dans laquelle est né Jésus, qui est le vrai pain. »",
+       "ref": "Super Matthaeum, cap. 2, lect. 1",
+       "url": "https://www.corpusthomisticum.org/cma01.html#87330"
+      }
+     },
+     {
+      "titre": "La gloire vaine",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le Christ, dit La Moelle, a confondu la vaine gloire de ceux qui s’enorgueillissent de leur ville. Saint Thomas montre que désirer la gloire n’est pas mauvais en soi : connaître et approuver le bien qu’on a reçu n’est pas un péché, et le Seigneur dit : « que votre lumière brille devant les hommes ». Mais la gloire devient vaine de trois manières : **quand on la cherche pour ce qui n’en est pas digne, comme une chose fragile et passagère** ; quand on la demande à l’homme, dont le jugement n’est pas sûr ; **quand on ne la rapporte pas à sa fin, l’honneur de Dieu et le salut du prochain** (II-II, q. 132, a. 1)."
+      ]
+     },
+     {
+      "titre": "La lumière véritable",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le Christ naît quand la lumière commence à croître, pour faire grandir les hommes dans la lumière divine. Saint Thomas, commentant « la lumière véritable, qui éclaire tout homme », dit que **le défaut de connaissance chez les hommes ne vient pas du Verbe**, qui est assez puissant pour éclairer tous les hommes, ni de son absence, car « il était dans le monde » : non comme une partie du monde, mais **comme la cause qui donne l’être à toutes choses et agit en elles au plus intime** (Super Ioannem, ch. 1, leçon 5). Si nous restons dans l’ombre, c’est que nous nous détournons de la lumière."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Bethléem figure l’Église, où naît le vrai pain : il n’y a de salut que dans la maison du Seigneur.",
+    "La gloire est vaine quand elle n’est pas rapportée à l’honneur de Dieu et au salut du prochain.",
+    "Le Verbe est assez puissant pour éclairer tout homme : l’ombre vient de nous."
+   ],
+   "resolution": "Offrir aujourd’hui à Dieu, au moment même, chaque louange ou réussite reçue, et faire une visite au Saint-Sacrement, maison du pain vivant.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 76-78",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif. La référence « (Jo., 41, 51.) » est fautive : la parole citée est en Jean 6, 51.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 35, a. 7 et 8",
+     "detail": "Référence imprimée par La Moelle (III q. 35, a. 7 et 8), exacte : le lieu et le temps de la naissance du Christ, corps des articles et réponses aux objections. Le livre la fait précéder de l’astérisque qui signale un emprunt à la traduction de la Revue des Jeunes. Texte latin, Corpus Thomisticum (III, q. 27-39).",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48384"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Evangelium Matthaei, cap. 2, lect. 1",
+     "detail": "Bethléem et le temps d’Hérode ; texte latin de l’édition de Turin 1951 (reportation de Pierre d’Andria), Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cma01.html#87330"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 132, a. 1",
+     "detail": "La vaine gloire ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44376"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 1, lect. 5",
+     "detail": "« Erat lux vera, quae illuminat omnem hominem » ; texte latin, Corpus Thomisticum (la page couvre le chapitre 1) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cih01.html#87423"
+    }
+   ]
+  }
  }
 }
