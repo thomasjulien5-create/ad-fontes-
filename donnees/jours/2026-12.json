@@ -6520,5 +6520,227 @@
     }
    ]
   }
+ },
+ "2026-12-31": {
+  "textes": {
+   "liturgie": {
+    "nom": "Septième jour dans l’octave de la Nativité",
+    "qualite": "Jour dans l’octave",
+    "classe": "IIe classe",
+    "couleur": "blanc",
+    "commemoraisons": [
+     "saint Sylvestre Ier, pape et confesseur"
+    ]
+   },
+   "propre": {
+    "epitre": {
+     "reference": "Tite 3, 4-7",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Appáruit benígnitas et humánitas Salvatóris nostri Dei: non ex opéribus iustítiæ, quæ fécimus nos, sed secúndum suam misericórdiam salvos nos fecit, per lavácrum regeneratiónis et renovatiónis Spíritus Sancti, quem effúdit in nos abúnde per Iesum Christum, Salvatórem nostrum: ut, iustificáti grátia ipsíus, herédes simus secúndum spem vitæ ætérnæ: in Christo Iesu, Dómino nostro."
+     ],
+     "francais": [
+      "Lorsque Dieu notre Sauveur a fait paraître sa bonté et son amour pour les hommes, il nous a sauvés, non à cause des œuvres de justice que nous faisions, mais selon sa miséricorde, par le bain de la régénération et en nous renouvelant par le Saint-Esprit, qu’il a répandu sur nous largement par Jésus-Christ notre Sauveur, afin que, justifiés par sa grâce, nous devenions héritiers de la vie éternelle selon notre espérance, dans le Christ Jésus, notre Seigneur."
+     ],
+     "note": "La Crampon ouvre le verset 4 par « Mais », que le missel ne lit pas : il commence à « Apparuit benignitas et humanitas Salvatoris nostri Dei ». Il conclut par « in Christo Iesu, Domino nostro » (dans le Christ Jésus, notre Seigneur), traduit par Ad Fontes."
+    },
+    "evangile": {
+     "reference": "Luc 2, 15-20",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Pastóres loquebántur ad ínvicem: Transeámus usque Béthlehem, et videámus hoc verbum, quod factum est, quod Dóminus osténdit nobis. Et venérunt festinántes, et invenérunt Maríam, et Ioseph, et Infántem pósitum in præsépio. Vidéntes autem cognovérunt de verbo, quod dictum erat illis de Púero hoc. Et omnes, qui audiérunt, miráti sunt: et de his, quæ dicta erant a pastóribus ad ipsos. María autem conservábat ómnia verba hæc, cónferens in corde suo. Et revérsi sunt pastores, glorificántes et laudántes Deum in ómnibus, quæ audíerant et víderant, sicut dictum est ad illos."
+     ],
+     "francais": [
+      "Les bergers se dirent les uns aux autres : « Passons jusqu’à Bethléem, et voyons cet événement qui est arrivé, et que le Seigneur nous a fait savoir. » Ils s’y rendirent en toute hâte, et trouvèrent Marie, Joseph, et le nouveau-né couché dans la crèche. Après l’avoir vu, ils publièrent la révélation qui leur avait été faite au sujet de cet Enfant. Et tous ceux qui les entendirent furent dans l’admiration de ce que leur disaient les bergers. Or Marie conservait avec soin toutes ces choses, les méditant dans son cœur. Et les bergers s’en retournèrent, glorifiant et louant Dieu de tout ce qu’ils avaient vu et entendu, selon ce qui leur avait été annoncé."
+     ],
+     "note": "Le missel ne lit pas le début du verset 15 (« Lorsque les anges, remontant au ciel, les eurent quittés ») : il commence à « Pastores loquebantur ad invicem ». Au même verset, le latin dit « videamus hoc verbum quod factum est » (voyons cette parole qui s’est accomplie), que commentent les Pères."
+    }
+   },
+   "verset": {
+    "texte": "« Ils s’y rendirent en toute hâte, et trouvèrent Marie, Joseph, et le nouveau-né couché dans la crèche. »",
+    "ref": "Luc 2, 16"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Épître, Tite 3, 4-7, et Évangile, Luc 2, 15-20",
+    "verif": "Textes relus : saint Thomas, Somme théologique, I, q. 43, a. 3 ; III, q. 27, a. 5, ad 3 ; II-II, q. 91, a. 1 ; Somme contre les Gentils, IV, c. 76 (Corpus Thomisticum) ; messe du jour dans l’octave de Noël, commémoraison de saint Sylvestre (oraison du commun des souverains pontifes), calendrier de 1960, leçons du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : l’Esprit répandu largement",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Le Saint-Esprit, qu’il a répandu sur nous largement. » Saint Thomas explique en quel sens une personne divine est envoyée et donnée : il faut qu’elle soit d’une manière nouvelle en quelqu’un. Or Dieu est en toutes choses par son essence, sa puissance et sa présence, comme la cause dans ses effets ; mais il y a un mode spécial, propre à la créature raisonnable, **où Dieu est comme le connu dans celui qui connaît et l’aimé dans celui qui aime**, et où il habite en elle comme dans son temple. Ce mode n’est donné que par la grâce sanctifiante : **c’est par elle seule que l’Esprit est envoyé, et que nous pouvons jouir de lui** (I, q. 43, a. 3)."
+      ],
+      "citation": {
+       "texte": "« La créature raisonnable, en connaissant et en aimant, atteint Dieu lui-même par son opération, et Dieu habite en elle comme dans son temple. »",
+       "ref": "Somme théologique, I, q. 43, a. 3",
+       "url": "https://www.corpusthomisticum.org/sth1028.html#30231"
+      }
+     },
+     {
+      "titre": "L’Évangile : Marie et l’usage de la sagesse",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Marie conservait toutes ces choses, les méditant dans son cœur. » Saint Thomas cite ce verset quand il se demande quels dons reçut la Vierge. Elle reçut excellemment, dit-il, le don de sagesse, la grâce des vertus et la grâce de prophétie ; mais elle n’en eut pas tous les usages, seulement ceux qui convenaient à sa condition : **elle eut l’usage de la sagesse dans la contemplation**, comme le montre ce verset ; non dans l’enseignement public, ni dans les miracles, réservés alors au Christ et à ses disciples pour confirmer sa doctrine (III, q. 27, a. 5, ad 3). La plus haute des créatures exerce sa sagesse en silence, devant la crèche."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : la louange des lèvres",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Paul chante la bonté de Dieu ; les bergers repartent « glorifiant et louant Dieu ». Saint Thomas demande pourquoi louer Dieu de la voix, lui qui voit les cœurs. Ce n’est pas pour lui apprendre ce que nous pensons, mais **pour nous exciter nous-mêmes et ceux qui nous entendent à le révérer** : la louange de la bouche élève notre affection vers Dieu, **et dans la mesure où l’homme monte vers Dieu par la louange, il se retire de ce qui lui est contraire** ; elle provoque aussi l’amour de Dieu chez les autres, « que les humbles l’entendent et se réjouissent » (II-II, q. 91, a. 1)."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : un seul pasteur pour un seul troupeau",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’Église fait mémoire de saint Sylvestre, pape au temps où Constantin donna la paix à l’Église, et prie : « Pasteur éternel, gardez votre troupeau par le bienheureux Sylvestre, que vous avez établi pasteur de toute l’Église. » Saint Thomas montre pourquoi l’Église a un seul chef : comme chaque Église particulière a un évêque, **le peuple chrétien tout entier, qui est un, requiert un chef de toute l’Église** ; et pour garder l’unité de la foi, quand des questions surgissent, **il faut qu’un seul préside à toute l’Église**, car le Christ n’a pas manqué de pourvoir au nécessaire l’Église pour laquelle il a versé son sang (Somme contre les Gentils, IV, 76). En ce dernier jour de l’année, l’octave de Noël nous montre l’Enfant venu « rassembler en un seul troupeau »."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Par la grâce, Dieu habite en nous comme dans son temple, connu et aimé.",
+    "Marie exerçait la sagesse dans la contemplation : elle méditait en son cœur.",
+    "La louange des lèvres élève notre affection vers Dieu et nous retire de ce qui lui est contraire."
+   ],
+   "resolution": "Achever l’année par un Te Deum ou un Magnificat d’action de grâces, en nommant à Dieu trois grâces précises reçues cette année, et prier pour le Pape.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I, q. 43, a. 3",
+     "detail": "La mission invisible de la personne divine par la grâce sanctifiante ; texte latin, Corpus Thomisticum (I, q. 28-43) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth1028.html#30231"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 27, a. 5, ad 3",
+     "detail": "Les dons de la Vierge et l’usage de la sagesse dans la contemplation ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48051"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 91, a. 1",
+     "detail": "Pourquoi louer Dieu de la voix ; texte latin, Corpus Thomisticum (II-II, q. 82-91) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3082.html#42957"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme contre les Gentils, IV, c. 76",
+     "detail": "Un seul chef pour toute l’Église ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/scg4027.html#28020"
+    },
+    {
+     "label": "Missel romain de 1962, septième jour dans l’octave de la Nativité (31 décembre)",
+     "detail": "IIe classe, blanc ; messe « Puer natus est nobis », épître et évangile de la messe de l’aurore ; commémoraison de saint Sylvestre Ier, collecte « Gregem tuum, Pastor aeterne » (commun des souverains pontifes), d’après les données libres du projet Divinum Officium (texte latin ; le 31 décembre renvoie au formulaire du 30).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat31.txt"
+    },
+    {
+     "label": "Divinum Officium, calendrier de 1960 (31 décembre)",
+     "detail": "« Die septima infra octavam Nativitatis », IIe classe, avec commémoraison de saint Sylvestre, pape et confesseur.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/Tabulae/Kalendaria/1960.txt"
+    },
+    {
+     "label": "Bréviaire romain, office de saint Sylvestre",
+     "detail": "Vie du saint (quatrième leçon), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/12-31.txt"
+    },
+    {
+     "label": "Missel romain, jours dans l’octave de Noël (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Tempora/Nat30.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Tite 3, 4-7",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Tite"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 2, 15-20",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "Le dernier jour de l’année civile est le septième jour de l’octave de Noël. L’Église reprend encore la messe de la Nativité : « Un enfant nous est né, un fils nous a été donné », et elle demande que la naissance nouvelle du Fils unique dans la chair nous délivre de l’antique servitude du péché. L’épître chante la bonté et l’amour de Dieu notre Sauveur, qui nous a sauvés par sa miséricorde ; l’Évangile montre les bergers trouvant Marie, Joseph et l’Enfant, et repartant en louant Dieu. L’Église fait mémoire de saint Sylvestre, pape : le bréviaire rapporte qu’il demeura caché sur le mont Soracte pendant la persécution, fut élu pour succéder à Melchiade sous l’empereur Constantin, qui venait de donner la paix à l’Église, et qu’il encouragea l’empereur à protéger et à propager la religion chrétienne. Sa collecte prie le Pasteur éternel de garder son troupeau par celui qu’il a établi pasteur de toute l’Église."
+   }
+  },
+  "meditation": {
+   "titre": "La filiation divine",
+   "texte": [
+    "*Il leur a donné le pouvoir de devenir enfants de Dieu.* (Joan., I, 12.)",
+    "Nous devenons les fils de Dieu par assimilation à Dieu, et cela se réalise selon une triple assimilation :",
+    "*a*) Par l’influence de la grâce ; et quiconque a la grâce sanctifiante devient, par elle, fils de Dieu. Saint Paul dit aux Galates (IV, 16) : *Et parce que vous êtes fils, Dieu a envoyé dans vos cœurs l’Esprit de son Fils.*",
+    "*b*) Par la perfection des œuvres ; car, quiconque fait des œuvres de justice, est fils. Il est dit en saint Matthieu (V, 44) : *Aimez vos ennemis, afin que vous soyez les enfants de votre père qui est dans les Cieux.*",
+    "*c*) Par l’entrée dans la gloire ; et quant à l’âme, par la lumière de gloire. Saint Jean a écrit : *Au temps de la manifestation, nous lui serons semblables.* (I Joan., III.) Et quant au corps : *Car le Seigneur Jésus transformera notre corps si misérable.* (Phil., III, 21.) Saint Paul résume cela quand il dit : *Nous attendons l’adoption des enfants de Dieu.* (Rom., VIII, 23.)",
+    "Si donc on entend par le pouvoir de devenir fils de Dieu, la perfection des œuvres et l’entrée dans la gloire, il n’y a point de difficulté ; car, quand saint Jean dit que *Dieu leur a donné le pouvoir,* il l’entend du pouvoir de la grâce, par laquelle l’homme peut faire des œuvres de perfection et obtenir la gloire. Si on l’entend de l’infusion de la grâce, *Dieu a donné le pouvoir de devenir enfants de Dieu,* parce qu’il a donné le pouvoir de recevoir la grâce ; et cela, de deux façons :",
+    "1° En préparant la grâce et en l’offrant aux hommes, comme on dit de celui qui fait un livre et l’offre à lire à quelqu’un, qu’il donne le pouvoir de lire.",
+    "2° En agissant sur le libre arbitre de l’homme pour le faire consentir à recevoir la grâce ; « *Fais-nous revenir à toi,* en amenant notre volonté à t’aimer, *et nous reviendrons* ». (Thren., XXI.) Et cela s’appelle la motion intérieure, dont parle saint Paul : *Ceux qu’il a appelés,* en excitant intérieurement leur volonté à consentir à la grâce, *il les a aussi justifiés ;* en leur infusant la grâce.",
+    "Et comme par cette grâce, l’homme a le pouvoir de se conserver dans la filiation divine, on peut dire en un autre sens : *Il leur a donné,* c’est-à-dire à ceux qui le reçoivent, *le pouvoir de devenir enfants de Dieu,* c’est-à-dire, par la grâce, par laquelle ils ont la faculté de se conserver dans la filiation divine. *Quiconque est né de Dieu,* dit saint Jean, *ne commet point le péché, mais la grâce de Dieu,* par laquelle nous sommes régénérés en fils de Dieu, *le conserve.* (I Joan., III, 9.)",
+    "Ainsi donc, *il leur a donné le pouvoir de devenir enfants de Dieu,* par la grâce sanctifiante, par la perfection des œuvres, par l’obtention de la gloire ; et tout cela en préparant, en actionnant et en conservant la grâce.",
+    "*(Sur saint Jean, c. 1.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Une participation à la nature divine",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Quiconque a la grâce sanctifiante devient fils de Dieu. » Saint Thomas montre que la grâce n’est pas une vertu parmi d’autres. Les vertus acquises disposent l’homme selon sa nature humaine ; les vertus infuses le disposent à une fin plus haute, et donc **par rapport à une nature plus haute : la nature divine participée**, selon saint Pierre : « afin que vous deveniez participants de la nature divine ». **La grâce est cette participation**, une lumière d’où dérivent les vertus infuses, comme les vertus acquises se règlent sur la lumière naturelle de la raison ; c’est par elle que nous sommes régénérés en fils de Dieu (I-II, q. 110, a. 3)."
+      ],
+      "citation": {
+       "texte": "« Les vertus infuses disposent l’homme en vue d’une nature plus haute, c’est-à-dire de la nature divine participée. »",
+       "ref": "Somme théologique, I-II, q. 110, a. 3",
+       "url": "https://www.corpusthomisticum.org/sth2109.html#38465"
+      }
+     },
+     {
+      "titre": "Dieu meut le libre arbitre",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle dit que Dieu donne le pouvoir de recevoir la grâce en agissant sur le libre arbitre. Saint Thomas l’explique : c’est Dieu qui justifie l’impie, mais **il meut toutes choses selon la nature de chacune**, autrement les corps lourds, autrement les légers. Or l’homme a pour nature d’avoir le libre arbitre. Chez celui qui en a l’usage, Dieu ne meut donc pas à la justice sans un mouvement du libre arbitre : **il infuse le don de la grâce justifiante, et en même temps il meut le libre arbitre à l’accepter** (I-II, q. 113, a. 3). La grâce ne supprime pas la liberté ; elle la met en mouvement."
+      ]
+     },
+     {
+      "titre": "Persévérer jusqu’à la fin",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La grâce donne aussi, dit La Moelle, le pouvoir de se conserver dans la filiation. Saint Thomas distingue : la vertu de persévérance est infuse avec la grâce ; mais **l’acte de persévérer jusqu’à la mort demande, en plus, un secours gratuit de Dieu qui conserve l’homme dans le bien jusqu’au bout**. Car le libre arbitre, même réparé par la grâce, reste changeant, et il n’est pas en son pouvoir de se fixer immobile dans le bien : **le choix est souvent en notre pouvoir, non l’exécution** (II-II, q. 137, a. 4). Au seuil d’une année nouvelle, il faut demander chaque jour la grâce de persévérer."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La grâce est une participation à la nature divine : par elle nous sommes fils de Dieu.",
+    "Dieu infuse la grâce et meut en même temps le libre arbitre à l’accepter.",
+    "Persévérer jusqu’à la fin est un don qu’il faut demander chaque jour."
+   ],
+   "resolution": "Demander ce soir, pour l’année qui vient, la grâce de la persévérance finale, en ajoutant chaque jour de janvier un Ave Maria à cette intention.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 78-80",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; seules les erreurs manifestes de numérisation ou d’impression ont été corrigées (guillemet fermant superflu supprimé au point b). Trois références imprimées sont inexactes : Galates 4, 6 (et non IV, 16) ; Lamentations 5, 21 (et non « Thren., XXI ») ; la dernière citation est donnée par saint Thomas comme 1 Jean 5, 18 (et non III, 9).",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 1, lect. 6",
+     "detail": "Référence imprimée par La Moelle (Sur saint Jean, c. 1), exacte : commentaire de Jean 1, 12, que la méditation traduit fidèlement. Texte latin, Corpus Thomisticum (la page couvre le chapitre 1).",
+     "url": "https://www.corpusthomisticum.org/cih01.html#87424"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 110, a. 3",
+     "detail": "La grâce, participation à la nature divine ; texte latin, Corpus Thomisticum (I-II, q. 109-114) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2109.html#38465"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 113, a. 3",
+     "detail": "La justification requiert un mouvement du libre arbitre ; texte latin, Corpus Thomisticum (I-II, q. 109-114) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2109.html#38590"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 137, a. 4",
+     "detail": "La persévérance a besoin du secours de la grâce ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44557"
+    }
+   ]
+  }
  }
 }
