@@ -1,0 +1,214 @@
+{
+ "2027-01-01": {
+  "textes": {
+   "liturgie": {
+    "nom": "Octave de la Nativité de Notre-Seigneur",
+    "qualite": "Fête du Seigneur",
+    "classe": "Ire classe",
+    "couleur": "blanc",
+    "commemoraisons": []
+   },
+   "propre": {
+    "epitre": {
+     "reference": "Tite 2, 11-15",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Appáruit grátia Dei Salvatóris nostri ómnibus homínibus, erúdiens nos, ut, abnegántes impietátem et sæculária desidéria, sóbrie et iuste et pie vivámus in hoc sǽculo, exspectántes beátam spem et advéntum glóriæ magni Dei et Salvatóris nostri Iesu Christi: qui dedit semetípsum pro nobis: ut nos redímeret ab omni iniquitáte, et mundáret sibi pópulum acceptábilem, sectatórem bonórum óperum. Hæc lóquere et exhortáre: in Christo Iesu, Dómino nostro."
+     ],
+     "francais": [
+      "Car elle s’est manifestée la grâce de Dieu, source de salut pour tous les hommes ; elle nous enseigne à renoncer à l’impiété et aux convoitises mondaines, et à vivre dans le siècle présent avec tempérance, justice et piété, en attendant la bienheureuse espérance et l’apparition glorieuse de notre grand Dieu et Sauveur Jésus-Christ, qui s’est donné lui-même pour nous, afin de nous racheter de toute iniquité et de se faire, en nous purifiant, un peuple qui lui appartienne, et qui soit zélé pour les bonnes œuvres. Voilà ce que tu dois prêcher, recommander, dans le Christ Jésus, notre Seigneur."
+     ],
+     "note": "Le missel lit « Apparuit gratia Dei », sans le « car » de la Crampon. Au verset 15, il s’arrête à « Haec loquere et exhortare » et conclut par « in Christo Iesu, Domino nostro » (dans le Christ Jésus, notre Seigneur), traduit par Ad Fontes ; il omet « et revendiquer avec une pleine autorité. Que personne ne te méprise »."
+    },
+    "evangile": {
+     "reference": "Luc 2, 21",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Postquam consummáti sunt dies octo, ut circumciderétur Puer: vocátum est nomen eius Iesus, quod vocátum est ab Angelo, priúsquam in útero conciperétur."
+     ],
+     "francais": [
+      "Les huit jours étant accomplis, pour la circoncision de l’Enfant, il fut appelé Jésus, nom que l’ange lui avait donné avant qu’il eût été conçu dans le sein maternel."
+     ],
+     "note": "Le latin dit « vocatum est nomen eius Iesus, quod vocatum est ab Angelo » : le nom dont il fut appelé est celui dont l’ange l’avait appelé ; la Crampon rend par « nom que l’ange lui avait donné »."
+    }
+   },
+   "verset": {
+    "texte": "« Il fut appelé Jésus, nom que l’ange lui avait donné avant qu’il eût été conçu dans le sein maternel. »",
+    "ref": "Luc 2, 21"
+   },
+   "commentaire": {
+    "mode": "direct",
+    "portee": "Épître, Tite 2, 11-15, et Évangile, Luc 2, 21",
+    "verif": "Textes relus : saint Thomas, Super Epistolam ad Titum, cap. 2, lect. 3 ; Catena aurea in Lucam, cap. 2, lect. 6 (saint Cyrille, saint Bède, saint Athanase, Origène) ; Somme théologique, III, q. 37, a. 2, ad 2 et ad 3, et q. 35, a. 4 (Corpus Thomisticum) ; messe de l’octave de la Nativité, calendrier de 1960 (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : il s’est donné lui-même",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "À Noël, l’Église a lu cette épître pour chanter la grâce apparue ; elle la reprend au jour de l’octave, et la suite du texte regarde vers la croix. Saint Thomas distingue deux avènements : le premier fut **un avènement d’humilité**, le second sera **un avènement de gloire, quand sa divinité sera connue de tous**. Entre les deux, le chrétien vit dans l’attente, car même en vivant avec sobriété, justice et piété, il n’est pas encore au terme. Puis l’Apôtre montre l’œuvre de la grâce : « il s’est donné lui-même pour nous ». Le fruit en est double. **La libération** : par le péché, l’homme était devenu esclave du péché, et le Christ a satisfait par sa passion, nous rachetant non seulement de la faute d’origine, mais de toutes celles que chacun y a ajoutées par sa volonté. **La sanctification** : il s’est fait un peuple qui lui soit consacré, agréable à Dieu par une foi et une intention droites, et qui s’applique aux bonnes œuvres (Super Tit., ch. 2, leçon 3)."
+      ],
+      "citation": {
+       "texte": "« Le premier avènement fut d’humilité ; celui-là sera de gloire, parce que sa divinité sera connue de tous. »",
+       "ref": "Super Epistolam ad Titum, cap. 2, lect. 3",
+       "url": "https://www.corpusthomisticum.org/ctt.html#87921"
+      }
+     },
+     {
+      "titre": "L’Évangile avec les Pères : le huitième jour",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Catena aurea, où saint Thomas recueille les Pères, s’arrête sur ce verset. Saint Athanase explique que la circoncision **signifiait le dépouillement de la génération ancienne**, et figurait le baptême à venir : la figure a cessé quand est venu ce qu’elle signifiait. Saint Cyrille remarque que la circoncision se faisait le huitième jour, et que **le Christ ressuscita le huitième jour**, nous enseignant la circoncision spirituelle du baptême. Saint Bède voit dans cette résurrection la figure de notre double résurrection, de l’âme maintenant purifiée des vices, et du corps au dernier jour. Origène note que ce nom, digne de toute vénération, **ne devait pas être donné d’abord par les hommes** : il vient de l’ange. Et saint Bède conclut que les élus partagent ce nom : **comme ils sont appelés chrétiens du Christ, ils sont appelés sauvés du Sauveur** (Catena in Lucam, ch. 2, leçon 6)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : le nom de Sauveur",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’Épître parle de « notre grand Dieu et Sauveur Jésus-Christ » ; l’Évangile rapporte qu’on lui donna le nom de Jésus, qui signifie Sauveur. Commentant l’Épître, saint Thomas note qu’il est Sauveur **parce qu’il est venu pour cela, et que son nom même le porte**, selon l’ange : « il sauvera son peuple de ses péchés ». D’autres en Israël avaient déjà porté ce nom, objecte-t-on ; saint Thomas répond qu’il pouvait leur convenir parce qu’ils avaient apporté un salut particulier et temporel, mais que, **selon la raison d’un salut spirituel et universel, ce nom est propre au Christ** (III, q. 37, a. 2, ad 2). Et il fut donné le jour de la circoncision, comme Abraham reçut de Dieu en même temps son nom nouveau et le précepte de la circoncision, **et comme aujourd’hui encore on donne leur nom aux enfants au baptême** (ad 3)."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : la Mère de Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Au jour de l’octave, l’oraison se tourne vers Marie : « Ô Dieu, qui, par la virginité féconde de la bienheureuse Marie, avez accordé au genre humain les récompenses du salut éternel, faites que nous ressentions l’intercession de celle par qui nous avons mérité de recevoir l’auteur de la vie. » La postcommunion invoque à son tour « la bienheureuse Vierge Marie, Mère de Dieu ». Saint Thomas montre pourquoi ce titre est vrai : être conçu et naître s’attribue à la personne, selon la nature dans laquelle elle est conçue et naît ; or **dès le premier instant de la conception, la nature humaine a été assumée par la personne divine**. On peut donc dire en vérité que Dieu a été conçu et est né de la Vierge, **et ainsi la bienheureuse Vierge est vraiment appelée Mère de Dieu** (III, q. 35, a. 4)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Le Christ s’est donné lui-même pour nous libérer du péché et se faire un peuple consacré.",
+    "Le nom de Jésus, donné par l’ange, est le nom propre de celui qui apporte le salut spirituel et universel.",
+    "Marie est vraiment Mère de Dieu, car celui qu’elle a conçu est la personne du Verbe."
+   ],
+   "resolution": "Commencer l’année en consacrant à Jésus, par Marie, chacune de ses journées, et invoquer souvent son saint nom avec respect, notamment au début du travail.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Titum, cap. 2, lect. 3",
+     "detail": "Commentaire de Tite 2, 11-15 : les deux avènements, la libération et la sanctification ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/ctt.html#87921"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Catena aurea in Lucam, cap. 2, lect. 6",
+     "detail": "Saint Athanase, saint Cyrille, saint Bède et Origène sur Luc 2, 21 ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/clc012.html#85770"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 37, a. 2, ad 2 et ad 3",
+     "detail": "Le nom de Jésus, propre au Christ, donné le jour de la circoncision ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48484"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 35, a. 4",
+     "detail": "La bienheureuse Vierge est vraiment Mère de Dieu ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48360"
+    },
+    {
+     "label": "Missel romain de 1962, octave de la Nativité (1er janvier)",
+     "detail": "Ire classe, blanc ; introït « Puer natus est nobis », collecte « Deus, qui salutis aeternae, beatae Mariae virginitate fecunda », épître Tite 2, 11-15, graduel « Viderunt omnes », évangile Luc 2, 21 (renvoi au dimanche du Saint Nom de Jésus), secrète « Muneribus nostris », postcommunion « Haec nos communio », d’après les données libres du projet Divinum Officium (texte latin ; les rubriques de 1960 donnent le titre « Die Octavae Nativitatis Domini », Ire classe, sans commémoraisons).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-01.txt"
+    },
+    {
+     "label": "Missel romain, octave de la Nativité (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-01.txt"
+    },
+    {
+     "label": "Missel romain, évangile Luc 2, 21 (texte latin)",
+     "detail": "Évangile du formulaire auquel renvoie la messe du 1er janvier, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat2-0.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Tite 2, 11-15",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Tite"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 2, 21",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "Huit jours après Noël, l’Église célèbre l’octave de la Nativité. Le calendrier de 1960 lui donne ce titre et le rang de Ire classe ; elle s’appelait auparavant la Circoncision du Seigneur, et l’Évangile en garde le mystère : le huitième jour, l’Enfant fut circoncis selon la Loi et reçut le nom de Jésus, que l’ange avait annoncé. L’introït reprend le chant de Noël : « Un enfant nous est né, un fils nous a été donné. » L’épître est celle de la messe de la nuit : la grâce de Dieu notre Sauveur est apparue à tous les hommes. La collecte et la postcommunion se tournent vers la Vierge Marie, par la virginité féconde de laquelle nous avons reçu l’auteur de la vie, et l’invoquent comme Mère de Dieu. Le graduel chante : « Toutes les extrémités de la terre ont vu le salut de notre Dieu. » Le premier jour de l’année civile s’ouvre ainsi sous le nom de Jésus et la protection de sa Mère."
+   }
+  },
+  "meditation": {
+   "titre": "La Circoncision",
+   "texte": [
+    "*Les huit jours étant accomplis, l’enfant fut circoncis.* (Luc, 2, 21.)",
+    "Il y a plusieurs raisons pour lesquelles le Christ voulut être circoncis :",
+    "1° Pour nous recommander, par son exemple, la vertu d’obéissance. Aussi a-t-il été circoncis le huitième jour, selon la prescription de la loi. Cette circoncision, le Christ l’a reçue au temps où elle était encore prescrite. Même cet exemple nous pouvons l’imiter : à savoir, en accomplissant les préceptes qui nous régissent actuellement. *Pour toute chose,* dit l’Ecclésiaste, *il y a un temps favorable.* (VIII, 6.)",
+    "2° Pour ne pas rejeter le remède, par lequel la chair de péché, dont il prenait la ressemblance, avait coutume d’être purifiée. La circoncision signifiait que « l’on dépouillait l’ancienne génération ». De cet ancien état de choses, c’est par la Passion du Christ que nous sommes libérés. Aussi, la réalité de ce que représentait cette figure, ne fut-elle pleinement accomplie qu’à la Passion du Christ, et non à sa naissance. Avant la Passion, la circoncision demeurait donc en vigueur. Voilà pourquoi il convenait que le Christ, en tant que fils d’Abraham, se fît circoncire.",
+    "3° Pour libérer les autres du fardeau de la loi dont il prenait la charge, selon la parole de saint Paul aux Galates : *Dieu a envoyé son Fils formé sous la loi, afin d’affranchir ceux qui sont sous la loi.* (IV, 4.)",
+    "Si le Christ, par sa propre volonté, a pris notre mort, qui est l’effet du péché, alors qu’il n’avait en lui aucun péché, c’était pour nous délivrer de la mort, et nous faire mourir spirituellement au péché. Pareillement, s’il a pris la circoncision, qui est un remède contre le péché originel, alors qu’il n’avait pas le péché originel, c’était pour nous libérer du joug de la Loi, et produire en nous la circoncision spirituelle ; en d’autres termes, c’était pour accomplir la réalité de ce dont il prenait la figure.",
+    "En outre, d’après Origène, « si nous sommes morts et ressuscités avec le Christ, nous sommes aussi circoncis, d’une circoncision spirituelle, par le Christ. Nous n’avons donc pas besoin d’une circoncision charnelle ». C’est, du reste, ce qu’écrit saint Paul aux Colossiens : *Dans le Christ vous avez été circoncis non d’une circoncision faite de main d’homme, mais dans la circoncision de N.-S. J.-C.* (Col. 2, 2.)",
+    "*(III q. 35, a. 1.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Une obéissance qui va jusqu’à la croix",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle place en tête l’obéissance : l’Enfant se soumet à la Loi dès le huitième jour. Cette obéissance commencée dans la chair de l’Enfant s’achève au Calvaire. Saint Thomas montre qu’il fut très convenable que le Christ souffrît par obéissance. D’abord pour notre justification : **comme par la désobéissance d’un seul beaucoup ont été constitués pécheurs, ainsi par l’obéissance d’un seul beaucoup sont constitués justes**. Ensuite pour notre réconciliation, car sa mort fut un sacrifice très agréable à Dieu, et **l’obéissance passe avant tous les sacrifices**. Enfin pour sa victoire sur la mort et sur l’auteur de la mort : **un soldat ne peut vaincre s’il n’obéit à son chef** (III, q. 47, a. 2)."
+      ],
+      "citation": {
+       "texte": "« Le soldat ne peut vaincre s’il n’obéit à son chef ; ainsi l’homme Christ a obtenu la victoire parce qu’il fut obéissant à Dieu. »",
+       "ref": "Somme théologique, III, q. 47, a. 2",
+       "url": "https://www.corpusthomisticum.org/sth4046.html#48966"
+      }
+     },
+     {
+      "titre": "La circoncision, figure du baptême",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation parle d’une « circoncision spirituelle » qui rend inutile la circoncision charnelle. Saint Thomas montre le lien entre les deux rites. La circoncision était **une profession de la foi**, par laquelle les anciens étaient agrégés à l’assemblée des croyants ; elle préparait donc le baptême et le figurait (III, q. 70, a. 1). Elle conférait la grâce, mais autrement que le baptême : **elle la donnait en tant que signe de la foi en la passion du Christ à venir**, tandis que le baptême la confère par sa vertu propre, **comme instrument de la passion du Christ déjà accomplie** (III, q. 70, a. 4). Ce que l’Enfant reçoit aujourd’hui dans sa chair, nous l’avons reçu plus pleinement au baptême."
+      ]
+     },
+     {
+      "titre": "Sous la Loi, pour nous en libérer",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Dieu a envoyé son Fils, né sous la Loi. » Commentant ce verset, saint Thomas distingue deux manières d’être sous la Loi. L’une consiste seulement à l’observer, **et ainsi le Christ fut sous la Loi, car il fut circoncis et présenté au Temple**. L’autre consiste à être opprimé par la crainte de la Loi, et ainsi ni le Christ ni les hommes spirituels ne sont sous la Loi. Le fruit de cette soumission est double : **la libération**, pour ceux qui étaient sous la malédiction et le fardeau de la Loi, et **l’adoption**, car nous ne pouvons devenir fils adoptifs qu’en étant rendus conformes au Fils par nature (Super Gal., ch. 4, leçon 2)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "L’obéissance du Christ, commencée à la circoncision, s’achève sur la croix et nous justifie.",
+    "La circoncision professait la foi en la passion à venir ; le baptême agit par la passion accomplie.",
+    "Le Christ s’est soumis à la Loi pour nous en libérer et nous faire fils adoptifs."
+   ],
+   "resolution": "Choisir pour cette année un devoir d’état négligé et l’accomplir fidèlement chaque jour, par obéissance, en union avec l’Enfant circoncis.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 80-81",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte. Deux références imprimées sont inexactes : la méditation est tirée de la Somme théologique, III, q. 37, a. 1 (et non q. 35, a. 1) ; la citation aux Colossiens est Colossiens 2, 11 (et non 2, 2). La citation de l’Ecclésiaste suit la numérotation de la Vulgate (8, 6) ; celle des Galates couvre les versets 4, 4-5.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 37, a. 1",
+     "detail": "Référence imprimée par La Moelle (III q. 35, a. 1), inexacte : le texte traduit est la réponse de III, q. 37, a. 1 (cinquième, sixième et septième raisons), avec les solutions 1, 2 et 3. Texte latin, Corpus Thomisticum (III, q. 27-39).",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48474"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 47, a. 2",
+     "detail": "Le Christ a souffert par obéissance ; texte latin, Corpus Thomisticum (III, q. 46-52) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4046.html#48966"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 70, a. 1 et a. 4",
+     "detail": "La circoncision, préparation et figure du baptême ; comment elle conférait la grâce ; texte latin, Corpus Thomisticum (III, q. 66-71) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4066.html#50271"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Galatas, cap. 4, lect. 2",
+     "detail": "Commentaire de Galates 4, 4-5 : « né sous la Loi » ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cgl.html#87766"
+    }
+   ]
+  }
+ }
+}
