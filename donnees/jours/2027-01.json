@@ -210,5 +210,231 @@
     }
    ]
   }
+ },
+ "2027-01-02": {
+  "textes": {
+   "liturgie": {
+    "nom": "Férie du temps de Noël (2 janvier)",
+    "qualite": "Férie",
+    "classe": "IVe classe",
+    "couleur": "blanc",
+    "commemoraisons": []
+   },
+   "propre": {
+    "epitre": {
+     "reference": "Tite 2, 11-15",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Appáruit grátia Dei Salvatóris nostri ómnibus homínibus, erúdiens nos, ut, abnegántes impietátem et sæculária desidéria, sóbrie et iuste et pie vivámus in hoc sǽculo, exspectántes beátam spem et advéntum glóriæ magni Dei et Salvatóris nostri Iesu Christi: qui dedit semetípsum pro nobis: ut nos redímeret ab omni iniquitáte, et mundáret sibi pópulum acceptábilem, sectatórem bonórum óperum. Hæc lóquere et exhortáre: in Christo Iesu, Dómino nostro."
+     ],
+     "francais": [
+      "Car elle s’est manifestée la grâce de Dieu, source de salut pour tous les hommes ; elle nous enseigne à renoncer à l’impiété et aux convoitises mondaines, et à vivre dans le siècle présent avec tempérance, justice et piété, en attendant la bienheureuse espérance et l’apparition glorieuse de notre grand Dieu et Sauveur Jésus-Christ, qui s’est donné lui-même pour nous, afin de nous racheter de toute iniquité et de se faire, en nous purifiant, un peuple qui lui appartienne, et qui soit zélé pour les bonnes œuvres. Voilà ce que tu dois prêcher, recommander, dans le Christ Jésus, notre Seigneur."
+     ],
+     "note": "Le missel lit « Apparuit gratia Dei », sans le « car » de la Crampon. Au verset 15, il s’arrête à « Haec loquere et exhortare » et conclut par « in Christo Iesu, Domino nostro » (dans le Christ Jésus, notre Seigneur), traduit par Ad Fontes ; il omet « et revendiquer avec une pleine autorité. Que personne ne te méprise »."
+    },
+    "evangile": {
+     "reference": "Luc 2, 21",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Postquam consummáti sunt dies octo, ut circumciderétur Puer: vocátum est nomen eius Iesus, quod vocátum est ab Angelo, priúsquam in útero conciperétur."
+     ],
+     "francais": [
+      "Les huit jours étant accomplis, pour la circoncision de l’Enfant, il fut appelé Jésus, nom que l’ange lui avait donné avant qu’il eût été conçu dans le sein maternel."
+     ],
+     "note": "Le latin dit « vocatum est nomen eius Iesus, quod vocatum est ab Angelo » : le nom dont il fut appelé est celui dont l’ange l’avait appelé ; la Crampon rend par « nom que l’ange lui avait donné »."
+    }
+   },
+   "verset": {
+    "texte": "« Les huit jours étant accomplis, pour la circoncision de l’Enfant, il fut appelé Jésus. »",
+    "ref": "Luc 2, 21"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Épître, Tite 2, 11-15, et Évangile, Luc 2, 21",
+    "verif": "Textes relus : saint Thomas, Super Epistolam ad Titum, cap. 2, lect. 3 ; Super Matthaeum, cap. 1, lect. 5 ; Somme théologique, I-II, q. 106, a. 1 et q. 107, a. 4 ; III, q. 28, a. 2 (Corpus Thomisticum) ; messe du 2 janvier renvoyant à celle du 1er janvier (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : sobrement, justement, pieusement",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La grâce nous enseigne « à renoncer à l’impiété et aux convoitises mondaines ». Saint Thomas y voit tous les péchés : ou bien ils vont directement contre Dieu, et ce sont **les impiétés**, car la piété honore les parents et la patrie, et Dieu est notre premier Père ; ou bien ils consistent **dans le mauvais usage des choses temporelles**, et ce sont les convoitises du siècle. L’Apôtre dit ensuite le bien à faire : vivre **sobrement quant à soi, justement envers le prochain, pieusement envers Dieu**. La sobriété est une mesure : l’homme use avec la mesure de la raison des choses extérieures et de ses propres passions (Super Tit., ch. 2, leçon 3)."
+      ],
+      "citation": {
+       "texte": "« Sobrement quant à soi, justement envers le prochain, pieusement envers Dieu. »",
+       "ref": "Super Epistolam ad Titum, cap. 2, lect. 3",
+       "url": "https://www.corpusthomisticum.org/ctt.html#87921"
+      }
+     },
+     {
+      "titre": "L’Évangile : un nom imposé par Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’ange avait dit à Joseph : « Tu l’appelleras Jésus. » Saint Thomas rappelle que les Hébreux circoncisaient l’enfant le huitième jour et lui donnaient alors son nom ; Joseph en fut le ministre. L’ange ne dit pas « tu lui imposeras », mais « tu l’appelleras », **car le nom était déjà imposé par Dieu**. La raison en est donnée : « il sauvera son peuple de ses péchés ». Le livre des Juges dit souvent qu’un homme sauva Israël, mais de ses ennemis charnels ; **celui-ci sauve des péchés en les remettant, ce qui n’appartient qu’à Dieu**. Le même homme né de la Vierge et appelé Jésus est donc Dieu, contre Nestorius (Super Matthaeum, ch. 1, leçon 5)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : la Loi et la grâce",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’Évangile montre l’Enfant soumis à la Loi ; l’Épître annonce une grâce qui nous instruit. Saint Thomas enseigne que ce qui est principal dans la loi nouvelle, **c’est la grâce même de l’Esprit Saint, donnée par la foi au Christ** ; elle est d’abord une loi inscrite dans les cœurs, et seulement en second lieu une loi écrite (I-II, q. 106, a. 1). Est-elle plus légère que l’ancienne ? Quant aux œuvres extérieures, oui : **l’ancienne obligeait à de multiples cérémonies, la nouvelle n’ajoute que très peu** à la loi naturelle. Quant aux actes intérieurs, elle est plus exigeante, mais saint Augustin le dit : **ses commandements ne sont pas lourds pour qui aime** (I-II, q. 107, a. 4)."
+      ]
+     },
+     {
+      "titre": "À la lumière du jour : la virginité féconde",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le lendemain de l’octave, l’Église reprend la même messe et redit sa collecte : par la virginité féconde de Marie, Dieu a donné au genre humain les biens du salut éternel. Saint Thomas montre qu’il convenait que la Mère du Christ demeurât vierge en enfantant. D’abord à cause de celui qui naissait, le Verbe de Dieu : **comme notre verbe sort du cœur sans le corrompre**, le Verbe devait naître d’un sein inviolé. Ensuite à cause du but de l’Incarnation : **il venait ôter notre corruption**, et saint Augustin dit qu’il n’était pas permis que son avènement blessât l’intégrité, lui qui venait guérir ce qui était corrompu. Enfin pour ne pas diminuer l’honneur de sa mère, **lui qui avait commandé d’honorer les parents** (III, q. 28, a. 2)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Vivre sobrement quant à soi, justement envers le prochain, pieusement envers Dieu.",
+    "Jésus sauve des péchés en les remettant, ce qui n’appartient qu’à Dieu.",
+    "La loi nouvelle est d’abord la grâce de l’Esprit Saint ; ses commandements ne sont pas lourds pour qui aime."
+   ],
+   "resolution": "Faire ce soir un court examen sur les trois mots de l’Épître (sobrement, justement, pieusement) et choisir un point précis à corriger demain, en invoquant le nom de Jésus.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Titum, cap. 2, lect. 3",
+     "detail": "Commentaire direct de l’Épître (Tite 2, 12) : l’impiété, les convoitises du siècle, la sobriété, la justice et la piété ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/ctt.html#87921"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 1, lect. 5",
+     "detail": "Commentaire de Matthieu 1, 21 : le nom de Jésus imposé par Dieu, donné le jour de la circoncision ; texte latin, Corpus Thomisticum (Matthieu 1-2) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cma01.html#87328"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 106, a. 1",
+     "detail": "La loi nouvelle est principalement la grâce de l’Esprit Saint ; texte latin, Corpus Thomisticum (I-II, q. 106-108) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2106.html#38253"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 107, a. 4",
+     "detail": "La loi nouvelle est-elle plus lourde que l’ancienne ; texte latin, Corpus Thomisticum (I-II, q. 106-108) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2106.html#38314"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 28, a. 2",
+     "detail": "La Mère du Christ demeura vierge dans l’enfantement ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48077"
+    },
+    {
+     "label": "Missel romain de 1962, férie du temps de Noël (2 janvier)",
+     "detail": "IVe classe, blanc ; « Die secunda Ianuarii » : la messe est celle du 1er janvier (introït « Puer natus est nobis », collecte « Deus, qui salutis aeternae », épître Tite 2, 11-15, évangile Luc 2, 21), avec Gloria et préface de la Nativité, sans Credo, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat02.txt"
+    },
+    {
+     "label": "Missel romain de 1962, octave de la Nativité (1er janvier)",
+     "detail": "Formulaire auquel renvoie la férie, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-01.txt"
+    },
+    {
+     "label": "Divinum Officium, table des transferts (lettre dominicale c)",
+     "detail": "En 2027, le dimanche du Saint Nom de Jésus tombe le 3 janvier ; le samedi 2 janvier reste une férie.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/Tabulae/Transfer/c.txt"
+    },
+    {
+     "label": "Missel romain, octave de la Nativité (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-01.txt"
+    },
+    {
+     "label": "Missel romain, évangile Luc 2, 21 (texte latin)",
+     "detail": "Évangile du formulaire auquel renvoie la messe du 1er janvier, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat2-0.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Tite 2, 11-15",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Tite"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 2, 21",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "Le 2 janvier est une férie du temps de Noël. L’octave de la Nativité est achevée, mais l’Église en garde la lumière : elle reprend la messe du 1er janvier, avec le Gloria et la préface de la Nativité, sans le Credo. L’introït chante encore : « Un enfant nous est né, un fils nous a été donné ; l’empire est posé sur ses épaules. » La collecte rend grâces à Dieu qui, par la virginité féconde de la bienheureuse Marie, a donné au genre humain les biens du salut éternel, et demande de ressentir l’intercession de celle par qui nous avons reçu l’auteur de la vie. L’épître rappelle que la grâce de Dieu notre Sauveur est apparue à tous les hommes et nous apprend à vivre avec sobriété, justice et piété ; l’Évangile rapporte la circoncision de l’Enfant et le nom de Jésus que l’ange avait annoncé. Ce samedi prépare ainsi le dimanche du Saint Nom de Jésus, célébré demain."
+   }
+  },
+  "meditation": {
+   "titre": "Le Saint nom de Jésus",
+   "texte": [
+    "*Les huit jours étant accomplis, l’enfant fut circoncis et on lui donna le nom de Jésus.* (Luc, II, 21.)",
+    "Les noms que Dieu impose, symbolisent toujours un don gratuit qu’il accorde à ceux qui les portent. Ainsi pour Abraham; *Tu t’appelleras Abraham,* lui dit Dieu dans la Genèse, *car je t’ai établi Père de beaucoup de nations* (XVII, 5). Ce fut aussi le cas de saint Pierre : *Tu es Pierre,* lui déclare Jésus, *et sur cette pierre je bâtirai mon Eglise* (Matth., XVI, 18).",
+    "Comme on le lit dans la Genèse (XVII), Abraham a reçu tout à la fois l’imposition de son nom par Dieu, et l’ordre de la circoncision. Aussi, chez les Juifs, avait-on coutume de donner leur nom aux enfants, le jour même de la circoncision, comme si, avant la circoncision les enfants, n’avaient pas encore atteint leur être parfait; actuellement c’est aussi au baptême qu’on impose leur nom aux enfants.",
+    "Le nom qu’on donne aux hommes vient toujours d’une de leurs particularités. Par exemple, d’une circonstance de temps : on imposera le nom de tel saint à un enfant, parce qu’il est né le jour de la fête de ce saint. Ou bien d’une relation de parenté : on donnera à un enfant le nom de son père, ou de l’un de ses parents; c’est ainsi que les proches de Jean-Baptiste voulaient lui imposer *le nom de son père Zacharie* et non celui de Jean, parce qu’il n’y *avait personne dans la famille qui portât ce nom,* etc.",
+    "Le Christ, en tant qu’homme, ayant reçu ce rôle de la grâce, de sauver tous les hommes, c’est donc avec justesse, qu’on l’a appelé du nom de Jésus, qui veut dire *Sauveur;* ce nom, l’ange l’a annoncé, non seulement à la mère du Christ, mais aussi, à Joseph, qui devait être son père nourricier.",
+    "Isaïe (62, 2) avait annoncé : *On l’appellera d’un nom nouveau, que la bouche du Seigneur choisira.* Et cependant le nom de Jésus n’est pas un nom nouveau; car, il avait été donné à plusieurs personnages de l’Ancien Testament. Il est vrai que le nom de Jésus a pu convenir à des personnages qui ont vécu avant le Christ, pour un motif particulier : par exemple, parce qu’ils ont procuré quelque salut spécial et temporel. Mais, si on envisage le salut dans son sens spirituel et universel, le nom de Jésus est propre au Christ. Et c’est en ce sens que ce nom est « nouveau ».",
+    "*(III q. 37, a. 2.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Les noms que Dieu donne",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle cite Abraham et Pierre. Commentant le « Tu t’appelleras Céphas » de saint Jean, saint Thomas explique, après saint Jean Chrysostome, que **les noms imposés par Dieu désignent une éminence de grâce spirituelle**. Quand Dieu donne une grâce spéciale dès la naissance, le nom est donné dès l’origine, comme à Jean-Baptiste, nommé avant d’être né ; quand la grâce vient plus tard, le nom est changé alors, comme pour Abraham et Sara à la promesse, et pour Pierre, appelé à la foi et établi prince des apôtres. Saint Augustin ajoute que ce changement de nom manifestait un mystère : **en Pierre est figurée l’Église, bâtie sur la pierre ferme et immobile, le Christ** (Super Ioannem, ch. 1, leçon 15)."
+      ],
+      "citation": {
+       "texte": "« Les noms imposés par Dieu désignent une éminence de grâce spirituelle. »",
+       "ref": "Super Ioannem, cap. 1, lect. 15",
+       "url": "https://www.corpusthomisticum.org/cih01.html#87433"
+      }
+     },
+     {
+      "titre": "Sauveur de tous les hommes, à des degrés divers",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le Christ a reçu « de sauver tous les hommes ». Saint Thomas précise comment il est la tête de tous. Le corps mystique ne compte pas seulement ses membres actuels, mais aussi ceux qui le sont en puissance. Le Christ est donc tête de tous les hommes, **mais selon divers degrés** : d’abord de ceux qui lui sont unis par la gloire, puis par la charité, puis par la foi seule ; ensuite de ceux qui ne lui sont unis qu’en puissance, mais qui seront amenés à l’acte ; enfin de ceux qui ne le seront jamais. **Ceux-là, en quittant ce monde, cessent totalement d’être ses membres** (III, q. 8, a. 3). Le nom de Sauveur est universel ; il reste à le recevoir."
+      ]
+     },
+     {
+      "titre": "Prier au nom du Sauveur",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Si vous demandez quelque chose au Père en mon nom, il vous le donnera. » Saint Thomas relève dans cette promesse les conditions d’une bonne prière : demander des biens spirituels, ou des biens temporels rapportés aux spirituels ; persévérer ; prier ensemble ; demander avec une affection filiale ; avec humilité, avec foi, avec ordre. Et il explique le mot décisif : **« en mon nom », c’est-à-dire au nom du Sauveur ; demande en ce nom celui qui demande ce qui regarde le salut**, et de la manière dont il peut l’obtenir, car « il n’y a pas sous le ciel d’autre nom donné aux hommes par lequel nous devions être sauvés » (Super Ioannem, ch. 16, leçon 6)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Les noms que Dieu impose désignent une grâce ; celui de Jésus dit le salut de tous.",
+    "Le Christ est la tête de tous les hommes, mais selon des degrés divers : il faut lui être uni.",
+    "Prier au nom de Jésus, c’est demander ce qui regarde le salut."
+   ],
+   "resolution": "Ajouter aujourd’hui à chaque prière une demande précise faite « au nom de Jésus » pour le salut d’une âme, et la renouveler avec persévérance pendant toute la semaine.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 82-83",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 37, a. 2",
+     "detail": "Référence imprimée par La Moelle (III q. 37, a. 2), exacte : la méditation suit la réponse et les solutions 2 et 3, dans un ordre un peu différent. Texte latin, Corpus Thomisticum (III, q. 27-39).",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48482"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 1, lect. 15",
+     "detail": "Commentaire de Jean 1, 42 : pourquoi Simon reçoit le nom de Céphas ; texte latin, Corpus Thomisticum (la page couvre le chapitre 1) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cih01.html#87433"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 8, a. 3",
+     "detail": "Le Christ, tête de tous les hommes selon divers degrés ; texte latin, Corpus Thomisticum (III, q. 2-15) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4002.html#47210"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 16, lect. 6",
+     "detail": "Commentaire de Jean 16, 23 : demander au Père au nom du Sauveur ; texte latin, Corpus Thomisticum (Jean 13-17) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cih13.html#87531"
+    }
+   ]
+  }
  }
 }
