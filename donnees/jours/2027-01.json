@@ -436,5 +436,223 @@
     }
    ]
   }
+ },
+ "2027-01-03": {
+  "textes": {
+   "liturgie": {
+    "nom": "Le Très Saint Nom de Jésus",
+    "qualite": "Fête du Seigneur",
+    "classe": "IIe classe",
+    "couleur": "blanc",
+    "commemoraisons": []
+   },
+   "propre": {
+    "lecon": {
+     "titre": "Leçon",
+     "reference": "Actes 4, 8-12",
+     "incipit": "En ces jours-là :",
+     "latin": [
+      "In diébus illis: Petrus, replétus Spíritu Sancto, dixit: Príncipes pópuli et senióres, audíte: Si nos hódie diiudicámur in benefácto hóminis infírmi, in quo iste salvus factus est, notum sit ómnibus vobis et omni plebi Israël: quia in nómine Dómini nostri Iesu Christi Nazaréni, quem vos crucifixístis, quem Deus suscitávit a mórtuis, in hoc iste astat coram vobis sanus. Hic est lapis, qui reprobátus est a vobis ædificántibus: qui factus est in caput ánguli: et non est in alio áliquo salus. Nec enim aliud nomen est sub cœlo datum homínibus, in quo opórteat nos salvos fíeri."
+     ],
+     "francais": [
+      "Pierre, rempli du Saint-Esprit, leur dit : « Chefs du peuple et Anciens d’Israël : si l’on nous interroge aujourd’hui, sur un bienfait accordé à un infirme, pour savoir comment cet homme a été guéri, sachez-le bien, vous tous, et tout le peuple d’Israël : C’est par le nom de Jésus-Christ de Nazareth, que vous avez crucifié et que Dieu a ressuscité des morts, c’est par lui que cet homme se présente devant vous pleinement guéri. Ce Jésus est la pierre rejetée par vous de l’édifice, et qui est devenue la pierre angulaire. Et le salut n’est en aucun autre ; car il n’y a pas sous le ciel un autre nom qui ait été donné aux hommes, par lequel nous devions être sauvés. »"
+     ],
+     "note": "La Crampon ouvre le verset 8 par « Alors » et adresse le discours aux « Anciens d’Israël » ; le latin du missel dit « Principes populi et seniores, audite » (Chefs du peuple et Anciens, écoutez). Au verset 11, le latin porte « Hic est lapis » (c’est lui, la pierre), que la Crampon rend par « Ce Jésus est la pierre ». Au verset 10, le missel dit « in nomine Domini nostri Iesu Christi Nazareni » (par le nom de notre Seigneur Jésus-Christ de Nazareth)."
+    },
+    "evangile": {
+     "reference": "Luc 2, 21",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Postquam consummáti sunt dies octo, ut circumciderétur Puer: vocátum est nomen eius Iesus, quod vocátum est ab Angelo, priúsquam in útero conciperétur."
+     ],
+     "francais": [
+      "Les huit jours étant accomplis, pour la circoncision de l’Enfant, il fut appelé Jésus, nom que l’ange lui avait donné avant qu’il eût été conçu dans le sein maternel."
+     ],
+     "note": "Le latin dit « vocatum est nomen eius Iesus, quod vocatum est ab Angelo » : le nom dont il fut appelé est celui dont l’ange l’avait appelé ; la Crampon rend par « nom que l’ange lui avait donné »."
+    }
+   },
+   "verset": {
+    "texte": "« Les huit jours étant accomplis, pour la circoncision de l’Enfant, il fut appelé Jésus, nom que l’ange lui avait donné avant qu’il eût été conçu dans le sein maternel. »",
+    "ref": "Luc 2, 21"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Leçon, Actes 4, 8-12, et Évangile, Luc 2, 21",
+    "verif": "Textes relus : saint Thomas, Somme théologique, III, q. 26, a. 1 ; q. 37, a. 2, ad 1 ; q. 66, a. 6, ad 1 ; Super Epistolam ad Philippenses, cap. 2, lect. 3 (Corpus Thomisticum) ; messe et office du Très Saint Nom de Jésus, leçons de saint Bernard, table des transferts (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "La Leçon : un seul Médiateur",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Le salut n’est en aucun autre. » Pierre guérit le boiteux, mais il proteste que ce n’est pas par sa puissance : c’est par le nom de Jésus. Saint Thomas explique que l’office du médiateur est **d’unir ceux entre lesquels il se tient**. Or unir parfaitement les hommes à Dieu appartient au Christ, par qui ils sont réconciliés : **seul le Christ est le parfait médiateur entre Dieu et les hommes, parce qu’il a réconcilié le genre humain avec Dieu par sa mort**. Rien n’empêche d’appeler d’autres médiateurs en un sens relatif, **en tant qu’ils coopèrent à cette union, en disposant ou en servant** (III, q. 26, a. 1). Tel est Pierre devant le Sanhédrin : un ministre, qui renvoie au seul nom qui sauve."
+      ],
+      "citation": {
+       "texte": "« Seul le Christ est le parfait médiateur de Dieu et des hommes, en tant que par sa mort il a réconcilié le genre humain avec Dieu. »",
+       "ref": "Somme théologique, III, q. 26, a. 1",
+       "url": "https://www.corpusthomisticum.org/sth4016.html#47995"
+      }
+     },
+     {
+      "titre": "L’Évangile : tous les noms des prophètes",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Isaïe avait annoncé d’autres noms : Emmanuel, « Hâte-toi de prendre les dépouilles », Admirable, Conseiller. Saint Thomas montre qu’**ils signifient tous, d’une certaine manière, le nom de Jésus, qui veut dire salut**. Emmanuel, « Dieu avec nous », désigne **la cause du salut**, l’union de la nature divine et de la nature humaine dans la personne du Fils. « Prends les dépouilles » désigne **de qui il nous sauve** : du démon, dont il a enlevé les dépouilles. « Admirable, Conseiller, Dieu fort, Père du siècle à venir, Prince de la paix » désigne **le chemin et le terme du salut** : nous sommes conduits par le conseil et la puissance de Dieu à l’héritage du siècle futur, où sera la paix parfaite des enfants de Dieu (III, q. 37, a. 2, ad 1)."
+      ]
+     },
+     {
+      "titre": "Ce que la Leçon et l’Évangile disent ensemble : un nom rendu honorable",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Pierre parle devant ceux qui ont crucifié Jésus et qui lui défendront bientôt d’enseigner en ce nom. Saint Thomas rapporte que, dans l’Église primitive, les apôtres baptisaient au nom du Christ, par une révélation spéciale du Christ, **afin que le nom du Christ, qui était odieux aux Juifs et aux païens, fût rendu honorable**, parce qu’à son invocation l’Esprit Saint était donné dans le baptême (III, q. 66, a. 6, ad 1). Ce nom donné par l’ange au huitième jour, rejeté comme la pierre de l’édifice, est devenu celui par lequel les malades sont guéris et les âmes reçoivent l’Esprit. **La règle ordinaire demeure le baptême au nom de la Trinité** ; cette exception servait la gloire du nom de Jésus."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : le nom au-dessus de tout nom",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’introït chante : « Au nom de Jésus, que tout genou fléchisse. » Commentant ce passage, saint Thomas explique que plus la chose signifiée est haute, plus le nom est élevé : **le nom au-dessus de tout nom, c’est d’être appelé Dieu et de l’être**. Le Père l’a donné au Fils de toute éternité, et à l’homme Jésus par la grâce de l’union ; s’il est dit donné après la Passion, c’est qu’**il a été manifesté au monde par la résurrection**. Tous lui rendent hommage, par la génuflexion et par la confession de la bouche : les anges et les saints volontairement, selon le psaume de la communion, « toutes les nations viendront et glorifieront votre nom » ; **les démons et les damnés, malgré eux** (Super Philipp., ch. 2, leçon 3)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Seul le Christ est le parfait médiateur : les autres ne font que coopérer à son œuvre.",
+    "Tous les noms annoncés par les prophètes disent, chacun à sa manière, le salut que signifie Jésus.",
+    "Le nom au-dessus de tout nom, c’est d’être Dieu : toute créature lui rend hommage."
+   ],
+   "resolution": "Incliner la tête chaque fois qu’on prononce ou qu’on entend le nom de Jésus aujourd’hui, et réparer par une invocation chaque fois qu’on l’entend blasphémer.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 26, a. 1",
+     "detail": "Le Christ, seul parfait médiateur de Dieu et des hommes ; texte latin, Corpus Thomisticum (III, q. 16-26) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4016.html#47995"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 37, a. 2, ad 1",
+     "detail": "Les noms annoncés par les prophètes signifient le nom de Jésus ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48483"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 66, a. 6, ad 1",
+     "detail": "Pourquoi les apôtres baptisaient au nom du Christ ; texte latin, Corpus Thomisticum (III, q. 66-71) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4066.html#49930"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Philippenses, cap. 2, lect. 3",
+     "detail": "Commentaire de Philippiens 2, 9-11, texte de l’introït : le nom au-dessus de tout nom ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cpl.html#87838"
+    },
+    {
+     "label": "Missel romain de 1962, Très Saint Nom de Jésus (3 janvier 2027)",
+     "detail": "IIe classe, blanc ; introït « In nomine Iesu », collecte « Deus, qui unigenitum Filium tuum constituisti humani generis Salvatorem », leçon Actes 4, 8-12, évangile Luc 2, 21, communion « Omnes gentes », avec Gloria et Credo, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat2-0.txt"
+    },
+    {
+     "label": "Missel romain, Très Saint Nom de Jésus (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Tempora/Nat2-0.txt"
+    },
+    {
+     "label": "Divinum Officium, table des transferts (lettre dominicale c)",
+     "detail": "En 2027, la fête du Très Saint Nom de Jésus, fixée au dimanche entre le 2 et le 5 janvier, tombe le 3 janvier.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/Tabulae/Transfer/c.txt"
+    },
+    {
+     "label": "Bréviaire romain, office du Très Saint Nom de Jésus",
+     "detail": "Sermon 15 de saint Bernard sur le Cantique (leçons du deuxième nocturne), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Tempora/Nat2-0.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Actes 4, 8-12",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Actes_des_Ap%C3%B4tres"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 2, 21",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "Le dimanche qui tombe entre le 2 et le 5 janvier, ou à défaut le 2 janvier, l’Église célèbre le Très Saint Nom de Jésus. Huit jours après Noël, l’Enfant a reçu ce nom que l’ange avait annoncé ; la fête en honore la puissance et la douceur. L’introït reprend saint Paul : « Au nom de Jésus, que tout genou fléchisse, au ciel, sur la terre et aux enfers. » La collecte rappelle que Dieu a établi son Fils unique Sauveur du genre humain et a ordonné qu’on l’appelât Jésus, et demande de jouir au ciel de la vue de celui dont nous vénérons le nom sur la terre. Dans la leçon, Pierre déclare qu’il n’y a sous le ciel aucun autre nom par lequel nous devions être sauvés. Les leçons de l’office sont prises de saint Bernard : « Ton nom est une huile répandue » ; l’huile éclaire, nourrit et adoucit la douleur, et le nom de Jésus, prêché, médité et invoqué, est lumière, nourriture et remède."
+   }
+  },
+  "meditation": {
+   "titre": "Les utilités du Nom de Jésus",
+   "reserve": "Cette méditation ne repose pas sur une œuvre de saint Thomas : le traité <i>De humanitate Domini nostri Iesu Christi</i>, que La Moelle cite sous son nom, est publié par le Corpus Thomisticum comme l’œuvre d’un auteur inconnu ; le passage s’y lit à l’article 6. Le texte de La Moelle est donné tel quel ; le commentaire d’Ad Fontes, lui, ne s’appuie que sur des œuvres authentiques.",
+   "texte": [
+    "Le nom de Jésus a une vertu immense et multiple. Il est un refuge pour les pénitents, un remède pour les malades, un secours pour ceux qui luttent, un suffrage pour ceux qui prient; car, il confère le pardon des péchés, la grâce de la santé, la victoire dans les tentations, la force et la confiance pour le salut.",
+    "Quant à la rémission des péchés, saint Jean (1, 2, 12) dit : *Je vous écris, petits enfants, parce que vos péchés vous seront remis à cause de son nom.* A quoi saint Augustin ajoute : « Jésus, n’est-ce point le Sauveur? O Jésus, soyez-moi donc Jésus, à cause de vous-même. Veuillez ne pas considérer le mal qui est mien, au point d’oublier le bien qui est vôtre. Considérez que ce nom est imposé dans la circoncision de la chair, ce qui signifie que ceux-là seront sauvés qui seront circoncis dans leur esprit ». Et saint Bernard : « Il est nécessaire, mes frères, que nous soyons circoncis, afin de pouvoir ainsi recevoir le nom du salut, je veux dire, circoncis, non point selon la lettre, mais en esprit et en vérité ».",
+    "Quant à la grâce de la santé, le Cantique (I, 2) dit : *Ton nom est comme une huile épandue.* L’huile est un remède à la douleur, et ainsi le nom de Jésus. Saint Bernard : « O mon âme, vous avez un remède de choix, renfermé dans le vase de ce nom qui est le nom de Jésus, et qu’aucun fléau ne saurait mettre en échec ». Pierre de Ravenne : « C’est ce nom qui a rendu la vue aux aveugles, l’ouïe aux sourds, la marche aux boiteux, la parole aux muets, la vie aux morts ».",
+    "Quant à la victoire dans les tentations. Il est écrit aux Proverbes (18, 10) : *Le nom du Seigneur est une tour forte.* Et en saint Marc (ult. 17) : *En mon nom ils chasseront les démons.* En saint Luc (X, 17) : *Les disciples revinrent tout joyeux en disant : Maître, à cause de ton nom, les démons eux-mêmes nous sont soumis.* Pierre de Ravenne : « La vertu de ce nom de Jésus a mis en déroute toute la puissance des démons, et les a expulsés des possédés ».",
+    "Quant à la confiance salutaire, il est dit en saint Jean (XIV, 14) : *Si vous demandez quelque chose à mon Père en mon nom, il vous le donnera.* Saint Augustin dit à ce propos : « En mon nom qui est Jésus-Christ. Christ, signifie Roi; Christ, signifie Sauveur. Et par là, quoi que nous demandions, nous le demandons au nom du Sauveur; et il est Sauveur, non seulement quand il nous accorde ce que nous demandons, mais même quand il ne l’accorde pas; car, quand il voit que nous demandons quelque chose de contraire à notre salut, il se montre Sauveur en ne l’accordant pas. Le médecin sait bien quand le malade demande l’utile ou le nuisible à son salut; et, en ne faisant pas la volonté de celui qui demande, il le fait dans l’intérêt de la santé du malade ».",
+    "Il faut retenir une parole de saint Bernard, sur la Circoncision et l’imposition du nom de Jésus : « Quel mystère admirable et sublime! l’enfant est circoncis, et on l’appelle Jésus. Que signifie cette conjoncture? Voyez comment le Médiateur entre Dieu et les hommes, dès sa naissance, associe l’humain au divin, le sublime à l’infime. Il naît d’une femme, mais en la rendant féconde, il ne lui enlève pas la fleur de la virginité. Il est enveloppé de langes, mais ces langes sont honorés des cantiques angéliques. Il est couché dans une crèche, mais il fait briller dans le ciel une étoile. Et de même, la Circoncision démontre la vérité de la nature humaine, qu’il s’est unie personnellement, et son nom, qui est au-dessus de tout nom, démontre la gloire de sa Majesté ».",
+    "*(De l’humanité du Christ, c. 26.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Le pardon à cause de son nom",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Vos péchés vous sont remis à cause de son nom. » Le nom de Jésus pardonne parce qu’il désigne celui qui a souffert pour nous. Saint Thomas montre que **la passion du Christ est la cause propre de la rémission des péchés**, de trois manières. Elle nous provoque à la charité, par laquelle nous obtenons le pardon : « il lui est beaucoup pardonné, parce qu’elle a beaucoup aimé ». Elle nous rachète : **le Christ et son Église sont comptés comme une seule personne, la tête et les membres**, et la tête a payé pour les membres. Elle agit enfin par mode d’efficience, car **la chair du Christ est l’instrument de la divinité**, dont les souffrances opèrent avec une vertu divine pour chasser le péché (III, q. 49, a. 1)."
+      ],
+      "citation": {
+       "texte": "« La passion du Christ est la cause propre de la rémission des péchés. »",
+       "ref": "Somme théologique, III, q. 49, a. 1",
+       "url": "https://www.corpusthomisticum.org/sth4046.html#49058"
+      }
+     },
+     {
+      "titre": "Repousser l’ennemi par le nom de Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« En mon nom ils chasseront les démons. » Saint Thomas se demande s’il est permis d’adjurer les démons. On ne peut les adjurer par manière de prière, comme pour obtenir leur bienveillance : ce serait une sorte d’amitié avec eux. Mais **nous pouvons, en les adjurant par la vertu du nom divin, les repousser comme des ennemis**, afin qu’ils ne nous nuisent ni dans l’âme ni dans le corps, selon le pouvoir donné par le Christ : « Je vous ai donné le pouvoir de fouler aux pieds serpents et scorpions, et toute la puissance de l’ennemi. » Il n’est pas permis, en revanche, de les interroger pour apprendre d’eux ou obtenir d’eux quelque chose, **car ce serait entrer en société avec eux** (II-II, q. 90, a. 2)."
+      ]
+     },
+     {
+      "titre": "Demander ce qui sert au salut",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle fait dire à saint Augustin que le Sauveur exauce même en refusant. Saint Thomas règle ce que nous pouvons demander : **il est permis de demander ce qu’il est permis de désirer**. Les biens temporels peuvent être désirés, **non comme une fin, mais comme des appuis qui nous aident à tendre vers la béatitude**, parce qu’ils soutiennent la vie du corps et servent aux actes des vertus. Aussi, dit saint Augustin, celui qui veut le nécessaire de la vie, et rien de plus, ne le veut pas de façon inconvenante (II-II, q. 83, a. 6). Demander au nom de Jésus, c’est rapporter toute demande au salut ; ce qui en détournerait n’est pas demandé en son nom."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La passion du Christ est la cause propre de la rémission des péchés.",
+    "Par la vertu du nom divin, nous pouvons repousser le démon, jamais traiter avec lui.",
+    "Il est permis de demander ce qu’il est permis de désirer, en le rapportant au salut."
+   ],
+   "resolution": "Dans chaque tentation de la journée, invoquer aussitôt le nom de Jésus, et le soir revoir ses demandes à Dieu pour les rapporter toutes au salut.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 83-85",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée. La référence « saint Jean (XIV, 14) » est inexacte : les mots « si vous demandez quelque chose à mon Père en mon nom, il vous le donnera » sont en Jean 16, 23 (le latin du traité porte « Joan. 14 »). La référence finale « c. 26 » ne correspond pas à l’édition du Corpus Thomisticum, où le passage est l’article 6.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Référence imprimée par l’ouvrage : De l’humanité du Christ, c. 26",
+     "detail": "Le Corpus Thomisticum publie ce traité (De humanitate Domini nostri Iesu Christi), d’après l’édition de Parme (1864), comme l’œuvre d’un auteur inconnu (« Ignotus Auctor ») ; le passage traduit se lit à l’article 6 (« Sciendum vero, quod hoc nomen Iesus, est magnae et multae virtutis… »). La Moelle omet, après 1 Jean 2, 12, la citation d’Actes 10, 43.",
+     "url": "https://www.corpusthomisticum.org/xth.html#91168"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 49, a. 1",
+     "detail": "La passion du Christ, cause de la rémission des péchés ; texte latin, Corpus Thomisticum (III, q. 46-52) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4046.html#49058"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 90, a. 2",
+     "detail": "S’il est permis d’adjurer les démons ; texte latin, Corpus Thomisticum (II-II, q. 82-91) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3082.html#42942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 83, a. 6",
+     "detail": "S’il est permis de demander dans la prière des biens temporels ; texte latin, Corpus Thomisticum (II-II, q. 82-91) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3082.html#42507"
+    }
+   ]
+  }
  }
 }
