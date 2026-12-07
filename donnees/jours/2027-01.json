@@ -876,5 +876,243 @@
     }
    ]
   }
+ },
+ "2027-01-05": {
+  "textes": {
+   "liturgie": {
+    "nom": "Férie du temps de Noël (5 janvier)",
+    "qualite": "Férie",
+    "classe": "IVe classe",
+    "couleur": "blanc",
+    "commemoraisons": [
+     "saint Télesphore, pape et martyr"
+    ]
+   },
+   "propre": {
+    "epitre": {
+     "reference": "Tite 2, 11-15",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Appáruit grátia Dei Salvatóris nostri ómnibus homínibus, erúdiens nos, ut, abnegántes impietátem et sæculária desidéria, sóbrie et iuste et pie vivámus in hoc sǽculo, exspectántes beátam spem et advéntum glóriæ magni Dei et Salvatóris nostri Iesu Christi: qui dedit semetípsum pro nobis: ut nos redímeret ab omni iniquitáte, et mundáret sibi pópulum acceptábilem, sectatórem bonórum óperum. Hæc lóquere et exhortáre: in Christo Iesu, Dómino nostro."
+     ],
+     "francais": [
+      "Car elle s’est manifestée la grâce de Dieu, source de salut pour tous les hommes ; elle nous enseigne à renoncer à l’impiété et aux convoitises mondaines, et à vivre dans le siècle présent avec tempérance, justice et piété, en attendant la bienheureuse espérance et l’apparition glorieuse de notre grand Dieu et Sauveur Jésus-Christ, qui s’est donné lui-même pour nous, afin de nous racheter de toute iniquité et de se faire, en nous purifiant, un peuple qui lui appartienne, et qui soit zélé pour les bonnes œuvres. Voilà ce que tu dois prêcher, recommander, dans le Christ Jésus, notre Seigneur."
+     ],
+     "note": "Le missel lit « Apparuit gratia Dei », sans le « car » de la Crampon. Au verset 15, il s’arrête à « Haec loquere et exhortare » et conclut par « in Christo Iesu, Domino nostro » (dans le Christ Jésus, notre Seigneur), traduit par Ad Fontes ; il omet « et revendiquer avec une pleine autorité. Que personne ne te méprise »."
+    },
+    "evangile": {
+     "reference": "Luc 2, 21",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Postquam consummáti sunt dies octo, ut circumciderétur Puer: vocátum est nomen eius Iesus, quod vocátum est ab Angelo, priúsquam in útero conciperétur."
+     ],
+     "francais": [
+      "Les huit jours étant accomplis, pour la circoncision de l’Enfant, il fut appelé Jésus, nom que l’ange lui avait donné avant qu’il eût été conçu dans le sein maternel."
+     ],
+     "note": "Le latin dit « vocatum est nomen eius Iesus, quod vocatum est ab Angelo » : le nom dont il fut appelé est celui dont l’ange l’avait appelé ; la Crampon rend par « nom que l’ange lui avait donné »."
+    }
+   },
+   "verset": {
+    "texte": "« Il fut appelé Jésus, nom que l’ange lui avait donné avant qu’il eût été conçu dans le sein maternel. »",
+    "ref": "Luc 2, 21"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Épître, Tite 2, 11-15, et Évangile, Luc 2, 21",
+    "verif": "Textes relus : saint Thomas, Super Epistolam ad Titum, cap. 2, lect. 3 ; Somme théologique, III, q. 24, a. 1 et 3 ; q. 40, a. 4 ; In Symbolum Apostolorum, a. 9 (Corpus Thomisticum) ; messe du 5 janvier renvoyant à celle du 1er janvier, commémoraison de saint Télesphore (commun des souverains pontifes), calendrier, leçons de l’office propre de Rome (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : notre grand Dieu et Sauveur",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Saint Paul attend « l’avènement glorieux de notre grand Dieu et Sauveur Jésus-Christ ». Saint Thomas pèse chaque mot. **« Grand Dieu », contre Arius**, qui disait le Fils inférieur au Père : il est vraiment grand, « Dieu au-dessus de toutes choses, béni dans les siècles ». **« Sauveur »**, car c’est pour cela qu’il est venu, et son nom même le dit : « il sauvera son peuple de ses péchés ». **« Christ », c’est-à-dire oint** : ce mot fait entendre l’union de la divinité et de l’humanité. D’autres sont dits unis à Dieu parce qu’ils participent quelque chose de lui ; **mais au Christ, c’est la divinité elle-même qui est unie** (Super Tit., ch. 2, leçon 3). L’Enfant circoncis au huitième jour est ce grand Dieu."
+      ],
+      "citation": {
+       "texte": "« Il dit : de notre grand Dieu, contre Arius, qui a dit que le Fils n’est pas égal au Père. »",
+       "ref": "Super Epistolam ad Titum, cap. 2, lect. 3",
+       "url": "https://www.corpusthomisticum.org/ctt.html#87921"
+      }
+     },
+     {
+      "titre": "L’Évangile : avant qu’il fût conçu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le nom de Jésus fut donné « avant qu’il fût conçu dans le sein ». Saint Thomas enseigne que le Christ lui-même a été prédestiné : la prédestination est **une disposition préparée par Dieu de toute éternité pour ce qui doit se faire dans le temps par sa grâce** ; or c’est par la grâce d’union que, dans le temps, un homme est Dieu et Dieu est homme (III, q. 24, a. 1). Et sa prédestination est **le modèle de la nôtre** : il a été prédestiné à être Fils de Dieu par nature, nous à être fils adoptifs, par une ressemblance participée ; lui par grâce, sans aucun mérite précédent de sa nature humaine, nous par la grâce dont « nous avons tous reçu de sa plénitude » (a. 3)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : vivre selon la Loi pour en délivrer",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La grâce nous apprend à vivre avec justice ; l’Enfant, lui, se soumet à la Loi dès le huitième jour. Saint Thomas dit que **le Christ a vécu en tout selon les préceptes de la Loi**, et que sa circoncision en est le signe, car elle était la profession d’accomplir la Loi. Il l’a voulu pour quatre raisons : pour **approuver** la loi ancienne ; pour **la consommer et la terminer** en l’observant lui-même, montrant qu’elle était ordonnée à lui ; pour ôter aux Juifs l’occasion de le calomnier ; enfin **pour libérer les hommes de la servitude de la Loi** (III, q. 40, a. 4). Il porte le joug pour nous en décharger, et nous faire vivre dans la liberté de la grâce."
+      ]
+     },
+     {
+      "titre": "À la lumière du jour : une Église que rien ne renverse",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’Église fait mémoire de saint Télesphore, pape martyr, et prie Dieu qui l’a fondée sur la solidité de la pierre apostolique et la délivre de la terreur des portes de l’enfer. Saint Thomas montre que l’Église est ferme. Elle a de bons fondements : **le fondement principal est le Christ**, le fondement second, les apôtres et leur doctrine, et Pierre en est appelé le sommet. **Elle n’a jamais pu être détruite** : ni par les persécuteurs, car elle grandissait pendant les persécutions ; ni par les erreurs, car la vérité s’en manifestait davantage ; ni par les démons, car le Seigneur a dit : « Les portes de l’enfer ne prévaudront pas contre elle ». **L’Église de Pierre est toujours demeurée ferme dans la foi**, selon la prière du Christ : « J’ai prié pour toi, afin que ta foi ne défaille pas » (In Symbolum, a. 9)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "L’Enfant de la crèche est notre grand Dieu : au Christ, c’est la divinité même qui est unie.",
+    "La prédestination du Christ, Fils par nature, est le modèle de la nôtre, fils adoptifs par grâce.",
+    "Fondée sur le Christ et les apôtres, l’Église n’a jamais pu être renversée."
+   ],
+   "resolution": "Prier aujourd’hui pour le Pape et pour l’Église persécutée, en récitant le Credo avec une attention particulière à l’article « Je crois la sainte Église catholique ».",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Titum, cap. 2, lect. 3",
+     "detail": "Commentaire direct de l’Épître (Tite 2, 13) : « notre grand Dieu et Sauveur Jésus-Christ » ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/ctt.html#87921"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 24, a. 1 et 3",
+     "detail": "La prédestination du Christ, modèle de la nôtre ; texte latin, Corpus Thomisticum (III, q. 16-26) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4016.html#47913"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 40, a. 4",
+     "detail": "Le Christ a vécu selon la Loi ; texte latin, Corpus Thomisticum (III, q. 40-45) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4040.html#48655"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, In Symbolum Apostolorum, a. 9",
+     "detail": "La fermeté de l’Église, fondée sur le Christ et les apôtres ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/csv.html#86688"
+    },
+    {
+     "label": "Missel romain de 1962, férie du temps de Noël (5 janvier)",
+     "detail": "IVe classe, blanc ; « Die quinta Ianuarii » : la messe est celle du 1er janvier, avec Gloria et préface de la Nativité, sans Credo, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat05.txt"
+    },
+    {
+     "label": "Divinum Officium, calendrier de 1955 (5 janvier)",
+     "detail": "« S. Telesphori Papae et Martyris », commémoraison ; le calendrier de 1960 ne modifie pas ce jour.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/Tabulae/Kalendaria/1955.txt"
+    },
+    {
+     "label": "Missel romain, commun des souverains pontifes, oraisons de commémoraison",
+     "detail": "Collecte « Deus, qui Ecclesiam tuam, in apostolicae petrae soliditate fundatam, ab infernarum eruis terrore portarum », pour la commémoraison d’un pape martyr, texte latin et français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C2b.txt"
+    },
+    {
+     "label": "Office propre de Rome, saint Télesphore",
+     "detail": "Vie du saint (leçons du deuxième nocturne de l’office propre de la Ville), texte latin d’après les données libres du projet Divinum Officium ; traduction d’Ad Fontes.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Sancti/Urbis/01-05cc.txt"
+    },
+    {
+     "label": "Missel romain de 1962, octave de la Nativité (1er janvier)",
+     "detail": "Formulaire auquel renvoie la férie, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-01.txt"
+    },
+    {
+     "label": "Missel romain, octave de la Nativité (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-01.txt"
+    },
+    {
+     "label": "Missel romain, évangile Luc 2, 21 (texte latin)",
+     "detail": "Évangile du formulaire auquel renvoie la messe du 1er janvier, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Tempora/Nat2-0.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Tite 2, 11-15",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Tite"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 2, 21",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "Le 5 janvier, veille de l’Épiphanie, est une férie du temps de Noël. L’Église reprend encore la messe du 1er janvier, avec le Gloria et la préface de la Nativité : « Un enfant nous est né », la grâce de Dieu notre Sauveur apparue à tous les hommes, la circoncision de l’Enfant et le nom de Jésus. Elle fait mémoire de saint Télesphore, pape et martyr. Selon les leçons de l’office propre de Rome, il était grec, né à Thurium en Grande-Grèce, prêtre de l’Église romaine avant d’en devenir le pontife sous l’empereur Antonin le Pieux, au fort de la persécution. La tradition lui attribue la célébration de trois messes à Noël et l’usage de chanter à la messe l’hymne angélique, Gloria in excelsis Deo. Ardent à propager la foi, il fut décapité et enseveli au Vatican. Sa collecte demande que l’Église, fondée sur la pierre apostolique, demeure dans la vérité et soit gardée en sécurité."
+   }
+  },
+  "meditation": {
+   "titre": "Le fruit de la Bienheureuse Vierge Marie",
+   "texte": [
+    "*Et le fruit de votre sein est béni.* (Luc. I, 42).",
+    "Quelquefois, le pécheur demande aux choses ce qu’il ne peut obtenir, tandis que le juste l’obtient. *Le bien du pécheur est réservé au juste,* disent les Proverbes (XIII, 22). Ainsi, Eve a cueilli un fruit, et elle n’a pas trouvé en lui tout ce qu’elle voulait. La Bienheureuse Vierge, au contraire, a trouvé dans son fruit tout ce que Eve a désiré.",
+    "Et en effet, Eve a demandé au fruit trois choses :",
+    "1° Ce que le diable lui a promis mensongèrement, c’est-à-dire qu’ils seraient comme des dieux, connaissant le bien et le mal. *Vous serez comme des dieux,* leur dit ce menteur. Et il a menti parce qu’*il est menteur et le père du mensonge.* (Jo. VIII, 44). Après avoir mangé le fruit, Eve n’est pas devenue semblable à Dieu, mais plutôt dissemblable; car, en péchant, elle s’est écartée de Dieu qui était son salut, et elle a été chassée du Paradis. La Bienheureuse Vierge, au contraire, et tous les chrétiens, ont trouvé dans le fruit de son sein, l’assimilation avec Dieu : car, par Jésus-Christ, nous sommes unis à Dieu et nous lui sommes assimilés. *Nous sommes maintenant enfants de Dieu, et ce que nous serons un jour n’a pas encore été manifesté; mais, nous savons qu’au temps de cette manifestation, nous lui serons semblables, parce que nous le verrons tel qu’il est.* (I Joan. III, 2.)",
+    "2° Dans le fruit, Eve a cherché le plaisir : il lui paraissait bon à manger. Mais elle n’a pas trouvé de plaisir, parce qu’aussitôt elle a connu sa nudité et ressenti de la douleur. Tandis que dans le fruit de Marie, nous trouvons la douceur et le salut. *Celui qui mange ma chair, a la vie éternelle.* (Jo, VI, 55.)",
+    "3° Le fruit d’Eve était beau d’aspect; mais, bien plus beau est le fruit de Marie en qui les Anges désirent plonger leurs regards. *Vous êtes le plus beau des fils des hommes.* (Ps. 44, 3); et cela, parce qu’il est *la splendeur de la gloire du Père.* (Heb., I, 3.)",
+    "Eve n’a donc pas pu trouver, dans son fruit, ce qu’aucun pécheur ne saurait trouver, dans le péché. Et donc, ce que nous désirons, cherchons-le dans le fruit de Marie.",
+    "Et ce fruit est béni :",
+    "*a*) Par Dieu, parce que Dieu l’a tellement rempli de toute grâce qu’elle dérive jusqu’à nous, quand nous l’entourons de notre respect. *Béni soit Dieu le Père de Notre-Seigneur Jésus-Christ qui nous a bénis dans le Christ de toutes sortes de bénédictions spirituelles dans les cieux* (Ephés., I, 3).",
+    "*b*) Par les Anges et les hommes. *Que toute langue confesse, à la gloire de Dieu le Père, que Jésus-Christ est Seigneur.* (Phil., 2, 11.) *Bienheureux celui qui vient au nom du Seigneur.* (Ps. 117, 26.)",
+    "Ainsi donc la Bienheureuse Vierge est bénie; mais son fruit l’est davantage.",
+    "*(Salut. angél., exposit. I.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Dieu s’est fait homme pour faire l’homme Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Ève voulait être comme Dieu et s’en est éloignée ; par le fruit de Marie, dit La Moelle, nous sommes assimilés à Dieu. Saint Thomas l’explique en commentant le Credo : le Fils de Dieu n’est pas venu pour peu de chose ; **il a fait une sorte d’échange : il a pris un corps animé, il a daigné naître de la Vierge, pour nous donner part à sa divinité**, et ainsi **il s’est fait homme pour faire l’homme Dieu**. Cette pensée relève notre espérance et allume la charité : rien ne montre plus clairement l’amour de Dieu que de voir **le Créateur de toutes choses devenu créature, notre Seigneur devenu notre frère** (In Symbolum, a. 3)."
+      ],
+      "citation": {
+       "texte": "« Il s’est fait homme pour faire l’homme Dieu. »",
+       "ref": "In Symbolum Apostolorum, a. 3",
+       "url": "https://www.corpusthomisticum.org/csv.html#86676"
+      }
+     },
+     {
+      "titre": "Le fruit qui donne la vie éternelle",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Celui qui mange ma chair a la vie éternelle. » Saint Thomas montre que l’Eucharistie cause l’obtention de la vie éternelle, et par ce qu’elle contient et par la manière dont elle agit. Par ce qu’elle contient : **le Christ, qui par sa passion nous a ouvert l’accès de la vie éternelle**, et c’est pourquoi on dit à la consécration : « le sang de l’alliance nouvelle et éternelle ». Par la manière dont elle agit : **la réfection spirituelle et l’unité signifiées par le pain et le vin, nous les avons déjà, mais imparfaitement ; nous les aurons parfaitement dans la gloire**. Saint Augustin le dit : seul ce pain rend immortels et incorruptibles ceux qui le reçoivent, dans la société des saints (III, q. 79, a. 2)."
+      ]
+     },
+     {
+      "titre": "Le plus beau des enfants des hommes",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le fruit de Marie est beau, « parce qu’il est la splendeur de la gloire du Père ». Saint Thomas montre pourquoi la beauté s’approprie au Fils. **La beauté demande trois choses : l’intégrité, la juste proportion et l’éclat.** Le Fils a l’intégrité, car il possède en lui vraiment et parfaitement la nature du Père ; la proportion, **car il est l’image expresse du Père**, et l’on dit belle une image qui représente parfaitement ; l’éclat, **car il est le Verbe, lumière et splendeur de l’intelligence** (I, q. 39, a. 8). Les anges désirent contempler ce Fils ; Marie l’a porté dans ses bras."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Dieu s’est fait homme pour faire l’homme Dieu : le fruit de Marie nous rend semblables à Dieu.",
+    "L’Eucharistie nous donne déjà, imparfaitement, ce que la gloire donnera parfaitement.",
+    "Le Fils est beau : intégrité, proportion et éclat, splendeur de la gloire du Père."
+   ],
+   "resolution": "Dire aujourd’hui l’Ave Maria en s’arrêtant sur les mots « et Jésus, le fruit de vos entrailles, est béni », et préparer sa prochaine communion par un acte de désir.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 87-89",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Expositio Salutationis angelicae, a. 3",
+     "detail": "Référence imprimée par La Moelle (Salut. angél., exposit. I), inexacte : le passage est le troisième article, sur « Benedictus fructus ventris tui », que la méditation traduit en entier ; elle omet seulement, au point b, la citation d’Apocalypse 7, 12 (la bénédiction des anges). Texte latin, Corpus Thomisticum.",
+     "url": "https://www.corpusthomisticum.org/cst.html#86714"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, In Symbolum Apostolorum, a. 3",
+     "detail": "L’échange de l’Incarnation : Dieu fait homme pour faire l’homme Dieu ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/csv.html#86676"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 79, a. 2",
+     "detail": "L’Eucharistie cause l’obtention de la gloire ; texte latin, Corpus Thomisticum (III, q. 79) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4079.html#50820"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I, q. 39, a. 8",
+     "detail": "La beauté appropriée au Fils ; texte latin, Corpus Thomisticum (I, q. 28-43) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth1028.html#30062"
+    }
+   ]
+  }
  }
 }
