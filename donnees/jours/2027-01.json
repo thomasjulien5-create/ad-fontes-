@@ -1114,5 +1114,226 @@
     }
    ]
   }
+ },
+ "2027-01-06": {
+  "textes": {
+   "liturgie": {
+    "nom": "L’Épiphanie de Notre-Seigneur",
+    "qualite": "Fête du Seigneur",
+    "classe": "Ire classe",
+    "couleur": "blanc",
+    "commemoraisons": []
+   },
+   "propre": {
+    "lecon": {
+     "titre": "Leçon",
+     "reference": "Isaïe 60, 1-6",
+     "incipit": "Lecture du prophète Isaïe :",
+     "latin": [
+      "Surge, illumináre, Ierúsalem: quia venit lumen tuum, et glória Dómini super te orta est. Quia ecce, ténebræ opérient terram et calígo pópulos: super te autem oriétur Dóminus, et glória eius in te vidébitur. Et ambulábunt gentes in lúmine tuo, et reges in splendóre ortus tui. Leva in circúitu óculos tuos, et vide: omnes isti congregáti sunt, venérunt tibi: fílii tui de longe vénient, et fíliæ tuæ de látere surgent. Tunc vidébis et áfflues, mirábitur et dilatábitur cor tuum, quando convérsa fúerit ad te multitúdo maris, fortitúdo géntium vénerit tibi. Inundátio camelórum opériet te, dromedárii Mádian et Epha: omnes de Saba vénient, aurum et thus deferéntes, et laudem Dómino annuntiántes."
+     ],
+     "francais": [
+      "Lève-toi, et resplendis ! Car ta lumière paraît, et la gloire de Yahweh s’est levée sur toi. Voici que les ténèbres couvrent la terre, et une sombre obscurité les peuples ; mais sur toi Yahweh se lève, et sa gloire se manifeste sur toi. Les nations marchent vers ta lumière, et les rois vers la clarté de ton lever.",
+      "Lève tes regards autour de toi, et vois : Tous se rassemblent, ils viennent à toi ; tes fils viennent de loin, et tes filles sont portées sur les bras. Tu le verras alors, et tu seras radieuse ; ton cœur tressaillira et se dilatera ; car les richesses de la mer se dirigeront vers toi, les trésors des nations viendront à toi. Des multitudes de chameaux te couvriront, les dromadaires de Madian et d’Epha ; tous ceux de Saba viendront, ils apporteront de l’or et de l’encens, et publieront les louanges de Yahweh."
+     ],
+     "note": "La Crampon, traduite de l’hébreu, ne nomme pas Jérusalem au verset 1 ; le latin du missel dit « Surge, illuminare, Ierusalem » (Lève-toi, sois illuminée, Jérusalem). Au verset 4, le latin porte « filiae tuae de latere surgent » (tes filles se lèveront à tes côtés), là où la Crampon lit « tes filles sont portées sur les bras »."
+    },
+    "evangile": {
+     "reference": "Matthieu 2, 1-12",
+     "incipit": "Suite du saint Évangile selon saint Matthieu.",
+     "latin": [
+      "Cum natus esset Iesus in Béthlehem Iuda in diébus Heródis regis, ecce, Magi ab Oriénte venerunt Ierosólymam, dicéntes: Ubi est, qui natus est rex Iudæórum? Vidimus enim stellam eius in Oriénte, et vénimus adoráre eum. Audiens autem Heródes rex, turbatus est, et omnis Ierosólyma cum illo. Et cóngregans omnes principes sacerdotum et scribas pópuli, sciscitabátur ab eis, ubi Christus nasceretur. At illi dixérunt ei: In Béthlehem Iudæ: sic enim scriptum est per Prophétam: Et tu, Béthlehem terra Iuda, nequáquam mínima es in princípibus Iuda; ex te enim éxiet dux, qui regat pópulum meum Israël. Tunc Heródes, clam vocátis Magis, diligénter dídicit ab eis tempus stellæ, quæ appáruit eis: et mittens illos in Béthlehem, dixit: Ite, et interrogáte diligénter de púero: et cum invenéritis, renuntiáte mihi, ut et ego véniens adórem eum. Qui cum audíssent regem, abiérunt. Et ecce, stella, quam víderant in Oriénte, antecedébat eos, usque dum véniens staret supra, ubi erat Puer. Vidéntes autem stellam, gavísi sunt gáudio magno valde. Et intrántes domum, invenérunt Púerum cum María Matre eius, et procidéntes adoravérunt eum. Et, apértis thesáuris suis, obtulérunt ei múnera, aurum, thus et myrrham. Et respónso accépto in somnis, ne redírent ad Heródem, per aliam viam revérsi sunt in regiónem suam."
+     ],
+     "francais": [
+      "Jésus étant né à Bethléem de Judée, aux jours du roi Hérode, voici que des Mages arrivèrent d’Orient à Jérusalem, disant : « Où est le roi des Juifs qui vient de naître ? Car nous avons vu son étoile en Orient, et nous sommes venus l’adorer. » Ce que le roi Hérode ayant appris, il fut troublé, et tout Jérusalem avec lui. Il assembla tous les Princes des prêtres et les Scribes du peuple, et s’enquit auprès d’eux où devait naître le Christ. Ils lui dirent : « À Bethléem de Judée, selon ce qui a été écrit par le prophète : Et toi, Bethléem, terre de Juda, tu n’es pas la moindre parmi les principales villes de Juda, car de toi sortira un Chef qui doit paître Israël, mon peuple. »",
+      "Alors Hérode, ayant fait venir secrètement les Mages, apprit d’eux la date précise à laquelle l’étoile était apparue. Et il les envoya à Bethléem en disant : « Allez, informez-vous exactement de l’Enfant, et lorsque vous l’aurez trouvé, faites-le-moi savoir, afin que moi aussi j’aille l’adorer. » Ayant entendu les paroles du roi, ils partirent. Et voilà que l’étoile qu’ils avaient vue en Orient allait devant eux, jusqu’à ce que, venant au-dessus du lieu où était l’Enfant, elle s’arrêta. À la vue de l’étoile, ils se réjouirent d’une grande joie. Ils entrèrent dans la maison, trouvèrent l’Enfant avec Marie, sa mère, et, se prosternant, ils l’adorèrent ; puis, ouvrant leurs trésors, ils lui offrirent en présent de l’or, de l’encens et de la myrrhe. Mais ayant été avertis en songe de ne point retourner vers Hérode, ils regagnèrent leur pays par un autre chemin."
+     ],
+     "note": "Le missel prescrit de fléchir le genou aux mots « et procidentes adoraverunt eum » (et, se prosternant, ils l’adorèrent)."
+    }
+   },
+   "verset": {
+    "texte": "« Où est le roi des Juifs qui vient de naître ? Car nous avons vu son étoile en Orient, et nous sommes venus l’adorer. »",
+    "ref": "Matthieu 2, 2"
+   },
+   "commentaire": {
+    "mode": "direct",
+    "portee": "Leçon, Isaïe 60, 1-6, et Évangile, Matthieu 2, 1-12",
+    "verif": "Textes relus : saint Thomas, Super Isaiam, cap. 60 ; Super Matthaeum, cap. 2, lect. 1 ; Somme théologique, III, q. 36, a. 8, ad 4, et a. 7 (Corpus Thomisticum) ; messe et office de l’Épiphanie, sermon de saint Léon (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "La Leçon : la lumière de l’Église",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Lève-toi, sois illuminée, Jérusalem. » Saint Thomas lit d’abord la prophétie de la Jérusalem relevée après l’exil, puis de l’Église : **Jérusalem, c’est l’Église ; la lumière, c’est le Fils de Dieu**, qui se lève sur elle comme le soleil de justice, tandis que les ténèbres de l’infidélité couvrent les peuples. Les nations marchent dans cette lumière, c’est-à-dire dans la foi du Christ ; et l’or de Saba, dit-il, **s’est accompli au temps du Christ**, quand les Mages vinrent. Il énumère enfin les lumières dont l’Église est éclairée : **la sainte doctrine, l’intelligence spirituelle, la grâce, la gloire et la joie** (Super Is., ch. 60)."
+      ],
+      "citation": {
+       "texte": "« Jérusalem, c’est l’Église ; la lumière, c’est le Fils de Dieu. »",
+       "ref": "Super Isaiam, cap. 60",
+       "url": "https://www.corpusthomisticum.org/cis50.html#85020"
+      }
+     },
+     {
+      "titre": "L’Évangile : les prémices des nations",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Qui sont les Mages ? Dans la langue des Perses, explique saint Thomas, **le mot désigne des philosophes et des sages** ; ils vinrent à Jésus parce qu’ils reconnurent que leur sagesse venait de lui. **Ils sont les prémices des nations**, les premiers venus au Christ, et ils figurent notre propre état : ils tiennent pour sûr que le roi est né, et ils cherchent encore le lieu ; **nous aussi, nous tenons le Christ par la foi, et nous le cherchons par l’espérance**, car nous le verrons face à face. Et leur question, posée dans la ville même d’Hérode, montre **une foi intrépide** : « Ne craignez pas ceux qui tuent le corps » (Super Matthaeum, ch. 2, leçon 1)."
+      ]
+     },
+     {
+      "titre": "Ce que la Leçon et l’Évangile disent ensemble : l’or, l’encens et la myrrhe",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Isaïe annonçait « l’or et l’encens » ; les Mages y ajoutent la myrrhe. Saint Thomas, avec saint Jean Chrysostome, montre que, ne voyant rien de royal, ils se contentent du témoignage de l’étoile : **ils voient un homme, et reconnaissent Dieu**. Ils offrent des présents qui conviennent à sa dignité : **l’or comme au grand Roi, l’encens comme à Dieu, la myrrhe comme à celui qui doit mourir pour le salut de tous**. Et saint Grégoire en tire la leçon : offrons-lui l’or de la sagesse, l’encens de la prière, la myrrhe de la mortification de la chair (III, q. 36, a. 8, ad 4). La secrète le dit : l’Église n’offre plus ces dons, mais celui qu’ils signifiaient, Jésus-Christ immolé et reçu."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : l’étoile qui conduit",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La collecte rappelle que Dieu a révélé son Fils aux nations « sous la conduite d’une étoile ». Saint Thomas montre, après saint Jean Chrysostome, que **ce n’était pas une des étoiles du ciel** : elle allait du nord au midi, brillait en plein jour, se cachait à Jérusalem et reparaissait ensuite, avançait quand les Mages devaient marcher et s’arrêtait quand ils devaient s’arrêter, et descendait jusqu’à désigner la maison. **Le plus probable, dit-il, est qu’elle fut une étoile créée de nouveau**, dans l’air proche de la terre, et mue selon la volonté de Dieu ; saint Léon dit qu’elle tournait vers elle les yeux et les cœurs (III, q. 36, a. 7). La foi est notre étoile : elle nous conduit jusqu’à la contemplation promise."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Jérusalem, c’est l’Église ; sa lumière, c’est le Fils de Dieu.",
+    "Les Mages, prémices des nations, voient un homme et reconnaissent Dieu.",
+    "Offrir au Christ l’or de la sagesse, l’encens de la prière, la myrrhe de la mortification."
+   ],
+   "resolution": "Offrir aujourd’hui au Christ trois présents : un temps d’étude de la foi (l’or), une prière plus longue (l’encens), une privation volontaire (la myrrhe).",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super Isaiam, cap. 60",
+     "detail": "Commentaire direct de la Leçon (Isaïe 60, 1-6) ; texte latin, Corpus Thomisticum (Isaïe 50-66) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cis50.html#85020"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 2, lect. 1",
+     "detail": "Commentaire direct de l’Évangile (Matthieu 2, 1-2) : les Mages, prémices des nations ; texte latin, Corpus Thomisticum (Matthieu 1-2) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cma01.html#87330"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 36, a. 8, ad 4",
+     "detail": "Les présents des Mages ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48468"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 36, a. 7",
+     "detail": "Quelle fut l’étoile des Mages ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48455"
+    },
+    {
+     "label": "Missel romain de 1962, Épiphanie de Notre-Seigneur (6 janvier)",
+     "detail": "Ire classe, blanc ; introït « Ecce advenit », collecte « Deus, qui hodierna die Unigenitum tuum gentibus stella duce revelasti », leçon Isaïe 60, 1-6, évangile Matthieu 2, 1-12, secrète « Ecclesiae tuae », avec Gloria, Credo et préface de l’Épiphanie, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-06.txt"
+    },
+    {
+     "label": "Missel romain, Épiphanie (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-06.txt"
+    },
+    {
+     "label": "Bréviaire romain, office de l’Épiphanie",
+     "detail": "Sermon de saint Léon le Grand (leçons du deuxième nocturne), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-06.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Isaïe 60, 1-6",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Isa%C3%AFe"
+    },
+    {
+     "label": "Bible Crampon 1923, Matthieu 2, 1-12",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Matthieu"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "L’Épiphanie, ou manifestation du Seigneur, célèbre le jour où le Fils de Dieu fut révélé aux nations. L’introït salue sa venue : « Voici que vient le Seigneur souverain ; il a dans sa main la royauté, la puissance et l’empire. » La collecte rend grâces à Dieu qui, en ce jour, a révélé son Fils unique aux païens sous la conduite d’une étoile, et demande que, le connaissant déjà par la foi, nous soyons conduits jusqu’à contempler sa majesté. Isaïe voit les nations marcher vers la lumière de Jérusalem et ceux de Saba apporter l’or et l’encens ; l’Évangile raconte la venue des Mages, leur adoration et leurs présents. Saint Léon, dans les leçons de l’office, invite à reconnaître dans les Mages adorateurs du Christ les prémices de notre vocation et de notre foi. La secrète précise que l’Église n’offre plus l’or, l’encens et la myrrhe, mais celui que ces dons figuraient, Jésus-Christ immolé et reçu."
+   }
+  },
+  "meditation": {
+   "titre": "Epiphanie",
+   "reserve": "Cette méditation ne repose pas sur une œuvre de saint Thomas : le « Sermon pour l’Épiphanie » que La Moelle cite sous son nom est le sermon « Omnes de Saba venient » des <i>Sermones festivi</i> d’Aldobrandino Cavalcanti (Aldobrandinus de Cavalcantibus), que le Corpus Thomisticum range parmi les œuvres faussement attribuées à saint Thomas. Le texte de La Moelle est donné tel quel ; le commentaire d’Ad Fontes, lui, ne s’appuie que sur des œuvres authentiques.",
+   "texte": [
+    "*Tous ceux de Saba viendront, apportant de l’or et de l’encens.* (Is., LX, 6.)",
+    "Ces paroles s’entendent des Mages.",
+    "Au point de vue moral, on peut les entendre des pécheurs, qui sortent de l’état du péché, et reviennent à Dieu.",
+    "Trois choses sont nécessaires au pécheur :",
+    "1° Quitter le péché. *Tous ceux de Saba viendront;* Saba signifie captive ou captivité. C’est le symbole du péché, dans lequel les démons tiennent l’âme captive. *Je prends plaisir à la loi de Dieu, selon l’homme intérieur; mais je vois dans mes membres une autre loi, qui lutte contre la loi de ma raison, et qui me rend captif de la loi du péché qui est dans mes membres,* etc. (Rom., VII, 23.) *Ceux qui sont mes ennemis sans cause, m’ont donné la chasse comme à un passereau.* (Thren., III, 52.)",
+    "Le pécheur est un captif, car il tombe au pouvoir du démon, il est chargé de liens, jeté en prison, et affligé de mille autres maux. *Le méchant est pris dans ses propres iniquités, il est saisi par les liens de son péché.* (Prov., V, 22.) *L’ennemi me tient abattu par terre, il me relègue dans les lieux de ténèbres, comme ceux qui sont morts depuis longtemps; mon esprit défaille en moi, mon cœur est troublé dans ma poitrine.* (Ps. 143, 3.) *Sache donc et vois combien il est mauvais et amer, d’avoir abandonné ton Dieu et de n’avoir de moi aucune crainte.* (Jér., XI, 19.)",
+    "2° Faire de bonnes œuvres. C’est l’or et l’encens. A l’homme sont nécessaires : la bonne vie et la bonne renommée. Saint Augustin dit : « Deux choses me sont nécessaires : une bonne conscience et une bonne réputation. La conscience pour moi, la bonne réputation pour le prochain ».",
+    "L’or, signifie la bonne vie; l’encens, la bonne réputation.",
+    "3° Rendre grâce. L’âme convertie doit chanter un quadruple cantique : Un chant de triomphe, car elle est victorieuse du démon. *Au jour où Dieu te fera reposer de ton labeur, de tes anxiétés et de la dure servitude qu’on t’aura imposée, tu entonneras le chant de triomphe.* (Is., XIV, 3.)",
+    "Un chant nuptial, parce que le Christ l’a épousée. *Je te fiancerai à moi, pour toujours, dans la justice et le jugement, dans la grâce et la tendresse, je te fiancerai à moi dans la foi.* (Osée, 2, 29.)",
+    "Un chant joyeux, parce que le Roi des Cieux l’a ornée de la grâce des vertus et des dons. *Je te couvris des plus fins tissus, je t’ornai d’une parure et je mis sur ta tête un magnifique diadème.* (Ezech., XVI, 10.)",
+    "Enfin, un chant de fête, parce que toute la cour céleste se réjouit de sa conversion par un festin solennel. *Il y a de la joie devant les Anges de Dieu, pour un seul pécheur qui se repent.* (Luc., XV, 10.)",
+    "*(Sermon pour l’Epiphanie.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "La servitude du péché",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Saba signifie captivité. » Saint Thomas explique en quel sens celui qui pèche est esclave, alors qu’il agit de son propre gré. Chaque chose agit librement quand elle agit selon sa nature ; or **la nature de l’homme est d’être raisonnable**. Quand il agit selon la raison, il se meut lui-même : c’est la liberté. **Quand il pèche, il agit en dehors de la raison, comme mû par un autre** : c’est la servitude. Et cette servitude est la plus lourde, car on ne peut la fuir : **où que l’homme aille, il porte son péché en lui**, alors que l’esclave d’un homme peut s’enfuir. Seul le Fils peut en délivrer (Super Ioannem, ch. 8, leçon 4)."
+      ],
+      "citation": {
+       "texte": "« Quand il pèche, l’homme agit en dehors de la raison, et il est alors mû comme par un autre. »",
+       "ref": "Super Ioannem, cap. 8, lect. 4",
+       "url": "https://www.corpusthomisticum.org/cih07.html#87474"
+      }
+     },
+     {
+      "titre": "Le souci de la bonne renommée",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle cite saint Augustin : la conscience pour soi, la réputation pour le prochain. Saint Thomas règle ce désir. Être connu des autres n’ajoute rien à notre perfection, et ne doit donc pas être recherché pour soi-même. Mais la bonne renommée peut être utile : **pour que Dieu soit glorifié par les hommes, pour que les autres profitent du bien qu’ils voient**, ou pour que nous-mêmes, encouragés, persévérions et progressions. **Il est donc louable d’avoir souci de son bon nom et de faire le bien devant les hommes**, mais non de se complaire vainement dans leur louange (II-II, q. 132, a. 1, ad 3). L’encens monte vers Dieu en embaumant ceux qui l’entourent."
+      ]
+     },
+     {
+      "titre": "La reconnaissance du pécheur pardonné",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’âme convertie doit rendre grâces. Saint Thomas se demande qui est le plus tenu de rendre grâces à Dieu, l’innocent ou le pénitent. À regarder la grandeur du don, c’est l’innocent, qui a reçu davantage et plus continûment. Mais la reconnaissance regarde aussi **combien le don est gratuit** ; et en ce sens **le pénitent est plus tenu de rendre grâces que l’innocent**, car, alors qu’il méritait la peine, il a reçu la grâce : comme un petit don fait à un pauvre est plus grand pour lui qu’un grand don fait à un riche (II-II, q. 106, a. 2). C’est pourquoi le ciel fait fête pour un seul pécheur qui se repent."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Pécher, c’est agir hors de la raison : la servitude la plus lourde, qu’on porte partout avec soi.",
+    "Le souci du bon nom est louable pour la gloire de Dieu et le bien du prochain, non pour la vaine louange.",
+    "Le pécheur pardonné doit plus encore rendre grâces, car il a reçu plus gratuitement."
+   ],
+   "resolution": "Faire aujourd’hui un acte explicite d’action de grâces pour un péché pardonné, et réparer par une parole juste une atteinte faite à la réputation d’autrui.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 89-91",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée. Deux références imprimées sont inexactes : la citation « Sache donc et vois… » est en Jérémie 2, 19 (et non XI, 19) ; celle d’Osée est en Osée 2, 19-20 (et non 2, 29). Le psaume est donné selon la numérotation hébraïque (143, 3 ; Vulgate 142, 3).",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Référence imprimée par l’ouvrage : Sermon pour l’Épiphanie",
+     "detail": "Vérification faite sur le Corpus Thomisticum, le texte est le sermon « Omnes de Saba venient » (Aldobrandinus de Cavalcantibus, Sermones, pars 2, n. 14), que le Corpus publie parmi les œuvres faussement attribuées à saint Thomas (« Opera aliqua false adscripta Thomae »). La Moelle en suit le plan et omet plusieurs citations, ainsi que les quatre qualités de l’or et celles de l’encens.",
+     "url": "https://www.corpusthomisticum.org/xaw2.html#88661"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 8, lect. 4",
+     "detail": "Commentaire de Jean 8, 34 : celui qui commet le péché est esclave du péché ; texte latin, Corpus Thomisticum (Jean 7-11) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cih07.html#87474"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 132, a. 1, ad 3",
+     "detail": "Le désir légitime de la bonne renommée ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44379"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 106, a. 2",
+     "detail": "Le pénitent est plus tenu à l’action de grâces que l’innocent ; texte latin, Corpus Thomisticum (II-II, q. 106-108) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3106.html#43494"
+    }
+   ]
+  }
  }
 }
