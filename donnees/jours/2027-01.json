@@ -2647,5 +2647,216 @@
     }
    ]
   }
+ },
+ "2027-01-13": {
+  "textes": {
+   "liturgie": {
+    "nom": "Commémoraison du Baptême de Notre-Seigneur",
+    "qualite": "Fête du Seigneur",
+    "classe": "IIe classe",
+    "couleur": "blanc",
+    "commemoraisons": []
+   },
+   "propre": {
+    "lecon": {
+     "titre": "Leçon",
+     "reference": "Isaïe 60, 1-6",
+     "incipit": "Lecture du prophète Isaïe :",
+     "latin": [
+      "Surge, illumináre, Ierúsalem: quia venit lumen tuum, et glória Dómini super te orta est. Quia ecce, ténebræ opérient terram et calígo pópulos: super te autem oriétur Dóminus, et glória eius in te vidébitur. Et ambulábunt gentes in lúmine tuo, et reges in splendóre ortus tui. Leva in circúitu óculos tuos, et vide: omnes isti congregáti sunt, venérunt tibi: fílii tui de longe vénient, et fíliæ tuæ de látere surgent. Tunc vidébis et áfflues, mirábitur et dilatábitur cor tuum, quando convérsa fúerit ad te multitúdo maris, fortitúdo géntium vénerit tibi. Inundátio camelórum opériet te, dromedárii Mádian et Epha: omnes de Saba vénient, aurum et thus deferéntes, et laudem Dómino annuntiántes."
+     ],
+     "francais": [
+      "Lève-toi, et resplendis ! Car ta lumière paraît, et la gloire de Yahweh s’est levée sur toi. Voici que les ténèbres couvrent la terre, et une sombre obscurité les peuples ; mais sur toi Yahweh se lève, et sa gloire se manifeste sur toi. Les nations marchent vers ta lumière, et les rois vers la clarté de ton lever.",
+      "Lève tes regards autour de toi, et vois : Tous se rassemblent, ils viennent à toi ; tes fils viennent de loin, et tes filles sont portées sur les bras. Tu le verras alors, et tu seras radieuse ; ton cœur tressaillira et se dilatera ; car les richesses de la mer se dirigeront vers toi, les trésors des nations viendront à toi. Des multitudes de chameaux te couvriront, les dromadaires de Madian et d’Epha ; tous ceux de Saba viendront, ils apporteront de l’or et de l’encens, et publieront les louanges de Yahweh."
+     ],
+     "note": "La Crampon, traduite de l’hébreu, ne nomme pas Jérusalem au verset 1 ; le latin du missel dit « Surge, illuminare, Ierusalem » (Lève-toi, sois illuminée, Jérusalem). Au verset 4, le latin porte « filiae tuae de latere surgent » (tes filles se lèveront à tes côtés), là où la Crampon lit « tes filles sont portées sur les bras »."
+    },
+    "evangile": {
+     "reference": "Jean 1, 29-34",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Vidit Ioánnes Iesum veniéntem ad se, et ait: Ecce Agnus Dei, ecce, qui tollit peccátum mundi. Hic est, de quo dixi: Post me venit vir, qui ante me factus est: quia prior me erat. Et ego nesciébam eum, sed ut manifestétur in Israël, proptérea veni ego in aqua baptízans. Et testimónium perhíbuit Ioánnes, dicens: Quia vidi Spíritum descendéntem quasi colúmbam de coelo, et mansit super eum. Et ego nesciébam eum: sed qui misit me baptizáre in aqua, ille mihi dixit: Super quem víderis Spíritum descendéntem, et manéntem super eum, hic est, qui baptízat in Spíritu Sancto. Et ego vidi: et testimónium perhíbui, quia hic est Fílius Dei."
+     ],
+     "francais": [
+      "Jean vit Jésus qui venait vers lui, et il dit : « Voici l’agneau de Dieu, voici celui qui ôte le péché du monde. C’est de lui que j’ai dit : un homme vient après moi, qui est passé devant moi, parce qu’il était avant moi. Et moi, je ne le connaissais pas, mais c’est afin qu’il fût manifesté à Israël, que je suis venu baptiser dans l’eau. »",
+      "Et Jean rendit témoignage en disant : « J’ai vu l’Esprit descendre du ciel comme une colombe, et il s’est reposé sur lui. Et moi, je ne le connaissais pas ; mais celui qui m’a envoyé baptiser dans l’eau m’a dit : Celui sur qui tu verras l’Esprit descendre et se reposer, c’est lui qui baptise dans l’Esprit-Saint. Et moi j’ai vu et j’ai rendu témoignage que celui-là est le Fils de Dieu. »"
+     ],
+     "note": "La Crampon ouvre le verset 29 par « Le lendemain » ; le missel commence par « In illo tempore : Vidit Ioannes Iesum » (En ce temps-là, Jean vit Jésus). Au verset 30, le latin dit « Post me venit vir, qui ante me factus est » (après moi vient un homme qui a été placé avant moi)."
+    }
+   },
+   "verset": {
+    "texte": "« Voici l’agneau de Dieu, voici celui qui ôte le péché du monde. »",
+    "ref": "Jean 1, 29"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Leçon, Isaïe 60, 1-6, et Évangile, Jean 1, 29-34",
+    "verif": "Textes relus : saint Thomas, Somme théologique, III, q. 69, a. 5 ; Super Ioannem, cap. 1, lect. 14 ; Somme théologique, III, q. 39, a. 6 et a. 1 (Corpus Thomisticum) ; messe et office de la Commémoraison du Baptême, sermon de saint Grégoire de Nazianze (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "La Leçon : illuminés par le baptême",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Lève-toi, sois illuminée. » Les Pères ont appelé le baptême « illumination », et saint Grégoire de Nazianze, dans les leçons de ce jour, parle de la fête des saintes Lumières. Saint Thomas explique ce que le baptême produit. Par lui, on renaît à la vie spirituelle, et **la vie n’appartient qu’aux membres unis à la tête** : le baptisé est donc **incorporé au Christ comme un de ses membres**. Or de la tête dérivent dans les membres le sentiment et le mouvement ; ainsi, du Christ, **les baptisés reçoivent l’illumination quant à la connaissance de la vérité, et la fécondité des bonnes œuvres par l’infusion de la grâce** (III, q. 69, a. 5). La Jérusalem illuminée d’Isaïe, c’est l’âme baptisée."
+      ],
+      "citation": {
+       "texte": "« Les baptisés sont illuminés par le Christ quant à la connaissance de la vérité, et fécondés par lui de la fécondité des bonnes œuvres. »",
+       "ref": "Somme théologique, III, q. 69, a. 5",
+       "url": "https://www.corpusthomisticum.org/sth4066.html#50190"
+      }
+     },
+     {
+      "titre": "L’Évangile : l’Agneau de Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Voici l’agneau de Dieu. » Pourquoi Jean nomme-t-il l’agneau plutôt qu’une autre victime ? Saint Thomas rappelle que, parmi les sacrifices de la Loi, **un seul était quotidien et ne changeait jamais : l’agneau offert matin et soir** ; il était le sacrifice principal, comme le Christ est **le sacrifice principal**, auquel les souffrances des saints ne profitent qu’en s’y joignant. Il est l’agneau « de Dieu », parce que sa divinité donne à ce sacrifice la force de purifier, ou parce que le Père l’a fourni, comme Abraham le disait à Isaac : « Dieu pourvoira lui-même à l’agneau. » Il est agneau **par la pureté, par la douceur, et par le fruit**, car il nous vêt et nous nourrit. Et il « ôte » le péché, ce que le sang des taureaux ne pouvait faire (Super Ioannem, ch. 1, leçon 14)."
+      ]
+     },
+     {
+      "titre": "Ce que la Leçon et l’Évangile disent ensemble : l’Esprit qui descend",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Isaïe voyait la gloire du Seigneur se lever sur Jérusalem ; Jean voit l’Esprit descendre et demeurer sur Jésus. Saint Thomas explique, avec saint Jean Chrysostome, que **ce qui s’est passé au baptême du Christ appartient au mystère de tous ceux qui seraient baptisés ensuite**. Or **tous ceux qui reçoivent le baptême du Christ reçoivent l’Esprit Saint, à moins qu’ils ne s’en approchent avec feinte**, selon la parole : « Il vous baptisera dans l’Esprit Saint. » C’est pourquoi il convenait que l’Esprit descendît sur le Seigneur baptisé (III, q. 39, a. 6). La lumière promise à Jérusalem est l’Esprit donné aux enfants de l’Église."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : pourquoi le Christ a voulu être baptisé",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La collecte demande que celui que nous avons reconnu semblable à nous au-dehors nous réforme au-dedans. Saint Thomas donne les raisons du baptême du Christ. **Il ne voulait pas être purifié, mais purifier les eaux**, afin que, lavées par sa chair sans péché, elles reçoivent la force du baptême. Sans avoir besoin du baptême, **il avait pris une nature pécheresse dans la ressemblance de la chair du péché** ; et, selon saint Grégoire de Nazianze, il fut baptisé pour plonger dans l’eau tout le vieil Adam. Enfin **il voulut faire ce qu’il commandait à tous**, car la justice consiste à commencer soi-même ce que l’on veut que l’autre fasse (III, q. 39, a. 1)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Par le baptême, nous sommes membres du Christ, illuminés par lui et féconds en bonnes œuvres.",
+    "Le Christ est l’Agneau, le sacrifice principal, qui seul ôte le péché du monde.",
+    "Le Christ s’est fait baptiser pour sanctifier les eaux et faire d’abord ce qu’il commandait."
+   ],
+   "resolution": "Remercier Dieu aujourd’hui pour son propre baptême, si possible en en retrouvant la date, et renouveler par une prière les promesses baptismales.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 69, a. 5",
+     "detail": "Le baptême incorpore au Christ, illumine et féconde ; texte latin, Corpus Thomisticum (III, q. 66-71) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4066.html#50190"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 1, lect. 14",
+     "detail": "Commentaire direct de l’Évangile (Jean 1, 29) : l’Agneau de Dieu ; texte latin, Corpus Thomisticum (la page couvre le chapitre 1) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cih01.html#87432"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 39, a. 6 et a. 1",
+     "detail": "L’Esprit descendant sur le Christ baptisé ; pourquoi il convenait que le Christ fût baptisé ; texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48605"
+    },
+    {
+     "label": "Missel romain de 1962, Commémoraison du Baptême de Notre-Seigneur (13 janvier)",
+     "detail": "IIe classe, blanc ; collecte « Deus, cuius Unigenitus in substantia nostrae carnis apparuit », leçon Isaïe 60, 1-6 et chants de l’Épiphanie, évangile Jean 1, 29-34, avec Gloria, Credo et préface de l’Épiphanie, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-13.txt"
+    },
+    {
+     "label": "Missel romain, Commémoraison du Baptême (texte français)",
+     "detail": "Traduction française des pièces de la messe, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-13.txt"
+    },
+    {
+     "label": "Bréviaire romain, Commémoraison du Baptême du Seigneur",
+     "detail": "Sermon de saint Grégoire de Nazianze pour la fête des saintes Lumières (leçons du deuxième nocturne), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-13.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Isaïe 60, 1-6",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Isa%C3%AFe"
+    },
+    {
+     "label": "Bible Crampon 1923, Jean 1, 29-34",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Jean"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "Le 13 janvier, l’Église fait mémoire du Baptême de Notre-Seigneur, deuxième des manifestations du Christ que chante l’Épiphanie : l’adoration des Mages, le baptême au Jourdain, le premier miracle à Cana. La messe garde l’introït, la leçon d’Isaïe et les chants de l’Épiphanie ; l’Évangile donne le témoignage de Jean-Baptiste : « Voici l’Agneau de Dieu », et « j’ai vu l’Esprit descendre du ciel comme une colombe ». La collecte demande que celui dont le Fils unique a paru dans la substance de notre chair nous réforme intérieurement par celui que nous avons reconnu semblable à nous. Saint Grégoire de Nazianze, dans les leçons de l’office, s’écrie : « Le Christ est illuminé, bien plus, il nous illumine de son éclat ; le Christ est baptisé, descendons avec lui, afin de remonter avec lui. » Il ajoute que Jésus vint au Jourdain pour ensevelir le vieil Adam dans les eaux et les sanctifier pour ceux qui seraient baptisés."
+   }
+  },
+  "meditation": {
+   "titre": "L’intervention de Marie à Cana",
+   "texte": [
+    "*Le vin des noces étant épuisé, la Mère de Jésus lui dit : Ils n’ont plus de vin.* (Joan., II.)",
+    "Dans cette interpellation de Marie, trois choses sont à retenir :",
+    "1° La piété et la miséricorde de Marie. C’est le propre de la miséricorde de regarder effectivement le malheur d’autrui comme sien. « Miséricordieux » se dit de celui qui a le cœur apitoyé sur la misère d’autrui. *Qui est faible, que je ne sois faible aussi?* dit saint Paul (2 Cor., II, 29.)",
+    "Et donc, la Bienheureuse Vierge était toute miséricordieuse; elle voulait soulager le besoin des autres; et c’est pourquoi saint Jean raconte que *le vin étant épuisé, la Mère de Jésus lui dit : Ils n’ont plus de vin.*",
+    "2° Le respect de Marie pour le Christ. A cause de notre révérence envers Dieu, il suffit que nous lui exposions seulement nos besoins, selon ce que dit le Psalmiste : *Seigneur, tous mes désirs sont devant toi et mes soupirs ne te sont pas cachés.* (Ps. 37, 10.) Mais comment Dieu vient-il à notre secours, ce n’est pas à nous de nous en enquérir; car, comme dit saint Paul : *Nous ne savons pas ce que, selon nos besoins, nous devons demander dans nos prières.* (Rom., VIII, 26). Aussi, la Mère de Jésus lui expose simplement le besoin des autres, en disant : *Ils n’ont plus de vin.*",
+    "3° La sollicitude et la diligence de Marie; car, elle n’attend pas l’extrême nécessité : mais *le vin manquant,* c’est-à-dire allant manquer. C’est dans ce sens qu’il est dit de Dieu : *Jéhovah est un refuge pour l’opprimé, un refuge au temps de la détresse.* (Ps., IX, 10.)",
+    "Mais pourquoi jusqu’ici n’avait-elle point incité le Christ à faire des miracles? car, elle avait été instruite par l’Ange de sa puissance. Tout ce qu’elle avait vu s’accomplir autour de lui, et qu’elle conservait dans son cœur, le méditant sans cesse, tout l’avait confirmée dans le même sens.",
+    "La raison en est que jusque-là, Jésus vivait comme tout le monde. Et donc, en l’absence de toute circonstance opportune, Marie différa sagement d’intervenir. Mais maintenant, après le témoignage de Jean-Baptiste, après la conversion des disciples, elle provoqua, en toute confiance, Jésus à faire des miracles, figurant ainsi la synagogue qui est mère du Christ; car il est coutumier aux Juifs de demander des miracles. *Les Juifs exigent des miracles,* dit saint Paul (I Cor., 1, 22.)",
+    "*(Sur saint Jean, c. 2.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Prendre la misère d’autrui pour la sienne",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« C’est le propre de la miséricorde de regarder le malheur d’autrui comme sien. » Saint Thomas explique d’où naît la compassion. On ne s’attriste proprement que de son propre mal ; on s’attriste donc de la misère d’autrui **dans la mesure où on la regarde comme sienne**. Cela arrive de deux manières : **par l’union de l’affection, que fait l’amour** — celui qui aime tient son ami pour un autre lui-même, et souffre de son mal comme du sien, selon l’Apôtre : « Pleurez avec ceux qui pleurent » ; ou par une union réelle, quand le mal d’autrui est assez proche pour pouvoir nous atteindre (II-II, q. 30, a. 2). Marie, mère qui aime, voit le manque avant qu’on le lui dise."
+      ],
+      "citation": {
+       "texte": "« Celui qui aime tient son ami comme un autre lui-même, et il regarde son mal comme le sien. »",
+       "ref": "Somme théologique, II-II, q. 30, a. 2",
+       "url": "https://www.corpusthomisticum.org/sth3027.html#40236"
+      }
+     },
+     {
+      "titre": "Pourquoi exposer nos besoins à Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Marie se contente d’exposer le besoin : « Ils n’ont plus de vin. » Pourquoi prier, si Dieu sait tout et ne change pas ? Saint Thomas répond que **nous ne prions pas pour changer la disposition divine, mais pour obtenir ce que Dieu a disposé d’accomplir par les prières des saints**, de sorte que, selon saint Grégoire, les hommes méritent en demandant de recevoir ce que Dieu avait résolu de leur donner. Et **il n’est pas nécessaire de présenter nos prières à Dieu pour lui faire connaître nos besoins, mais pour que nous-mêmes considérions qu’il faut recourir au secours divin** (II-II, q. 83, a. 2 et ad 1). La prière de Marie est le modèle de cette confiance."
+      ]
+     },
+     {
+      "titre": "Les miracles, sceau de la vérité",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Marie provoque le premier miracle, « figurant la synagogue qui demande des signes ». Saint Thomas montre pourquoi Dieu donne de faire des miracles : **d’abord pour confirmer la vérité enseignée**, car ce qui dépasse la raison ne peut être prouvé par des raisons humaines, mais par un signe de la puissance divine, **comme une lettre scellée de l’anneau du roi** ; ensuite pour montrer la présence de Dieu dans l’homme par la grâce. Or il fallait manifester l’un et l’autre dans le Christ : que Dieu était en lui par la grâce d’union, et que sa doctrine venait de Dieu. **C’est pourquoi il convenait au plus haut point qu’il fît des miracles** (III, q. 43, a. 1). Cana ouvre la série des signes."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La miséricorde naît de l’amour qui regarde le malheur d’autrui comme le sien.",
+    "Nous prions non pour instruire Dieu, mais pour obtenir ce qu’il a voulu donner par la prière.",
+    "Les miracles du Christ sont le sceau de Dieu sur sa doctrine."
+   ],
+   "resolution": "Présenter aujourd’hui à Marie le besoin précis d’une personne de son entourage, simplement, comme à Cana : « Ils n’ont plus de vin. »",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 101-103",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée. La citation de saint Paul est en 2 Corinthiens 11, 29 (et non II, 29).",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 2, lect. 1",
+     "detail": "Référence imprimée par La Moelle (Sur saint Jean, c. 2), exacte : commentaire de Jean 2, 3, que la méditation traduit fidèlement ; elle omet la phrase d’introduction, où saint Thomas dit que la Mère du Christ « tint le rôle de médiatrice ». Texte latin, Corpus Thomisticum (Jean 2).",
+     "url": "https://www.corpusthomisticum.org/cih02.html#87435"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 30, a. 2",
+     "detail": "La cause de la miséricorde ; texte latin, Corpus Thomisticum (II-II, q. 27-33) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3027.html#40236"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 83, a. 2",
+     "detail": "Pourquoi prier ; texte latin, Corpus Thomisticum (II-II, q. 82-91) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3082.html#42474"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 43, a. 1",
+     "detail": "Pourquoi le Christ devait faire des miracles ; texte latin, Corpus Thomisticum (III, q. 40-45) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4040.html#48738"
+    }
+   ]
+  }
  }
 }
