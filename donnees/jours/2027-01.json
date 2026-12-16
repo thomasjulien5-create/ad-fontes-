@@ -2858,5 +2858,234 @@
     }
    ]
   }
+ },
+ "2027-01-14": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saint Hilaire",
+    "qualite": "Évêque, Confesseur et Docteur de l’Église",
+    "classe": "IIIe classe",
+    "couleur": "blanc",
+    "commemoraisons": [
+     "saint Félix, prêtre et martyr"
+    ]
+   },
+   "propre": {
+    "epitre": {
+     "titre": "Épître",
+     "reference": "II Timothée 4, 1-8",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Testíficor coram Deo, et Iesu Christo, qui iudicatúrus est vivos et mórtuos, per advéntum ipsíus et regnum eius: prǽdica verbum, insta opportúne, importune: árgue, óbsecra, íncrepa in omni patiéntia, et doctrína. Erit enim tempus, cum sanam doctrínam non sustinébunt, sed ad sua desidéria, coacervábunt sibi magistros, pruriéntes áuribus, et a veritáte quidem audítum avértent, ad fábulas autem converténtur. Tu vero vígila, in ómnibus labóra, opus fac Evangelístæ, ministérium tuum imple. Sóbrius esto. Ego enim iam delíbor, et tempus resolutiónis meæ instat. Bonum certámen certávi, cursum consummávi, fidem servávi. In réliquo repósita est mihi coróna iustítiæ, quam reddet mihi Dóminus in illa die, iustus iudex: non solum autem mihi, sed et iis, qui díligunt advéntum eius."
+     ],
+     "francais": [
+      "Je t’adjure devant Dieu et devant le Christ Jésus, qui doit juger les vivants et les morts, et par son apparition et son règne, prêche la parole, insiste à temps et à contretemps, reprends, menace, exhorte, avec une entière patience et toujours en instruisant. Car un temps viendra où les hommes ne supporteront plus la saine doctrine ; mais ils se donneront une foule de docteurs, suivant leurs convoitises et avides de ce qui peut chatouiller leurs oreilles ; ils les fermeront à la vérité pour les ouvrir à des fables. Mais toi, sois circonspect en toutes choses, endure la souffrance, fais l’œuvre d’un prédicateur de l’Évangile, sois tout entier à ton ministère. Car, pour moi, je sers déjà de libation, et le moment de mon départ est proche. J’ai combattu le bon combat, j’ai achevé ma course, j’ai gardé la foi ; il ne me reste plus qu’à recevoir la couronne de justice, que me donnera en ce jour-là le Seigneur, le juste Juge, et non seulement à moi, mais à tous ceux qui auront aimé son avènement."
+     ],
+     "note": "Au verset 5, la Crampon traduit sur le grec ; le latin du missel, que commente saint Thomas, dit : « Pour toi, veille, travaille en toutes choses, fais l’œuvre d’un évangéliste, remplis ton ministère. Sois sobre » (Tu vero vigila, in omnibus labora, opus fac Evangelistae, ministerium tuum imple. Sobrius esto). Traduction du latin par Ad Fontes."
+    },
+    "evangile": {
+     "reference": "Matthieu 5, 13-19",
+     "incipit": "En ce temps-là, Jésus dit à ses disciples :",
+     "latin": [
+      "In illo témpore: Dixit Iesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Ad níhilum valet ultra, nisi ut mittátur foras, et conculcétur ab homínibus. Vos estis lux mundi. Non potest cívitas abscóndi supra montem pósita. Neque accéndunt lucérnam, et ponunt eam sub módio, sed super candelábrum, ut lúceat ómnibus, qui in domo sunt. Sic luceat lux vestra coram homínibus, ut vídeant ópera vestra bona, et gloríficent Patrem vestrum, qui in cœlis est. Nolíte putáre, quóniam veni sólvere legem aut prophétas: non veni sólvere, sed adimplére. Amen, quippe dico vobis, donec tránseat cœlum et terra, iota unum aut unus apex non præteríbit a lege, donec ómnia fiant. Qui ergo sólverit unum de mandátis istis mínimis, et docúerit sic hómines, mínimus vocábitur in regno cœlórum: qui autem fécerit et docúerit, hic magnus vocábitur in regno cœlórum."
+     ],
+     "francais": [
+      "Vous êtes le sel de la terre. Si le sel s’affadit, avec quoi lui rendra-t-on sa saveur ? Il n’est plus bon à rien qu’à être jeté dehors et foulé aux pieds par les hommes. Vous êtes la lumière du monde. Une ville située au sommet d’une montagne ne peut être cachée ; et on n’allume pas une lampe pour la mettre sous le boisseau, mais sur le chandelier, et elle éclaire tous ceux qui sont dans la maison. Qu’ainsi votre lumière brille devant les hommes, afin que, voyant vos bonnes œuvres, ils glorifient votre Père qui est dans les cieux.",
+      "Ne pensez pas que je sois venu abolir la Loi ou les Prophètes ; je ne suis pas venu les abolir, mais les accomplir. Car, je vous le dis en vérité, jusqu’à ce que passent le ciel et la terre, un seul iota ou un seul trait de la Loi ne passera pas, que tout ne soit accompli. Celui donc qui aura violé un de ces moindres commandements, et appris aux hommes à faire de même, sera le moindre dans le royaume des cieux ; mais celui qui les aura pratiqués et enseignés, sera grand dans le royaume des cieux."
+     ]
+    }
+   },
+   "verset": {
+    "texte": "« Vous êtes la lumière du monde. »",
+    "ref": "Matthieu 5, 14"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Épître, II Timothée 4, 1-8, et Évangile, Matthieu 5, 13-19",
+    "verif": "Textes relus : saint Thomas, Super II Epistolam ad Timotheum, cap. 4, lect. 2 ; Super Matthaeum, cap. 5, v. 15 ; Somme contre les Gentils, I, c. 1, c. 2 et c. 8 (Corpus Thomisticum) ; messe « In medio » du commun des docteurs, commémoraison de saint Félix, leçons du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : « je suis déjà offert en libation »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Pour moi, je suis déjà offert en libation, et le temps de mon départ approche. » Saint Thomas explique le mot : dans les sacrifices anciens de liquides, on faisait **des prélibations**, une première offrande avant le sacrifice ; l’Apôtre appelle ainsi les souffrances qui le menacent, car **la passion des saints est une immolation**. Il parle d’une double « dissolution » : de l’âme qui quitte le corps, et du corps qui retourne en poussière. Puis il montre la différence entre la mort du juste et celle du pécheur : **l’impie meurt sans espérance, parce qu’il l’avait mise dans les choses qui passent ; le juste espère les biens éternels** (Super II Tim., ch. 4, leçon 2). Saint Hilaire, exilé pour la foi, a vécu cette offrande."
+      ],
+      "citation": {
+       "texte": "« La passion des saints est appelée une immolation. »",
+       "ref": "Super II Epistolam ad Timotheum, cap. 4, lect. 2",
+       "url": "https://www.corpusthomisticum.org/ct2.html#87912"
+      }
+     },
+     {
+      "titre": "L’Évangile : la lampe sous le boisseau",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« On n’allume pas une lampe pour la mettre sous le boisseau. » Saint Thomas donne plusieurs lectures. Avec saint Augustin, le boisseau, mesure des choses, signifie les biens corporels : **mettent la lampe sous le boisseau ceux qui font servir leur doctrine à un profit temporel**. Avec saint Jean Chrysostome, sens qu’il juge plus littéral, le boisseau figure les hommes du siècle : **la lampe est sous le boisseau quand la doctrine est cachée par crainte du monde**, contre quoi il cite Isaïe : « Qui es-tu pour craindre un homme mortel ? » Et si la lampe est le Christ, le boisseau peut être la Synagogue : **il ne s’est pas incarné pour se cacher en Judée, mais pour se manifester au monde entier** (Super Matthaeum, ch. 5, v. 15)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : le double office du sage",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Timothée doit « prêcher la parole » et « reprendre » ; les apôtres sont le sel et la lumière. Saint Thomas ouvre la Somme contre les Gentils par ce verset des Proverbes : « Ma bouche méditera la vérité, et mes lèvres détesteront l’impie. » Il en tire **le double office du sage** : **méditer la vérité divine et la dire**, et **combattre l’erreur qui lui est contraire**, car il appartient au même de rechercher un contraire et de repousser l’autre, comme la médecine qui produit la santé chasse la maladie. Et il rappelle que la Sagesse divine elle-même est venue dans la chair **pour rendre témoignage à la vérité** (Somme contre les Gentils, I, c. 1). Tel fut le ministère du docteur que l’Église fête aujourd’hui."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : saint Hilaire cité par saint Thomas",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "En tête de son œuvre contre les erreurs, saint Thomas reprend les mots de saint Hilaire comme sa propre devise : **« Je suis conscient de devoir à Dieu, comme le principal office de ma vie, que toutes mes paroles et toutes mes pensées parlent de lui »** (Somme contre les Gentils, I, c. 2). Et lorsqu’il montre comment la raison peut s’approcher des mystères qui la dépassent, il cite encore saint Hilaire, auteur des douze livres sur la Trinité écrits en exil : **« Commence en croyant, avance, persévère ; même si je sais que tu n’arriveras pas au terme, je me réjouirai de ton progrès »**, car celui qui poursuit pieusement l’infini progresse toujours, même sans l’atteindre (I, c. 8). La collecte demande d’avoir pour intercesseur au ciel celui qui fut pour nous un maître de vie."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La mort des saints est une offrande ; le juste meurt dans l’espérance des biens éternels.",
+    "La lampe est sous le boisseau quand on cache la doctrine par crainte du monde ou pour un profit.",
+    "Le sage médite la vérité et la dit, et il combat l’erreur qui lui est contraire."
+   ],
+   "resolution": "Faire aujourd’hui un acte de foi explicite en la Trinité, en récitant lentement le Gloria Patri, et ne pas taire la vérité par respect humain si l’occasion se présente.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super II Epistolam ad Timotheum, cap. 4, lect. 2",
+     "detail": "Commentaire direct de l’Épître (II Timothée 4, 6) : « iam delibor » ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/ct2.html#87912"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 5, v. 15",
+     "detail": "Commentaire direct de l’Évangile : la lampe sous le boisseau ; texte latin, Corpus Thomisticum (Matthieu 5, 10-48) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cma0510.html#87569"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme contre les Gentils, I, c. 1",
+     "detail": "Le double office du sage : dire la vérité, combattre l’erreur ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/scg1001.html#23495"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme contre les Gentils, I, c. 2",
+     "detail": "Saint Thomas fait sienne une parole de saint Hilaire (De Trinitate) ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/scg1001.html#23498"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme contre les Gentils, I, c. 8",
+     "detail": "Saint Thomas cite saint Hilaire sur la recherche pieuse des mystères ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/scg1001.html#23545"
+    },
+    {
+     "label": "Missel romain de 1962, saint Hilaire, évêque, confesseur et docteur (14 janvier)",
+     "detail": "IIIe classe, blanc ; messe « In medio Ecclesiae » du commun des docteurs, collecte « Deus, qui populo tuo aeternae salutis », épître II Timothée 4, 1-8, évangile Matthieu 5, 13-19, avec Gloria ; commémoraison de saint Félix, prêtre et martyr, collecte « Concede, quaesumus, omnipotens Deus », d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-14.txt"
+    },
+    {
+     "label": "Missel romain de 1962, commun des docteurs, messe « In medio »",
+     "detail": "Pièces de la messe, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C4a.txt"
+    },
+    {
+     "label": "Missel romain, commémoraison de saint Félix",
+     "detail": "Oraisons propres, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-14cc.txt"
+    },
+    {
+     "label": "Bréviaire romain, office de saint Hilaire et de saint Félix",
+     "detail": "Vie de saint Hilaire (leçons du deuxième nocturne) et de saint Félix (neuvième leçon), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-14.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, II Timothée 4, 1-8",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/2_Timoth%C3%A9e"
+    },
+    {
+     "label": "Bible Crampon 1923, Matthieu 5, 13-19",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Matthieu"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "Saint Hilaire, né en Aquitaine d’une noble famille, excella par la doctrine et l’éloquence. Marié, il vivait comme un moine, et ses vertus le firent élire évêque de Poitiers. Quand l’empereur Constance persécutait les catholiques pour les faire passer aux ariens, Hilaire leur résista comme un mur inébranlable ; relégué en Phrygie après le synode de Béziers, il y écrivit contre les ariens les douze livres sur la Trinité. Revenu dans son Église après quatre ans, il fut reçu à bras ouverts par la Gaule, selon saint Jérôme, et saint Martin, futur évêque de Tours, se mit à son école. L’Église l’honore comme docteur et prie de l’avoir pour intercesseur au ciel, lui qui fut un maître de vie sur la terre. Elle fait aussi mémoire de saint Félix, prêtre de Nole, qui, après avoir porté sur ses épaules son vieil évêque Maximien caché dans une forêt, échappa à ses persécuteurs, convertit beaucoup d’âmes et refusa l’épiscopat."
+   }
+  },
+  "meditation": {
+   "titre": "Le Bon Vin",
+   "texte": [
+    "*Tout le monde sert d’abord le bon vin... Toi, tu as gardé le bon vin jusqu’à présent.* (Joan., 2.)",
+    "Saint Jean Chrysostome fait remarquer que tous les miracles de Jésus-Christ ont été parfaits. Ainsi le paralytique est si parfaitement guéri qu’il se lève sur-le-champ, et que, prenant son grabat, il retourne dans sa maison. Il en est de même ici : ce n’est pas un vin quelconque qui est fait, de l’eau; mais le meilleur qui puisse être. De là, cette réponse du maître d’hôtel.",
+    "Or, ceci comporte un mystère.",
+    "**I**",
+    "Au sens mystique, quelqu’un est dit servir d’abord du bon vin, qui veut tromper les autres, et qui ne propose point d’abord l’erreur qu’il veut faire accepter; mais il allèche les auditeurs, afin qu’une fois grisés et décidés à le suivre jusqu’au bout, il manifeste sa perfidie. C’est de ce vin qu’il est dit : *Ne regardez point le vin lorsqu’il paraît clair, lorsque sa couleur brille dans le verre; il entre agréablement; mais, il mord à la fin, comme un serpent, et il répand son venin, comme un basilic.* (Prov., XXIII, 31.)",
+    "Mais, quelqu’un est dit servir d’abord le bon vin, qui, dès le principe de sa conversion, commençant à vivre saintement et surnaturellement, dégénère ensuite dans la vie charnelle. *Avez-vous si peu de sens qu’après avoir commencé par l’esprit, vous finissiez par la chair?* disait saint Paul aux Galates (III, 3.)",
+    "**II**",
+    "Mais le Christ ne sert point d’abord un vin agréable; car, dès le principe, il propose des choses amères et pénibles, selon cette parole : *Combien étroite la porte et resserrée la route qui conduit à la vie.* (Matth., VII, 14.)",
+    "Mais, plus on avance dans la foi au Christ et à sa doctrine, plus il y a de douceur et plus on éprouve de suavité : *Je vous montrerai la voie de la sagesse : je vous conduirai par les sentiers de l’équité, et lorsque vous y serez entrés, vos pas ne se trouveront plus resserrés.* (Prov. IV, 12.)",
+    "De même en ce monde, tous ceux qui veulent pieusement vivre en Jésus-Christ, éprouvent toutes sortes d’amertumes et de tribulations. C’est la prédiction rapportée par saint Jean : *En vérité, en vérité, je vous le dis, vous pleurerez et vous vous lamenterez et le monde se réjouira,* mais dans la vie future ils trouveront des délectations et des joies; aussi le texte ajoute : *mais votre tribulation se changera en joie.* (Joan. XVI, 20.)",
+    "Et saint Paul disait : *J’estime que les souffrances du temps présent sont sans proportion avec la gloire à venir, qui sera manifestée en vous.* (Rom., VIII, 18.)",
+    "*(Sur saint Jean, c. 2.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "L’erreur qui se présente sous l’apparence du bon vin",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle parle de celui qui ne propose pas d’abord l’erreur, mais allèche d’abord ses auditeurs. Saint Thomas montre ce qu’est l’hérésie. Celui qui a la vraie foi adhère au Christ en tout ce qui appartient vraiment à sa doctrine. On peut s’en écarter de deux manières : en refusant d’adhérer au Christ lui-même, comme les païens ; ou bien **en voulant adhérer au Christ, mais en choisissant non ce qu’il a vraiment transmis, mais ce que suggère son propre esprit**. **L’hérésie est cette espèce d’infidélité propre à ceux qui professent la foi du Christ, mais en corrompent les dogmes** (II-II, q. 11, a. 1). Saint Hilaire a démasqué ainsi l’arianisme."
+      ],
+      "citation": {
+       "texte": "« L’hérésie est une espèce d’infidélité qui appartient à ceux qui professent la foi du Christ, mais en corrompent les dogmes. »",
+       "ref": "Somme théologique, II-II, q. 11, a. 1",
+       "url": "https://www.corpusthomisticum.org/sth3001.html#39280"
+      }
+     },
+     {
+      "titre": "Commencer par l’esprit, finir par la chair",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Avez-vous si peu de sens qu’après avoir commencé par l’esprit, vous finissiez par la chair ? » Saint Thomas explique la folie des Galates : ils ont quitté ce qui était grand, l’Esprit Saint, pour s’attacher à ce qui est moindre. **Ils renversent l’ordre, car la voie de la perfection va de l’imparfait au parfait**, et ils font l’inverse. **Ils ressemblent à ceux qui commencent à servir Dieu dans la ferveur de l’esprit, puis défaillent dans la chair**, comme la statue de Nabuchodonosor, à la tête d’or et aux pieds d’argile. Et il cite l’Ecclésiastique : **l’homme saint demeure dans la sagesse comme le soleil, l’insensé change comme la lune** (Super Gal., ch. 3, leçon 2)."
+      ]
+     },
+     {
+      "titre": "La tristesse changée en joie",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Votre tristesse se changera en joie. » Commentant ce verset, saint Thomas l’applique d’abord aux apôtres, qui se réjouirent en voyant le Seigneur ressuscité, puis à tous les saints : **la tristesse de tous les saints se changera en la joie de la vie future**. « Ils allaient en pleurant, jetant la semence ; ils reviendront avec allégresse, portant leurs gerbes. » **Les saints pleurent au temps du mérite, en semant ; ils se réjouiront au temps de la récompense, en moissonnant.** Et le Seigneur donne l’image de la femme qui enfante : sa douleur est grande, mais elle ne s’en souvient plus, à cause de la joie de l’enfant (Super Ioannem, ch. 16, leçon 5). Le Christ garde le bon vin pour la fin."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "L’hérésie garde le nom du Christ mais choisit selon son propre esprit ce qu’elle en retient.",
+    "La voie de la perfection va de l’imparfait au parfait : il ne faut pas finir par la chair.",
+    "Les saints sèment dans les larmes et moissonneront dans la joie."
+   ],
+   "resolution": "Reprendre aujourd’hui, avec la ferveur des débuts, une pratique de piété abandonnée en cours de route.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 103-104",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; seules les erreurs manifestes d’impression ont été corrigées (point superflu après « Jésus-Christ » au point II). La citation des Proverbes couvre les versets 23, 31-32 ; celle du chapitre 4, les versets 11-12.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 2, lect. 1",
+     "detail": "Référence imprimée par La Moelle (Sur saint Jean, c. 2), exacte : commentaire de Jean 2, 10, traduit fidèlement. Texte latin, Corpus Thomisticum (Jean 2).",
+     "url": "https://www.corpusthomisticum.org/cih02.html#87435"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 11, a. 1",
+     "detail": "Ce qu’est l’hérésie ; texte latin, Corpus Thomisticum (II-II, q. 1-16) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3001.html#39280"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Galatas, cap. 3, lect. 2",
+     "detail": "Commentaire de Galates 3, 3 ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cgl.html#87757"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 16, lect. 5",
+     "detail": "Commentaire de Jean 16, 20-21 ; texte latin, Corpus Thomisticum (Jean 13-17) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cih13.html#87530"
+    }
+   ]
+  }
  }
 }
