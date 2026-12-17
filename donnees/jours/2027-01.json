@@ -3087,5 +3087,227 @@
     }
    ]
   }
+ },
+ "2027-01-15": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saint Paul, premier ermite",
+    "qualite": "Confesseur",
+    "classe": "IIIe classe",
+    "couleur": "blanc",
+    "commemoraisons": [
+     "saint Maur, abbé"
+    ]
+   },
+   "propre": {
+    "epitre": {
+     "titre": "Épître",
+     "reference": "Philippiens 3, 7-12",
+     "incipit": "Mes frères :",
+     "latin": [
+      "Fratres: Quæ mihi fuérunt lucra, hæc arbitrátus sum propter Christum detriménta. Verúmtamen exístimo ómnia detriméntum esse propter eminéntem sciéntiam Iesu Christi, Dómini mei: propter quem ómnia detriméntum feci et árbitror ut stércora, ut Christum lucrifáciam et invéniar in illo, non habens meam iustítiam, quæ ex lege est, sed illam, quæ ex fide est Christi Iesu: quæ ex Deo est iustítia in fide, ad cognoscéndum illum, et virtútem resurrectiónis eius, et societátem passiónum illíus: configurátus morti eius: si quo modo occúrram ad resurrectiónem, quæ est ex mórtuis: non quod iam accéperim aut iam perféctus sim: sequor autem, si quo modo comprehéndam, in quo et comprehénsus sum a Christo Iesu."
+     ],
+     "francais": [
+      "Mais ces titres qui étaient pour moi de précieux avantages, je les ai considérés comme un préjudice à cause du Christ. Oui certes, et même je tiens encore tout cela comme un préjudice, eu égard au prix éminent de la connaissance du Christ Jésus mon Seigneur. Pour son amour j’ai voulu tout perdre, regardant toutes choses comme de la balayure, afin de gagner le Christ, et d’être trouvé en lui, non avec ma propre justice, — c’est celle qui vient de la Loi, — mais avec celle qui naît de la foi dans le Christ, la justice qui vient de Dieu par la foi ; afin de le connaître, lui et la vertu de sa résurrection, d’être admis à la communion de ses souffrances, en lui devenant conforme dans sa mort, pour parvenir, si je le puis, à la résurrection des morts. Ce n’est pas que j’aie déjà saisi le prix, ou que j’aie déjà atteint la perfection ; mais je poursuis ma course pour tâcher de le saisir, puisque j’ai été saisi moi-même par le Christ."
+     ]
+    },
+    "evangile": {
+     "reference": "Matthieu 11, 25-30",
+     "incipit": "En ce temps-là, Jésus prit la parole et dit :",
+     "latin": [
+      "In illo témpore: Respóndens Iesus, dixit: Confíteor tibi, Pater, Dómine cæli et terræ, quia abscondísti hæc a sapiéntibus et prudéntibus, et revelásti ea párvulis. Ita, Pater: quóniam sic fuit plácitum ante te. Omnia mihi trádita sunt a Patre meo. Et nemo novit Fílium nisi Pater: neque Patrem quis novit nisi Fílius, et cui volúerit Fílius reveláre. Veníte ad me, omnes, qui laborátis et oneráti estis, et ego refíciam vos. Tóllite iugum meum super vos, et discite a me, quia mitis sum et húmilis corde: et inveniétis réquiem animábus vestris. Iugum enim meum suave est et onus meum leve."
+     ],
+     "francais": [
+      "« Je vous bénis, Père, Seigneur du ciel et de la terre, de ce que vous avez caché ces choses aux sages et aux prudents, et les avez révélées aux petits. Oui, Père, je vous bénis de ce qu’il vous a plu ainsi. Toutes choses m’ont été données par mon Père ; personne ne connaît le Fils, si ce n’est le Père, et personne ne connaît le Père, si ce n’est le Fils, et celui à qui le Fils a voulu le révéler. Venez à moi, vous tous qui êtes fatigués et ployez sous le fardeau, et je vous soulagerai. Prenez sur vous mon joug, et recevez mes leçons, car je suis doux et humble de cœur ; et vous trouverez le repos de vos âmes. Car mon joug est doux et mon fardeau léger. »"
+     ],
+     "note": "L’incipit liturgique traduit « Respondens Iesus, dixit » ; il remplace les premiers mots du v. 25 dans la Crampon (« En ce même temps, Jésus dit encore : »)."
+    }
+   },
+   "verset": {
+    "texte": "« Je vous bénis, Père, Seigneur du ciel et de la terre, de ce que vous avez caché ces choses aux sages et aux prudents, et les avez révélées aux petits. »",
+    "ref": "Matthieu 11, 25"
+   },
+   "commentaire": {
+    "mode": "direct",
+    "portee": "Épître, Philippiens 3, 7-12, et Évangile, Matthieu 11, 25-30",
+    "verif": "Textes relus : saint Thomas, Super Epistolam ad Philippenses, cap. 3, lect. 2 ; Super Matthaeum, cap. 11, lect. 3 ; Somme théologique, II-II, q. 186, a. 3 et q. 188, a. 8 (Corpus Thomisticum) ; messe de saint Paul ermite et commémoraison de saint Maur, leçons du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : connaître le Christ et lui être configuré",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le 19 octobre, ces versets ont montré ce que Paul quitte ; voyons ce qu’il cherche. « Le connaître, lui, et la puissance de sa résurrection, et la participation à ses souffrances. » Saint Thomas lit ces mots de deux manières. Sur le chemin, il faut connaître **sa personne**, vrai Dieu et vrai homme, **la gloire de sa résurrection**, et **la manière de l’imiter**, en partageant sa passion. Au terme, on connaîtra Dieu par son essence, le corps sera glorifié, et **l’on saura par expérience ce que vaut la communion à sa passion**. « Devenu conforme à sa mort » : souffrir pour la justice et la vérité comme le Christ ; et Paul dit « si je puis y parvenir », **à cause de la difficulté et de l’effort**, car étroite est la voie qui mène à la vie (Super Philip., ch. 3, leçon 2)."
+      ],
+      "citation": {
+       "texte": "« Par l’expérience, nous saurons combien vaut la participation à sa passion. »",
+       "ref": "Super Epistolam ad Philippenses, cap. 3, lect. 2",
+       "url": "https://www.corpusthomisticum.org/cpl.html#87841"
+      }
+     },
+     {
+      "titre": "L’Évangile : révélé aux petits",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Je vous rends grâces, Père. » Saint Thomas distingue trois confessions : de la foi, des péchés, et **de l’action de grâces** ; c’est cette dernière que le Christ fait ici, rendant grâces de la foi des disciples. Qui sont les petits ? **Les méprisés**, comme les pêcheurs que Dieu a choisis ; **les humbles**, qui pensent peu d’eux-mêmes, car « là où est l’humilité, là est la sagesse », dit saint Augustin ; **les simples**, selon saint Hilaire. Les sages et les prudents auxquels ces choses sont cachées sont ceux qui se fient à la sagesse de la chair, qui se vantent, ou qui ne cherchent que les choses de la chair (Super Matthaeum, ch. 11, leçon 3). Paul l’ermite, inconnu du monde, fut de ces petits."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : tout quitter pour suivre",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Paul tient tout pour perte afin de gagner le Christ ; le Christ appelle à prendre son joug. Saint Thomas montre pourquoi la pauvreté volontaire est le premier fondement de la vie parfaite. L’état religieux est **un exercice par lequel on parvient à la perfection de la charité** ; or il faut pour cela **détacher entièrement son affection des choses du monde**, car, dit saint Augustin, **« il t’aime moins, celui qui aime avec toi quelque chose qu’il n’aime pas pour toi »**. Et les biens possédés attachent plus que les biens désirés : les quitter, c’est comme se retrancher un membre. **C’est pourquoi le premier fondement pour acquérir la charité parfaite est la pauvreté volontaire** : « Va, vends tout ce que tu as, puis viens, suis-moi » (II-II, q. 186, a. 3)."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : la solitude des parfaits",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Saint Paul vécut près de cent ans seul au désert. Saint Thomas juge la vie solitaire : **la solitude, comme la pauvreté, n’est pas l’essence de la perfection, mais un instrument**, qui convient à la contemplation, selon Osée : « Je la conduirai au désert et je parlerai à son cœur. » Mais **le solitaire doit se suffire à lui-même**, ce qui est le propre de celui qui est déjà parfait, soit par un don singulier de Dieu, comme Jean-Baptiste au désert dès l’enfance, soit par un long exercice des vertus, qu’aide la vie commune. **La vie sociale est nécessaire pour s’exercer à la perfection ; la solitude convient à ceux qui sont déjà parfaits** (II-II, q. 188, a. 8). L’Église fait aussi mémoire de saint Maur, disciple de saint Benoît, qui grandit dans l’obéissance de la vie commune."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Connaître le Christ, c’est aussi partager sa passion pour avoir part à sa résurrection.",
+    "Le Père révèle ses secrets aux petits : aux humbles et aux simples.",
+    "La pauvreté volontaire est le premier fondement de la charité parfaite ; la solitude convient aux parfaits."
+   ],
+   "resolution": "Prendre aujourd’hui un temps de silence et de solitude, même bref, pour rendre grâces au Père comme le Christ, et se détacher d’un bien superflu.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Philippenses, cap. 3, lect. 2",
+     "detail": "Commentaire direct de l’Épître (Philippiens 3, 9-12) ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cpl.html#87841"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 11, lect. 3",
+     "detail": "Commentaire direct de l’Évangile (Matthieu 11, 25) ; texte latin, Corpus Thomisticum (la page couvre Matthieu 6, 19 à 12) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cml0619.html#87360"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 186, a. 3",
+     "detail": "La pauvreté volontaire, fondement de la perfection religieuse ; texte latin, Corpus Thomisticum (II-II, q. 183-189) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3183.html#46434"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 188, a. 8",
+     "detail": "La vie solitaire ; texte latin, Corpus Thomisticum (II-II, q. 183-189) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3183.html#46639"
+    },
+    {
+     "label": "Missel romain de 1962, saint Paul, premier ermite (15 janvier)",
+     "detail": "IIIe classe, blanc ; introït « Iustus ut palma » du commun des confesseurs non pontifes, collecte « Deus, qui nos beati N. Confessoris tui annua solemnitate laetificas », épître Philippiens 3, 7-12, évangile Matthieu 11, 25-30, avec Gloria ; commémoraison de saint Maur, abbé, collecte « Intercessio nos, quaesumus, Domine », d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-15.txt"
+    },
+    {
+     "label": "Missel romain, commémoraison de saint Maur, abbé",
+     "detail": "Commun des abbés, d’après les données libres du projet Divinum Officium (texte latin et français).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C5b.txt"
+    },
+    {
+     "label": "Bréviaire romain, office de saint Paul ermite et de saint Maur",
+     "detail": "Vie de saint Paul (leçons du deuxième nocturne) et de saint Maur (neuvième leçon), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-15.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Philippiens 3, 7-12",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Philippiens"
+    },
+    {
+     "label": "Bible Crampon 1923, Matthieu 11, 25-30",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Matthieu"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "Saint Paul, que l’Église appelle le premier ermite, naquit dans la basse Thébaïde et perdit ses parents à quinze ans. Pour échapper à la persécution de Dèce et de Valérien et servir Dieu plus librement, il se retira dans une grotte du désert, où un palmier le nourrit et le vêtit. Il y vécut jusqu’à cent treize ans. Averti par Dieu, saint Antoine vint le visiter ; ils se saluèrent par leur nom sans s’être jamais vus, et un corbeau, qui depuis soixante ans apportait à Paul la moitié d’un pain, en apporta un entier. Paul mourut peu après, à genoux, les mains étendues vers le ciel, et Antoine l’ensevelit avec l’aide de deux lions. L’Église fait aussi mémoire de saint Maur, disciple de saint Benoît, qui, sur l’ordre de son maître, marcha sur les eaux pour sauver le jeune Placide, puis fonda en Gaule un monastère qu’il gouverna quarante ans."
+   }
+  },
+  "meditation": {
+   "titre": "Le Saint Nom de Jésus",
+   "reserve": "Cette méditation ne repose pas sur une œuvre de saint Thomas. La première partie, que La Moelle rapporte à l’« Exposition sur l’Oraison dominicale », vient de l’article sur la première demande, perdu dans le texte de saint Thomas et remplacé, dans la tradition, par un commentaire d’Aldobrandino de Toscanella : le Corpus Thomisticum le publie sous le nom de cet auteur. La seconde partie, donnée comme un « Sermon », est le sermon « Vocatum est nomen eius Iesus » d’Aldobrandino Cavalcanti, que le Corpus range parmi les œuvres faussement attribuées à saint Thomas. Le texte de La Moelle est donné tel quel ; le commentaire d’Ad Fontes, lui, ne s’appuie que sur des œuvres authentiques.",
+   "texte": [
+    "1° C’est un nom admirable, parce qu’il opère des merveilles en toute créature : *Et voici les miracles qui accompagneront ceux qui auront cru : en mon nom, ils chasseront les démons, ils parleront de nouvelles langues, ils prendront les serpents, et s’ils boivent quelque breuvage mortel, il ne leur fera point de mal, ils imposeront les mains aux malades et les malades seront guéris.* (Marc ult., 17.)",
+    "2° C’est un nom aimable : *Le salut n’est en aucun autre nom; car, il n’y a pas sous le ciel un autre nom qui ait été donné aux hommes, par lequel nous devions être sauvés.* (Act., IV, 12.) Or, tout le monde doit aimer le salut. Exemple du Bienheureux Ignace qui a tant aimé le nom de Jésus que, sommé par Trajan de renier le nom du Christ, il répondit qu’on ne pourrait pas le lui enlever de la bouche. Et comme Trajan le menaçait de lui faire couper la tête et de lui enlever ainsi ce nom de la bouche, il répondait : « Soit, vous me l’enlèverez de la bouche, mais vous ne pourrez jamais me l’enlever du cœur; car, je porte ce nom gravé dans mon cœur, et c’est pourquoi je ne puis cesser de l’invoquer ». A ces mots, Trajan, voulant donner un démenti à cette affirmation du saint, lui fit couper la tête; on lui enleva ensuite le cœur, et on y trouva, gravé en lettres d’or, le nom de Jésus-Christ. Le saint martyr avait placé ce nom comme un sceau sur son cœur:",
+    "3° C’est un nom vénérable. *Dieu a souverainement élevé le Christ Jésus et lui a donné le nom qui est au-dessus de tout nom, afin qu’au nom de Jésus tout genou fléchisse dans les cieux, sur la terre et dans les enfers.* (Phil., 2, 10.) Dans les cieux, c’est-à-dire les Anges et les Bienheureux; sur la terre, ce sont les hommes qui vénèrent ce saint nom, par le désir de la gloire éternelle, ou par crainte de l’enfer; dans les enfers, ce sont les démons qui vénèrent par crainte servile.",
+    "4° C’est un nom ineffable, inexplicable, parce que toutes les langues défaillent; et c’est pourquoi il est expliqué, en quelque sorte, par les créatures et l’univers créé.",
+    "Il est appelé une pierre, à raison de sa solidité : *Sur cette pierre j’édifierai mon Eglise.* On l’appelle un feu parce qu’il purifie. De même que le feu épure les métaux, de même Dieu purifie le cœur des pécheurs. On l’appelle une lumière, parce qu’il illumine. Comme la lumière chasse les ténèbres, ainsi le nom de Jésus chasse les ténèbres de l’esprit.",
+    "*(Exposition sur l’Oraison dominicale.)*",
+    "C’est au nom de Jésus que nous devons marcher, prier, parler, agir, espérer. Citons quelques textes des Saints Livres. C’est le Prophète Michée qui écrit : *Tous les peuples marchent chacun au nom de son dieu, et nous, nous marchons au nom de Jéhovah notre Dieu, toujours et à jamais.* (Mich., IV, 5.) Saint Jean : *Si vous demandez quelque chose à mon Père en mon nom, il vous le donnera.* (XVI, 20.) *Heureux celui qui a mis son espérance dans le nom de Jéhovah* (Ps., 39, 5). Et saint Paul : *Quoi que ce soit que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père.* (Col., III, 17.)",
+    "Notons encore que le nom de Jésus doit être gardé dans notre cœur, parce qu’il est joie; qu’il faut l’avoir sur les lèvres parce qu’il est un cantique; et dans les oreilles, comme une mélodie; et dans les mains, comme une force; et l’inscrire sur notre front, comme un honneur.",
+    "Notons enfin l’efficacité multiple du nom de Jésus. C’est en lui que tout est créé, que les démons sont mis en fuite, que toutes les infirmités sont guéries, les pécheurs justifiés, les tristes réjouis, les tentés consolés, en lui que la grâce des justes est augmentée et que tous les élus sont sauvés.",
+    "*(Sermon.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "« Que votre nom soit sanctifié » : la première demande",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle commente le nom de Dieu à partir de la première demande du Pater. Saint Thomas montre pourquoi elle vient en premier. L’oraison dominicale est la plus parfaite, car elle demande tout ce que nous pouvons désirer droitement, **et dans l’ordre où il faut le désirer** ; elle n’apprend pas seulement à demander, **elle forme toute notre affection**. Or ce que l’on désire d’abord, c’est la fin, et notre fin est Dieu. Nous tendons vers lui de deux manières : en voulant sa gloire, et en voulant jouir de sa gloire. **La première demande, « que votre nom soit sanctifié », demande la gloire de Dieu**, et relève de l’amour par lequel nous aimons Dieu en lui-même (II-II, q. 83, a. 9)."
+      ],
+      "citation": {
+       "texte": "« Cette oraison n’apprend pas seulement à demander, elle forme aussi toute notre affection. »",
+       "ref": "Somme théologique, II-II, q. 83, a. 9",
+       "url": "https://www.corpusthomisticum.org/sth3082.html#42534"
+      }
+     },
+     {
+      "titre": "Mourir pour le nom du Christ",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Moelle rapporte le récit de saint Ignace, qui refusa de renier le nom du Christ. Saint Thomas explique ce qui fait le martyr. Les martyrs sont des témoins : **par leurs souffrances corporelles jusqu’à la mort, ils rendent témoignage à la vérité qui nous a été manifestée par le Christ** ; c’est pourquoi on les appelle martyrs du Christ. La cause de tout martyre est donc la vérité de la foi. Mais la foi comprend non seulement la croyance du cœur, **mais aussi sa profession extérieure, par les paroles et par les œuvres** ; c’est pourquoi toutes les œuvres des vertus rapportées à Dieu peuvent être cause du martyre, comme Jean-Baptiste mourut pour avoir repris l’adultère (II-II, q. 124, a. 5)."
+      ]
+     },
+     {
+      "titre": "Un nom qu’aucune langue n’épuise",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Un nom ineffable, que les créatures expliquent en quelque sorte. » Saint Thomas montre comment nous nommons Dieu. Nous nommons les choses selon que nous les connaissons. Or ici-bas **Dieu ne peut être vu par nous en son essence ; il est connu à partir des créatures**, comme leur principe, par mode d’excellence et de négation. **Nous pouvons donc le nommer à partir des créatures, mais aucun nom ne l’exprime tel qu’il est en son essence**, comme le mot « homme » exprime ce qu’est l’homme (I, q. 13, a. 1). C’est pourquoi l’Écriture l’appelle pierre, feu, lumière : des images vraies, qu’il dépasse toutes."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Le Pater forme notre affection : il fait désirer d’abord la gloire de Dieu.",
+    "Le martyr témoigne du Christ par la profession de la foi, en paroles et en œuvres.",
+    "Nous nommons Dieu à partir des créatures, mais aucun nom ne l’exprime tel qu’il est."
+   ],
+   "resolution": "Dire aujourd’hui le Notre Père lentement une fois, en s’arrêtant sur « que votre nom soit sanctifié », et faire une action concrète pour la gloire de Dieu.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 105-107",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée. Dans la seconde partie, la citation « Si vous demandez quelque chose à mon Père en mon nom » est en Jean 16, 23 (et non XVI, 20). Dans la première, le latin parle du « nom de Dieu » (nomen Dei), que La Moelle rend par « le nom de Jésus » à la dernière phrase.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Référence imprimée par l’ouvrage : Exposition sur l’Oraison dominicale",
+     "detail": "Vérification faite sur le Corpus Thomisticum, le passage est l’article 1 (« Sanctificetur nomen tuum ») de l’exposition de l’oraison dominicale ; le Corpus indique que l’article de saint Thomas est perdu et a été suppléé par le commentaire d’Aldobrandino de Toscanella, sous le nom duquel il le publie.",
+     "url": "https://www.corpusthomisticum.org/xsu.html#88732"
+    },
+    {
+     "label": "Référence imprimée par l’ouvrage : Sermon",
+     "detail": "Vérification faite sur le Corpus Thomisticum, la seconde partie résume le sermon « Vocatum est nomen eius Iesus » (Aldobrandinus de Cavalcantibus, Sermones, pars 2, n. 13), que le Corpus publie parmi les œuvres faussement attribuées à saint Thomas ; le latin renvoie par erreur à « Ioan. 2 » pour la citation de saint Jean.",
+     "url": "https://www.corpusthomisticum.org/xaw2.html#88660"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 83, a. 9",
+     "detail": "L’ordre des demandes de l’oraison dominicale ; texte latin, Corpus Thomisticum (II-II, q. 82-91) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3082.html#42534"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 124, a. 5",
+     "detail": "La cause du martyre ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44181"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I, q. 13, a. 1",
+     "detail": "Comment Dieu peut être nommé ; texte latin, Corpus Thomisticum (I, q. 3-14) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth1003.html#28793"
+    }
+   ]
+  }
  }
 }
