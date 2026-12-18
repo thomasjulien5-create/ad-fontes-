@@ -3309,5 +3309,224 @@
     }
    ]
   }
+ },
+ "2027-01-16": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saint Marcel Ier",
+    "qualite": "Pape et Martyr",
+    "classe": "IIIe classe",
+    "couleur": "rouge",
+    "commemoraisons": []
+   },
+   "propre": {
+    "epitre": {
+     "titre": "Épître",
+     "reference": "I Pierre 5, 1-4. 10-11",
+     "incipit": "Mes bien-aimés :",
+     "latin": [
+      "Caríssimi: Senióres, qui in vobis sunt, obsécro consénior et testis Christi passiónum, qui et eius, quæ in futúro revelánda est, glóriæ communicátor: páscite qui in vobis est gregem Dei, providéntes non coácte, sed spontánee secúndum Deum, neque turpis lucri grátia, sed voluntárie; neque ut dominántes in cleris, sed forma facti gregis ex ánimo. Et, cum apparúerit princeps pastórum, percipiétis immarcescíbilem glóriæ corónam. Deus autem omnis grátiæ, qui vocávit nos in ætérnam suam glóriam in Christo Iesu, módicum passos ipse perfíciet, confirmábit solidabítque. Ipsi glória et impérium in sǽcula sæculórum. Amen."
+     ],
+     "francais": [
+      "J’exhorte les anciens qui sont parmi vous, moi ancien comme eux, témoin des souffrances du Christ, et qui prendrai part avec eux à la gloire qui doit être manifestée : paissez le troupeau de Dieu qui vous est confié, veillant sur lui, non par contrainte, mais de bon gré ; non dans un intérêt sordide, mais par dévouement ; non en dominateurs des Églises, mais en devenant les modèles du troupeau. Et quand le Prince des pasteurs paraîtra, vous recevrez la couronne de gloire, qui ne se flétrit jamais.",
+      "Le Dieu de toute grâce, qui vous a appelés à sa gloire éternelle dans le Christ, après quelques souffrances, achèvera lui-même son œuvre, vous affermira, vous fortifiera, vous rendra inébranlables. À lui soient la gloire et la puissance aux siècles des siècles ! Amen !"
+     ],
+     "note": "L’épître du missel omet les versets 5 à 9 et passe du verset 4 au verset 10. Au verset 2, le latin ajoute « selon Dieu » (secundum Deum) après « de bon gré », ce que la Crampon n’a pas."
+    },
+    "evangile": {
+     "reference": "Matthieu 16, 13-19",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Venit Iesus in partes Cæsaréæ Philíppi, et interrogábat discípulos suos, dicens: Quem dicunt hómines esse Fílium hóminis? At illi dixérunt: Alii Ioánnem Baptístam, alii autem Elíam, álii vero Ieremíam, aut unum ex prophétis. Dicit illis Iesus: Vos autem quem me esse dícitis? Respóndens Simon Petrus, dixit: Tu es Christus, Fílius Dei vivi. Respóndens autem Iesus, dixit ei: Beátus es, Simon Bar Iona: quia caro et sanguis non revelávit tibi, sed Pater meus, qui in cœlis est. Et ego dico tibi, quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam, et portæ ínferi non prævalébunt advérsus eam. Et tibi dabo claves regni cœlórum. Et quodcúmque ligáveris super terram, erit ligátum et in cœlis: et quodcúmque sólveris super terram, erit solútum et in cœlis."
+     ],
+     "francais": [
+      "Jésus étant venu dans le territoire de Césarée de Philippe, demanda à ses disciples : « Qui dit-on qu’est le Fils de l’homme ? » Ils lui répondirent : « Les uns disent que vous êtes Jean-Baptiste, d’autres Élie, d’autres Jérémie ou quelqu’un des prophètes. — Et vous, leur dit-il, qui dites-vous que je suis ? » Simon Pierre, prenant la parole, dit : « Vous êtes le Christ, le Fils du Dieu vivant. » Jésus lui répondit : « Tu es heureux, Simon, fils de Jean, car ce n’est pas la chair et le sang qui te l’ont révélé, mais c’est mon Père qui est dans les cieux. Et moi je te dis que tu es Pierre, et sur cette pierre je bâtirai mon Église, et les portes de l’enfer ne prévaudront point contre elle. Et je te donnerai les clefs du royaume des cieux : et tout ce que tu lieras sur la terre sera lié dans les cieux, et tout ce que tu délieras sur la terre sera délié dans les cieux. »"
+     ],
+     "note": "« Simon, fils de Jean » : la Crampon rend ainsi le « Simon Bar Iona » du latin. Saint Thomas, dans son commentaire, connaît les deux lectures : « fils de la colombe » et « fils de Jean »."
+    }
+   },
+   "verset": {
+    "texte": "« Les uns disent que vous êtes Jean-Baptiste ; d’autres, Élie ; d’autres, Jérémie, ou quelqu’un des prophètes. »",
+    "ref": "Matthieu 16, 14"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Épître, I Pierre 5, 1-4. 10-11, et Évangile, Matthieu 16, 13-19",
+    "verif": "Textes relus : saint Thomas, Super II Epistolam ad Corinthios, cap. 4, lect. 5 ; Super Matthaeum, cap. 16, lect. 2 ; Somme théologique, II-II, q. 4, a. 8 et q. 136, a. 1 (Corpus Thomisticum) ; messe de saint Marcel, commun des souverains pontifes, leçons du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : « après quelques souffrances »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Le Dieu de toute grâce… après quelques souffrances, vous perfectionnera lui-même. » Saint Thomas n’a pas commenté l’épître de saint Pierre, mais il explique le mot semblable de saint Paul : « notre légère affliction du moment présent produit pour nous un poids éternel de gloire ». **Rien ne sont les tribulations d’ici-bas, si l’on regarde la gloire qu’elles nous obtiennent.** L’état présent est petit, passager, **momentané, car toute la durée de cette vie n’est qu’un instant au regard de l’éternité**, et léger, **car ce qui pèse au corps est très léger pour l’esprit brûlant de charité**. À chacun de ces traits répond la gloire : au-delà de toute mesure, sublime, éternelle, et pesante, parce qu’elle entraînera l’homme tout entier, âme et corps (Super II Cor., ch. 4, leçon 5)."
+      ],
+      "citation": {
+       "texte": "« Toute la durée de cette vie, comparée à l’éternité, n’est qu’un instant. »",
+       "ref": "Super II Epistolam ad Corinthios, cap. 4, lect. 5",
+       "url": "https://www.corpusthomisticum.org/c2c.html#87708"
+      }
+     },
+     {
+      "titre": "L’Évangile : ce que disent les foules",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Que disent les hommes du Fils de l’homme ? » Saint Thomas remarque que les foules ne blasphémaient pas comme les pharisiens : elles le tenaient pour un prophète. Elles le prenaient pour **Jean-Baptiste, à cause de son autorité**, parce qu’il prêchait la pénitence comme lui ; pour **Élie, à cause de la puissance de sa parole**, « comme un feu » ; pour **Jérémie, à cause de l’excellence de sa vie**, lui qui fut sanctifié dès le sein. Elles l’honoraient, mais comme un homme. Saint Hilaire le note : le Christ semblait seulement un homme, et il voulait faire comprendre qu’il était autre chose. Il apprend aussi aux siens à **se soucier de leur bon nom**, pour corriger le mal et garder le bien (Super Matthaeum, ch. 16, leçon 2)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : une foi plus certaine que toute science",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Pierre confesse ce que « ni la chair ni le sang » ne lui ont révélé ; dans l’Épître, il promet que Dieu nous « affermira » et nous « rendra inébranlables ». Saint Thomas montre d’où vient la fermeté de la foi. On peut juger de la certitude par sa cause ou par celui qui connaît. **Par sa cause, la foi est plus certaine que la sagesse, la science et l’intelligence humaines, car elle s’appuie sur la vérité divine, et celles-ci sur la raison humaine.** Du côté de notre intelligence, elle est moins claire, car ses objets la dépassent. Mais on juge d’une chose absolument par sa cause : **la foi est donc absolument plus certaine** (II-II, q. 4, a. 8). C’est sur ce roc que repose la confession de Pierre."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : la patience d’un pape captif",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le bréviaire rapporte que Maxence condamna saint Marcel à soigner les bêtes des écuries publiques, où il vécut neuf mois dans le jeûne et la prière, visitant par lettres les Églises qu’il ne pouvait voir. Saint Thomas montre ce que fait la patience. Parmi les passions, **la tristesse est particulièrement capable d’empêcher le bien de la raison** ; il faut donc une vertu qui garde ce bien contre elle, et c’est la patience. Saint Augustin la définit : **supporter les maux d’une âme égale, sans le trouble de la tristesse, pour ne pas abandonner, par un esprit troublé, les biens par lesquels on parvient à de meilleurs** (II-II, q. 136, a. 1). La collecte se réjouit de sa passion : la souffrance patiente du pasteur est devenue la joie de l’Église."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Les afflictions d’ici-bas sont légères et brèves au regard du poids éternel de gloire.",
+    "Les foules honoraient le Christ comme un prophète ; la foi le confesse Fils du Dieu vivant.",
+    "La foi, appuyée sur la vérité divine, est plus certaine que toute science humaine."
+   ],
+   "resolution": "Accepter aujourd’hui sans plainte une contrariété, en pensant au « poids éternel de gloire », et prier pour le Pape.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super II Epistolam ad Corinthios, cap. 4, lect. 5",
+     "detail": "Commentaire de II Corinthiens 4, 17, passage parallèle à I Pierre 5, 10 ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/c2c.html#87708"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 16, lect. 2",
+     "detail": "Commentaire direct de l’Évangile (Matthieu 16, 13-14) : l’opinion des foules ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cml13.html#87375"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 4, a. 8",
+     "detail": "La certitude de la foi ; texte latin, Corpus Thomisticum (II-II, q. 1-16) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3001.html#39011"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 136, a. 1",
+     "detail": "La patience est une vertu ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44492"
+    },
+    {
+     "label": "Missel romain de 1962, saint Marcel Ier, pape et martyr (16 janvier)",
+     "detail": "IIIe classe, rouge ; collecte propre « Preces populi tui », le reste au commun des souverains pontifes (messe « Si diligis me » : épître I Pierre 5, 1-4. 10-11, évangile Matthieu 16, 13-19), avec Gloria, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-16.txt"
+    },
+    {
+     "label": "Missel romain de 1962, commun des souverains pontifes, messe « Si diligis »",
+     "detail": "Pièces de la messe, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C4b.txt"
+    },
+    {
+     "label": "Missel romain, saint Marcel (texte français)",
+     "detail": "Traduction française de la collecte, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-16.txt"
+    },
+    {
+     "label": "Bréviaire romain, office de saint Marcel",
+     "detail": "Vie du saint (leçons du deuxième nocturne), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-16.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, I Pierre 5, 1-4. 10-11",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/1_Pierre"
+    },
+    {
+     "label": "Bible Crampon 1923, Matthieu 16, 13-19",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Matthieu"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "Saint Marcel, Romain, gouverna l’Église au temps de Maxence, au sortir de la grande persécution. Le bréviaire rapporte que, pour servir les fidèles devenus nombreux à Rome, il institua de nouveaux titres, ou paroisses, pour l’administration du baptême et de la pénitence et pour la sépulture des martyrs. Maxence, irrité de ce progrès, le somma d’abandonner le pontificat et de sacrifier aux idoles ; sur son refus, il l’envoya soigner les bêtes des écuries publiques. Marcel y vécut neuf mois dans le jeûne et la prière, visitant par lettres les Églises. Délivré par ses clercs, il consacra une église dans la maison de la pieuse Lucine ; Maxence y fit alors transporter les bêtes, et Marcel y mourut, épuisé par la saleté du lieu et les souffrances. La collecte demande d’être aidés par les mérites de celui dont la passion nous réjouit."
+   }
+  },
+  "meditation": {
+   "titre": "Un triple vin",
+   "texte": [
+    "*Ils n’ont plus de vin.* (Joan., 2.)",
+    "Avant l’Incarnation de Jésus-Christ, trois sortes de vins faisaient défaut : le vin de la justice, celui de la sagesse, celui de la charité ou de la grâce.",
+    "1° Le vin est âpre au goût; et c’est en ce sens que la justice est appelée un vin. Le Samaritain de l’Evangile (Luc X) a appliqué au blessé de la route le vin et l’huile, c’est-à-dire, avec la douceur de la miséricorde, la sévérité de la justice. *Vous nous avez fait boire un vin d’amertume.* (Ps., 59, 5.)",
+    "Le vin aussi réjouit le cœur, comme dit le Psaume (103, 15) : *Le vin réjouit le cœur de l’homme.* Et sous ce rapport, la sagesse est dite un vin; car, la méditation de la sagesse donne une très grande joie. *Il n’y a nulle amertume dans sa société, nul ennui à vivre avec elle; il n’y a que contentement et joie.* (Sap., VIII, 16.) De même, le vin enivre; l’épouse du Cantique dit : *Mangez, amis, buvez, enivrez-vous mes bien-aimés.* (Cant., V, 6) et, sous ce rapport, la charité est appelée un vin. *J’ai bu mon vin et mon lait,* dit encore l’Epouse (ibid.). La charité est dite aussi un vin, en raison de sa ferveur. *Le froment fera croître les jeunes gens, et le vin nouveau les vierges,* dit le Prophète Zacharie. (IX, 17.)",
+    "2° En vérité, le vin de la justice manquait dans l’Ancienne Loi, dont la justice était imparfaite. Mais le Christ l’a perfectionnée. *Je vous déclare,* dit-il, *que si votre justice ne surpasse pas celle des Scribes et des Pharisiens, vous n’entrerez pas dans le royaume des cieux.* (Matth., V, 20.)",
+    "Le vin de la sagesse y manquait aussi; car, tout y était énigmatique et figural. *Toutes choses leur sont arrivées en figure,* dit saint Paul. (I Cor., 10.) Mais le Christ a tout révélé, *Car, il enseignait comme ayant autorité.* (Matth., VII, 29.)",
+    "Le vin de la charité manquait aussi, parce qu’ils avaient seulement reçu l’esprit de servitude dans la crainte. Mais le Christ a changé l’eau de la crainte, en vin de la charité, quand il a *donné un Esprit d’adoption en qui nous crions : Abba, Pater* (Rom., VIII, 15) et quand l’amour de Dieu a été *répandu dans nos cœurs par l’Esprit-Saint qui nous a été donné* (ibid., V, 5).",
+    "*(Sur saint Jean, c. 2.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Le pédagogue et la loi de perfection",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Le vin de la justice manquait dans l’ancienne Loi. » Saint Thomas montre en quel sens la loi nouvelle diffère de l’ancienne. Elles ne sont pas de deux espèces différentes, car **leur fin est la même : soumettre les hommes à Dieu**, et c’est le même Dieu dans l’un et l’autre Testament. Mais elles diffèrent comme l’imparfait et le parfait, comme la loi qui forme les enfants et celle qu’on donne aux hommes faits : **la loi ancienne est comme le pédagogue des enfants ; la loi nouvelle est une loi de perfection, parce qu’elle est la loi de la charité, « lien de la perfection »** (I-II, q. 107, a. 1). L’eau de Cana devient vin : la même source, portée à sa plénitude."
+      ],
+      "citation": {
+       "texte": "« La loi ancienne est comme le pédagogue des enfants ; la loi nouvelle est la loi de perfection, parce qu’elle est la loi de la charité. »",
+       "ref": "Somme théologique, I-II, q. 107, a. 1",
+       "url": "https://www.corpusthomisticum.org/sth2106.html#38288"
+      }
+     },
+     {
+      "titre": "L’ombre et l’image",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Tout leur arrivait en figure. » Saint Thomas explique pourquoi le culte ancien était figuratif. En cette vie, nous ne pouvons voir la vérité divine en elle-même : **il faut que son rayon nous éclaire sous des figures sensibles**. Mais dans la loi ancienne, ni la vérité divine n’était manifestée, ni le chemin pour y parvenir n’était encore ouvert ; le culte figurait donc **à la fois la vérité future de la patrie et le Christ, qui est le chemin**. Dans la loi nouvelle, ce chemin est révélé : on ne le figure plus comme futur, on le commémore. Il cite l’Épître aux Hébreux : **la loi avait l’ombre des biens à venir, non l’image même des choses**, l’ombre étant moins que l’image (I-II, q. 101, a. 2)."
+      ]
+     },
+     {
+      "titre": "Crier « Abba, Père »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Un Esprit d’adoption, par lequel nous crions : Abba, Père. » Commentant le passage parallèle de l’Épître aux Galates, saint Thomas explique ce cri : **non par la grandeur de la voix, mais par la grandeur et la ferveur de l’affection** ; nous crions « Abba, Père » **quand l’ardeur de l’Esprit Saint nous enflamme du désir de Dieu**. Le fruit en est la liberté : nous ne sommes plus des serviteurs qui servent par crainte, mais des fils. Nous restons serviteurs, car « nous sommes des serviteurs inutiles », mais **non des serviteurs malveillants qui servent par crainte : des serviteurs bons, qui servent par amour** (Super Gal., ch. 4, leçon 3). Tel est le vin nouveau de Cana."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La loi ancienne était un pédagogue ; la loi nouvelle est la loi de la charité.",
+    "La loi avait l’ombre des biens à venir ; le Christ en a révélé le chemin.",
+    "Crier « Abba, Père », c’est l’affection enflammée par l’Esprit, qui fait servir par amour."
+   ],
+   "resolution": "Dire aujourd’hui le Notre Père avec une affection filiale, en remplaçant une crainte servile par un acte de confiance en Dieu, notre Père.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 107-108",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée. La citation du Cantique « Mangez, amis… » est en Cantique 5, 1 (et non V, 6), comme celle qui suit (« ibid. »).",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 2, lect. 1",
+     "detail": "Référence imprimée par La Moelle (Sur saint Jean, c. 2), exacte : commentaire de Jean 2, 3 (« vinum non habent »), traduit fidèlement. Texte latin, Corpus Thomisticum (Jean 2).",
+     "url": "https://www.corpusthomisticum.org/cih02.html#87435"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 107, a. 1",
+     "detail": "La loi nouvelle et la loi ancienne ; texte latin, Corpus Thomisticum (I-II, q. 106-108) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2106.html#38288"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 101, a. 2",
+     "detail": "Le culte ancien était figuratif ; texte latin, Corpus Thomisticum (I-II, q. 98-105) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2098.html#37967"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Galatas, cap. 4, lect. 3",
+     "detail": "Commentaire de Galates 4, 6-7, parallèle à Romains 8, 15 ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cgl.html#87767"
+    }
+   ]
+  }
  }
 }
