@@ -4169,5 +4169,229 @@
     }
    ]
   }
+ },
+ "2027-01-20": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saints Fabien et Sébastien",
+    "qualite": "Martyrs",
+    "classe": "IIIe classe",
+    "couleur": "rouge",
+    "commemoraisons": []
+   },
+   "propre": {
+    "epitre": {
+     "titre": "Épître",
+     "reference": "Hébreux 11, 33-39",
+     "incipit": "Mes frères :",
+     "latin": [
+      "Fratres: Sancti per fidem vicérunt regna, operáti sunt iustítiam, adépti sunt repromissiónes, obturavérunt ora leónum, exstinxérunt ímpetum ignis, effugérunt áciem gládii, convaluérunt de infirmitáte, fortes facti sunt in bello, castra vertérunt exterórum: accepérunt mulíeres de resurrectióne mórtuos suos: álii autem disténti sunt, non suscipiéntes redemptiónem, ut meliórem invenírent resurrectiónem: alii vero ludíbria et vérbera expérti, ínsuper et víncula et cárceres: lapidáti sunt, secti sunt, tentáti sunt, in occisióne gládii mórtui sunt: circuiérunt in melótis, in péllibus caprínis, egéntes, angustiáti, afflicti: quibus dignus non erat mundus: in solitudínibus errantes, in móntibus et spelúncis et in cavérnis terræ. Et hi omnes testimónio fídei probáti, invénti sunt in Christo Iesu, Dómino nostro."
+     ],
+     "francais": [
+      "Les saints, par la foi, ont conquis des royaumes, exercé la justice, obtenu l’effet des promesses, fermé la gueule des lions, éteint la violence du feu, échappé au tranchant de l’épée, triomphé de la maladie, déployé leur vaillance à la guerre, mis en fuite des armées ennemis ; par eux des femmes ont recouvré leurs morts ressuscités. Les uns ont péri dans les tortures, refusant la délivrance afin d’obtenir une meilleure résurrection ; d’autres ont souffert les moqueries et les verges ; de plus, les chaînes et les cachots ; ils ont été lapidés, sciés, éprouvés ; ils sont morts par le tranchant de l’épée ; ils ont erré çà et là, couverts de peaux de brebis et de chèvres, dénués de tout, persécutés, maltraités, — eux dont le monde n’était pas digne ; — ils ont été errants dans les déserts et les montagnes, dans les cavernes et dans les antres de la terre. Et tous ceux-là, éprouvés par le témoignage de la foi, ont été trouvés dans le Christ Jésus, notre Seigneur."
+     ],
+     "note": "Le missel ouvre la leçon par « Sancti per fidem » (Les saints, par la foi), là où le texte biblique continue la phrase du verset 32 ; il la termine par une conclusion propre à la liturgie, « Et hi omnes testimonio fidei probati, inventi sunt in Christo Iesu, Domino nostro », au lieu du verset 39 de la Vulgate (« … non acceperunt repromissionem »), que la Crampon rend par « n’ont pas obtenu l’objet de la promesse ». Les mots « Les saints » et la dernière phrase sont traduits du latin par Ad Fontes ; le reste (versets 33 à 38) est celui de la Crampon 1923."
+    },
+    "evangile": {
+     "reference": "Luc 6, 17-23",
+     "incipit": "En ce temps-là :",
+     "latin": [
+      "In illo témpore: Descéndens Iesus de monte, stetit in loco campéstri, et turba discipulórum eius, et multitúdo copiósa plebis ab omni Iudǽa, et Ierúsalem, et marítima, et Tyri, et Sidónis, qui vénerant, ut audírent eum et sanaréntur a languóribus suis. Et, qui vexabántur a spirítibus immúndis, curabántur. Et omnis turba quærébat eum tángere: quia virtus de illo exíbat, et sanábat omnes. Et ipse, elevátis oculis in discípulos suos, dicébat: Beáti, páuperes: quia vestrum est regnum Dei. Beáti, qui nunc esurítis: quia saturabímini. Beáti, qui nunc fletis: quia ridébitis. Beáti éritis, cum vos óderint hómines, et cum separáverint vos et exprobréverint, et eiécerint nomen vestrum tamquam malum, propter Fílium hóminis. Gaudéte in illa die et exsultáte: ecce enim, merces vestra multa est in cœlo."
+     ],
+     "francais": [
+      "Jésus, étant descendu de la montagne, s’arrêta sur un plateau, où se trouvaient une foule de ses disciples et une grande multitude de peuple de toute la Judée, de Jérusalem et de toute la région maritime de Tyr et de Sidon. Ils étaient venus pour l’entendre et pour être guéris de leurs maladies. Ceux qui étaient tourmentés par des esprits impurs étaient guéris. Et toute cette foule cherchait à le toucher, parce qu’il sortait de lui une vertu qui les guérissait tous. Alors, levant les yeux vers ses disciples, il leur dit : « Heureux, vous qui êtes pauvres, car le royaume des cieux est à vous ! Heureux, vous qui avez faim maintenant, car vous serez rassasiés ! Heureux, vous qui pleurez maintenant, car vous serez dans la joie ! Heureux serez-vous, lorsque les hommes vous haïront, vous repousseront de leur société, vous chargeront d’opprobre, et rejetteront votre nom comme infâme, à cause du Fils de l’homme. Réjouissez-vous en ce jour-là, et tressaillez de joie, car voici que votre récompense est grande dans le ciel. »"
+     ],
+     "note": "Le missel ouvre la leçon par « Descendens Iesus de monte » (Jésus, descendant de la montagne), là où la Crampon porte « Étant descendu avec eux » ; ce début est adapté du latin par Ad Fontes. Au verset 20, la Vulgate dit « le royaume de Dieu » (regnum Dei), la Crampon « le royaume des cieux » ; la leçon s’arrête à « votre récompense est grande dans le ciel », avant les mots « c’est ainsi que leurs pères traitaient les prophètes »."
+    }
+   },
+   "verset": {
+    "texte": "« Réjouissez-vous en ce jour-là, et tressaillez de joie, car voici que votre récompense est grande dans le ciel. »",
+    "ref": "Luc 6, 23"
+   },
+   "commentaire": {
+    "mode": "direct",
+    "portee": "Épître, Hébreux 11, 33-39, et Évangile, Luc 6, 17-23",
+    "verif": "Textes relus : saint Thomas, Super Epistolam ad Hebraeos, cap. 11, lect. 7 ; Super Matthaeum (reportatio), cap. 5, lect. 2, sur le passage parallèle ; Somme théologique, II-II, q. 124, a. 4 (Corpus Thomisticum) ; messe des saints Fabien et Sébastien, commun des martyrs, leçon du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : la victoire qui vainc le monde",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Les saints, par la foi, ont conquis des royaumes, exercé la justice. » Saint Thomas remarque que, parmi les actes extérieurs des vertus morales, ceux de la force et de la justice sont les premiers, parce qu’ils regardent surtout le bien commun : **par la force la cité est défendue contre l’ennemi, par la justice elle est conservée**. L’Apôtre loue donc les pères de l’un et de l’autre. Ils ont vaincu des rois, comme David et Josué ; mais les saints vainquent spirituellement trois royaumes : celui du diable, celui de la chair, celui du monde, selon la parole de saint Jean : « La victoire qui vainc le monde, c’est notre foi. » Car **nul ne peut mépriser les choses présentes, sinon pour l’espérance des biens à venir**, et c’est par ce mépris que le monde est principalement vaincu (Super Heb., ch. 11, leçon 7)."
+      ],
+      "citation": {
+       "texte": "« Nul ne peut mépriser les choses présentes, sinon pour l’espérance des biens à venir. »",
+       "ref": "Super Epistolam ad Hebraeos, cap. 11, lect. 7",
+       "url": "https://www.corpusthomisticum.org/che11.html#87972"
+      }
+     },
+     {
+      "titre": "L’Évangile : où est le bonheur",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Heureux, vous qui êtes pauvres. » Commentant le passage parallèle de saint Matthieu, saint Thomas observe que tous les hommes désirent le bonheur, mais qu’ils diffèrent dans le jugement qu’ils en portent. Les uns le mettent dans l’abondance des biens extérieurs, d’autres dans l’assouvissement de leurs désirs, d’autres dans les vertus de la vie active ou de la vie contemplative. Le Seigneur réprouve ces opinions, chacune à sa manière : à ceux qui le placent dans l’abondance, il répond : **« Heureux les pauvres », et non : heureux ceux qui regorgent**. Les pauvres sont d’abord les humbles, **qui s’estiment pauvres non seulement au dehors, mais au dedans**. Moïse promettait d’abord les richesses ; **pour distinguer la loi nouvelle de l’ancienne, le Seigneur pose d’abord la béatitude dans le mépris des richesses temporelles** (Super Matthaeum, ch. 5, leçon 2)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : une meilleure résurrection",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Les uns ont péri dans les tortures, refusant la délivrance afin d’obtenir une meilleure résurrection. » Saint Thomas y voit la figure du Nouveau Testament : s’ils ne furent pas délivrés, **ce n’était pas que Dieu manquât de providence envers eux, mais pour qu’ils trouvent la vie éternelle, meilleure que toute délivrance d’une peine présente**. Meilleure encore parce que **ceux qui ont souffert davantage pour le Christ recevront une plus grande récompense**, comme une étoile diffère d’une étoile en clarté. Et « le monde n’était pas digne d’eux » : les mondains n’étaient pas dignes de la société des justes (Super Heb., ch. 11, leçon 7). C’est la promesse de l’Évangile : « Réjouissez-vous en ce jour-là, car votre récompense est grande dans le ciel. »"
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : saint Sébastien mourut deux fois",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le bréviaire rapporte que Sébastien, percé de flèches et laissé pour mort, fut soigné par Irène, puis revint au-devant de Dioclétien pour lui reprocher son impiété, et fut battu de verges jusqu’à rendre l’âme. Saint Thomas explique pourquoi le martyre parfait demande la mort. Le martyr est le témoin de la foi, qui nous apprend à mépriser les choses visibles pour les invisibles. Or **tant que l’homme garde la vie du corps, il n’a pas encore montré par les faits qu’il méprise tout ce qui est temporel** : les hommes laissent leurs proches et leurs biens, et souffrent des douleurs pour garder la vie, selon la parole de Satan contre Job : « Tout ce que l’homme possède, il le donnera pour sa vie. » **Aussi la raison parfaite du martyre demande que l’on souffre la mort pour le Christ** (II-II, q. 124, a. 4)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La foi vainc le monde, car on ne méprise le présent que par l’espérance des biens à venir.",
+    "Le Seigneur pose d’abord le bonheur dans la pauvreté et l’humilité, non dans l’abondance.",
+    "Qui souffre davantage pour le Christ reçoit une meilleure résurrection et une plus grande récompense."
+   ],
+   "resolution": "Renoncer aujourd’hui à une chose superflue que je désirais, en pensant à la récompense promise, et prier pour les chrétiens persécutés.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Hebraeos, cap. 11, lect. 7",
+     "detail": "Commentaire direct de l’Épître (Hébreux 11, 33-38) ; texte latin, Corpus Thomisticum (la page couvre les chapitres 11 à 13) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/che11.html#87972"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 5, lect. 2",
+     "detail": "Commentaire des béatitudes (Matthieu 5, 3 et suivants), passage parallèle à Luc 6, 20-23 ; texte latin, Corpus Thomisticum (reportatio) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cma0500.html#87340"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 124, a. 4",
+     "detail": "La mort est requise à la raison parfaite du martyre ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44172"
+    },
+    {
+     "label": "Missel romain de 1962, saints Fabien et Sébastien, martyrs (20 janvier)",
+     "detail": "IIIe classe, rouge ; épître propre Hébreux 11, 33-39, oraisons du commun adaptées aux deux martyrs, avec Gloria, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-20.txt"
+    },
+    {
+     "label": "Missel romain de 1962, commun de plusieurs martyrs, messe « Intret »",
+     "detail": "Évangile Luc 6, 17-23, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C3a.txt"
+    },
+    {
+     "label": "Missel romain, saints Fabien et Sébastien (texte français)",
+     "detail": "Traduction française de la collecte, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-20.txt"
+    },
+    {
+     "label": "Bréviaire romain, saints Fabien et Sébastien (20 janvier)",
+     "detail": "Leçon de l’office, texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-20.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Hébreux 11, 33-38",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/H%C3%A9breux"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 6, 17-23",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "L’Église honore ensemble deux martyrs romains. Le bréviaire rapporte que Fabien, Romain, gouverna l’Église de Maximin à Dèce : il répartit entre les sept diacres les quartiers de la ville pour le soin des pauvres, et créa sept sous-diacres pour recueillir les actes des martyrs transcrits par sept notaires ; il reçut lui-même la couronne du martyre et fut enseveli au cimetière de Calixte, sur la voie Appienne. Sébastien, aimé de Dioclétien pour son courage et sa noblesse, commandait la première cohorte ; chrétien en secret, il aidait les fidèles et les encourageait à confesser le Christ. Dénoncé, il refusa promesses et menaces ; attaché à un poteau, il fut percé de flèches. Laissé pour mort et soigné par une sainte femme, Irène, il revint reprocher à l’empereur son impiété et fut battu de verges jusqu’à rendre l’âme. La collecte demande que leur glorieuse intercession nous protège, nous que le poids de nos fautes accable."
+   }
+  },
+  "meditation": {
+   "titre": "Le Christ devait mener une vie pauvre",
+   "texte": [
+    "Il est dit en saint Matthieu (VIII, 20) : *Le Fils de l’Homme n’a pas où reposer sa tête :* comme s’il disait, selon saint Jérôme : « Pourquoi tenez-vous à me suivre, à cause des richesses et des gains du siècle, alors que si grande est ma pauvreté, que je n’ai pas à moi, ni le plus petit logement, ni le plus petit abri »",
+    "Et sur ce passage de saint Matthieu (XVII) : *afin que nous ne scandalisions pas, va à la mer,* etc., saint Jérôme dit encore : « Cette parole si simple édifie l’auditeur, quand on comprend que le Seigneur était si pauvre, qu’il n’avait pas de quoi payer le tribut pour lui et ses Apôtres ».",
+    "**I**",
+    "Il convenait que le Christ menât une vie pauvre sur la terre :",
+    "*a*) C’était favorable au ministère de la prédication, pour lequel il dit être venu. *Allons ailleurs dans les bourgades voisines afin que j’y prêche aussi; car, c’est pour cela que je suis venu.* (Marc, I, 38.) Or, il faut que les prédicateurs de la parole de Dieu, pour se donner tout à fait à la prédication, soient complètement affranchis de tout souci des choses séculières : ce que ne peuvent pas faire les possesseurs de richesses. Aussi le Christ lui-même, quand il envoie ses Apôtres prêcher, leur dit : *Ne prenez ni or ni argent.* (Matth., X, 9.) Et les Apôtres diront eux-mêmes : *Il ne convient pas que nous laissions la parole de Dieu pour servir aux tables.* (Act. VI, 2.)",
+    "*b*) De même que le Christ a pris la mort corporelle, pour nous faire bénéficier de la vie spirituelle, de même il a supporté la pauvreté corporelle, pour nous faire bénéficier des richesses spirituelles, selon cette parole : *Vous savez la grâce de Notre-Seigneur Jésus-Christ, qui pour vous s’est fait pauvre, de riche qu’il était, afin de vous faire riches par sa pauvreté.* (2 Cor., VIII, 9.)",
+    "*c*) S’il avait eu des richesses, on aurait attribué sa prédication à la cupidité. C’est ce que dit saint Jérôme: « Si les disciples avaient eu des richesses, ils auraient paru prêcher pour le gain, et non pour le salut des hommes ». La même raison vaut pour le Christ.",
+    "*d*) La vertu de sa Divinité devait d’autant plus éclater, qu’il paraîtrait plus vil par la pauvreté. C’est ce qui a été dit dans un discours au Concile d’Ephèse : « Le Christ s’est plu dans les choses pauvres et viles, dans la médiocrité et dans l’obscurité, afin qu’il parût évident que c’est sa Divinité qui transformait le monde. A cause de cela, il a voulu une mère pauvre, une petite patrie : il s’est fait dénué d’argent; sa crèche nous prêche tout cela ».",
+    "*(3, q. 60, a. 3.)*",
+    "**II**",
+    "Il n’était pas expédient que le Verbe incarné menât, dans ce monde, une vie opulente, et superbe par les honneurs et les dignités.",
+    "*a*) Parce qu’il était venu pour arracher aux choses terrestres, les esprits des hommes, adonnés au terrestre, et les élever aux choses divines. Il fallait donc que, par son exemple, il entraînât les hommes au mépris des richesses, et de tout ce que recherchent les mondains, pour les amener à mener ici-bas une vie pauvre et sans luxe.",
+    "*b*) Et parce que s’il avait abondé en richesses et s’il avait été établi en quelque dignité suprême, tout ce qu’il aurait fait par pouvoir divin, aurait plutôt été attribué au pouvoir séculier qu’à la vertu de sa Divinité. Aussi, ce fut la preuve la plus efficace de sa Divinité, que sans le moindre emploi de puissance séculière, il ait ainsi amélioré le monde.",
+    "*(Cont. Gent., V, 54.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "« De riche qu’il était, il s’est fait pauvre »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Commentant le verset cité par la méditation, saint Thomas remarque que l’Apôtre dit « indigent », ce qui est plus que pauvre : **le pauvre a peu, l’indigent manque du nécessaire**. Le Christ l’est devenu **non par nécessité, mais par volonté**, sans quoi ce ne serait plus une grâce ; et l’Apôtre dit « alors qu’il était riche », non « qu’il avait été », car **en prenant notre pauvreté il n’a pas perdu ses richesses spirituelles** : riche dans les biens spirituels, pauvre dans les biens temporels. Il l’a fait pour deux raisons. Par l’exemple : **si le Christ a aimé la pauvreté, nous devons l’aimer aussi**, et en l’aimant dans les biens temporels, nous devenons riches dans les biens spirituels. Par le mystère : comme sa mort nous a délivrés de la mort éternelle, **son dénuement nous a délivrés de notre dénuement spirituel** (Super II Cor., ch. 8, leçon 2)."
+      ],
+      "citation": {
+       "texte": "« Riche dans les biens spirituels, pauvre dans les biens temporels. »",
+       "ref": "Super II Epistolam ad Corinthios, cap. 8, lect. 2",
+       "url": "https://www.corpusthomisticum.org/c2c.html#87722"
+      }
+     },
+     {
+      "titre": "La pauvreté, bonne par ce dont elle délivre",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation montre la pauvreté au service de la prédication. Saint Thomas en donne la mesure. Les richesses extérieures sont un bien, mais second : elles sont bonnes dans la mesure où elles servent à la vertu. La pauvreté est louable **quand l’homme, délivré par elle des soucis terrestres, s’applique plus librement aux choses divines et spirituelles**, tout en gardant le moyen de se sustenter honnêtement, ce qui demande peu. **Plus la manière de vivre dans la pauvreté demande peu de souci, plus la pauvreté est louable ; non pas plus elle est grande.** Car **la pauvreté n’est pas bonne par elle-même, mais parce qu’elle délivre de ce qui empêche l’homme de tendre aux biens spirituels** : sa bonté se mesure à cette délivrance (Contra Gentiles, III, 133)."
+      ]
+     },
+     {
+      "titre": "Un royaume qui n’a pas besoin de soutiens",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Sans le moindre emploi de puissance séculière, il a amélioré le monde. » Devant Pilate, le Christ dit : « Mon royaume n’est pas de ce monde. » Saint Thomas rapporte l’explication de saint Jean Chrysostome : **sa puissance et l’autorité par laquelle il est roi ne tirent pas leur origine des causes de ce monde ni du choix des hommes, mais du Père**. Il en donne le signe : celui qui a un royaume terrestre a besoin de compagnons et de ministres pour s’y maintenir, **parce qu’il n’est pas puissant par lui-même, mais par eux ; le Roi d’en haut, puissant par lui-même, donne la puissance à ses serviteurs**, et n’a pas besoin de ministres pour son royaume. C’est pourquoi ses serviteurs n’ont pas combattu pour qu’il ne fût pas livré (Super Io., ch. 18, leçon 6)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Le Christ s’est fait indigent par volonté, pour nous enrichir par l’exemple et par le mystère.",
+    "La pauvreté vaut par ce dont elle délivre : les soucis qui empêchent de tendre à Dieu.",
+    "Le royaume du Christ n’a pas besoin de puissance terrestre : il est puissant par lui-même."
+   ],
+   "resolution": "Me défaire aujourd’hui d’un bien inutile au profit d’un pauvre, et retrancher un souci matériel qui m’éloigne de la prière.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 114-116",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 40, a. 3",
+     "detail": "Référence imprimée par La Moelle (3, q. 60, a. 3), inexacte pour la question : le passage traduit (partie I, avec les deux citations de saint Jérôme du début) est III, q. 40, a. 3 (« sed contra » et corps de l’article), traduit fidèlement. Texte latin, Corpus Thomisticum (III, q. 40-45).",
+     "url": "https://www.corpusthomisticum.org/sth4040.html#48647"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme contre les Gentils, livre IV, ch. 55, n. 14",
+     "detail": "Référence imprimée par La Moelle (Cont. Gent., V, 54), inexacte : la Somme contre les Gentils n’a que quatre livres, et le passage traduit (partie II) est au livre IV, ch. 55, traduit fidèlement. Texte latin, Corpus Thomisticum (livre IV, ch. 27-78).",
+     "url": "https://www.corpusthomisticum.org/scg4027.html#27841"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super II Epistolam ad Corinthios, cap. 8, lect. 2",
+     "detail": "Commentaire de II Corinthiens 8, 9 ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/c2c.html#87722"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme contre les Gentils, livre III, ch. 133, n. 1 et 4",
+     "detail": "Comment la pauvreté est bonne ; texte latin, Corpus Thomisticum (livre III, ch. 111-163) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/scg3111.html#26879"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Ioannem, cap. 18, lect. 6",
+     "detail": "Commentaire de Jean 18, 36 : « Mon royaume n’est pas de ce monde » ; texte latin, Corpus Thomisticum (la page couvre Jean 18-19) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cih18.html#87545"
+    }
+   ]
+  }
  }
 }
