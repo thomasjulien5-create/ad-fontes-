@@ -4608,5 +4608,223 @@
     }
    ]
   }
+ },
+ "2027-01-22": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saints Vincent et Anastase",
+    "qualite": "Martyrs",
+    "classe": "IIIe classe",
+    "couleur": "rouge",
+    "commemoraisons": []
+   },
+   "propre": {
+    "lecon": {
+     "titre": "Leçon",
+     "reference": "Sagesse 3, 1-8",
+     "incipit": "Lecture du livre de la Sagesse.",
+     "latin": [
+      "Iustorum ánimæ in manu Dei sunt, et non tanget illos torméntum mortis. Visi sunt óculis insipiéntium mori: et æstimála est afflíctio éxitus illórum: et quod a nobis est iter, extermínium: illi autem sunt in pace. Et si coram homínibus torménta passi sunt, spes illórum immortalitáte plena est. In paucis vexáti, in multis bene disponéntur: quóniam Deus tentávit eos, et invénit illos dignos se. Tamquam aurum in fornáce probávit illos, et quasi holocáusti hóstiam accépit illos, et in témpore erit respéctus illórum. Fulgébunt iusti, et tamquam scintíllæ in arundinéto discúrrent. Iudicábunt natiónes, et dominabúntur pópulis, et regnábit Dóminus illórum in perpétuum."
+     ],
+     "francais": [
+      "Les âmes des justes sont dans la main de Dieu, et le tourment ne les atteindra pas. Aux yeux des insensés, ils paraissent être morts, et leur sortie de ce monde semble un malheur, et leur départ du milieu de nous un anéantissement ; mais ils sont dans la paix. Alors même que, devant les hommes, ils ont subi des châtiments, leur espérance est pleine d’immortalité. Après une légère peine, ils recevront une grande récompense ; car Dieu les a éprouvés, et les a trouvés dignes de lui. Il les a essayés comme l’or dans la fournaise, et les a agréés comme un parfait holocauste. Au temps de leur récompense, ils brilleront ; comme des étincelles, ils courront à travers le chaume. Ils jugeront les nations et domineront sur les peuples, et le Seigneur régnera sur eux à jamais."
+     ],
+     "note": "La Crampon, traduite sur le grec, s’écarte en plusieurs endroits de la Vulgate que lit le missel : au verset 1, le latin dit « le tourment de la mort » (tormentum mortis) ; au verset 5, « éprouvés en peu de choses, ils seront bien traités en beaucoup » (in paucis vexati, in multis bene disponentur), là où la Crampon porte « après une légère peine, ils recevront une grande récompense » ; aux versets 6-7, « et au temps marqué il y aura pour eux une visite de Dieu. Les justes brilleront » (et in tempore erit respectus illorum. Fulgebunt iusti), là où la Crampon porte « au temps de leur récompense, ils brilleront » ; au verset 8, « et leur Seigneur régnera à jamais » (regnabit Dominus illorum in perpetuum). Traductions du latin par Ad Fontes."
+    },
+    "evangile": {
+     "reference": "Luc 21, 9-19",
+     "incipit": "En ce temps-là, Jésus dit à ses disciples :",
+     "latin": [
+      "In illo témpore: Dixit Iesus discípulis suis: Cum audiéritis prǽlia et seditiónes, nolíte terréri: opórtet primum hæc fíeri, sed nondum statim finis. Tunc dicébat illis: Surget gens contra gentem, et regnum advérsus regnum. Et terræmótus magni erunt per loca, et pestiléntiæ, et fames, terrorésque de coelo, et signa magna erunt. Sed ante hæc ómnia iniícient vobis manus suas, et persequéntur tradéntes in synagógas et custódias, trahéntes ad reges et præsides propter nomen meum: contínget autem vobis in testimónium. Pónite ergo in córdibus vestris non præmeditári, quemádmodum respondeátis. Ego enim dabo vobis os et sapiéntiam, cui non potérunt resístere et contradícere omnes adversárii vestri. Tradémini autem a paréntibus, et frátribus, et cognátis, et amícis, et morte affícient ex vobis: et éritis ódio ómnibus propter nomen meum: et capíllus de cápite vestro non períbit. In patiéntia vestra possidébitis ánimas vestras."
+     ],
+     "francais": [
+      "Quand vous entendrez parler de guerres et de séditions, ne soyez pas effrayés ; il faut que ces choses arrivent d’abord ; mais la fin ne viendra pas sitôt. Il leur dit alors : Une nation s’élèvera contre une nation, et un royaume contre un royaume. Il y aura de grands tremblements de terre, des pestes et des famines en divers lieux, et dans le ciel d’effrayantes apparitions et des signes extraordinaires. Mais, avant tout cela, on mettra les mains sur vous, et l’on vous persécutera ; on vous traînera dans les synagogues et dans les prisons, on vous traduira devant les rois et les gouverneurs, à cause de mon nom. Cela vous arrivera, afin que vous me rendiez témoignage. Mettez donc dans vos cœurs de ne point songer d’avance à votre défense ; car je vous donnerai moi-même une bouche et une sagesse à laquelle tous vos ennemis ne pourront ni répondre, ni résister. Vous serez livrés même par vos parents, par vos frères, par vos proches et par vos amis, et ils feront mourir plusieurs d’entre vous. Vous serez en haine à tous à cause de mon nom. Cependant pas un cheveu de votre tête ne se perdra ; par votre constance, vous sauverez vos âmes."
+     ],
+     "note": "Au verset 19, la Vulgate dit « par votre patience vous posséderez vos âmes » (in patientia vestra possidebitis animas vestras), parole que saint Thomas commente sous cette forme ; la Crampon, traduite sur le grec, porte « par votre constance, vous sauverez vos âmes ». Traduction du latin par Ad Fontes."
+    }
+   },
+   "verset": {
+    "texte": "« Les âmes des justes sont dans la main de Dieu, et le tourment ne les atteindra pas. »",
+    "ref": "Sagesse 3, 1"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Leçon, Sagesse 3, 1-8, et Évangile, Luc 21, 9-19",
+    "verif": "Textes relus : saint Thomas, Somme théologique, I, q. 114, a. 2 ; II-II, q. 136, a. 2, ad 2 ; II-II, q. 123, a. 8 ; Super Matthaeum, cap. 10, lect. 2, passage parallèle (Corpus Thomisticum) ; messe des saints Vincent et Anastase, commun de plusieurs martyrs, leçon du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "La Leçon : « Dieu les a éprouvés »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Dieu les a éprouvés, et les a trouvés dignes de lui. » Saint Thomas n’a pas commenté le livre de la Sagesse, mais il explique ce qu’est éprouver, ou tenter. **Tenter, c’est proprement faire l’expérience de quelqu’un, pour savoir quelque chose de lui.** On le fait parfois pour une bonne fin, pour savoir ce que vaut un homme et l’élever ; parfois pour une mauvaise, pour le tromper et le perdre : **le diable tente toujours pour nuire**. Dieu, lui, éprouve « pour savoir », au sens où l’on dit savoir ce qu’on fait connaître aux autres, selon le Deutéronome : **« Le Seigneur votre Dieu vous éprouve, pour qu’il paraisse si vous l’aimez. »** La chair et le monde ne tentent que comme des instruments : on connaît ce qu’est un homme à la manière dont il résiste aux convoitises et méprise la prospérité et l’adversité (I, q. 114, a. 2)."
+      ],
+      "citation": {
+       "texte": "« Le Seigneur votre Dieu vous éprouve, pour qu’il paraisse si vous l’aimez. »",
+       "ref": "Somme théologique, I, q. 114, a. 2, citant Deutéronome 13, 3",
+       "url": "https://www.corpusthomisticum.org/sth1103.html#33206"
+      }
+     },
+     {
+      "titre": "L’Évangile : « une bouche et une sagesse »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Ne songez point d’avance à votre défense ; car je vous donnerai moi-même une bouche et une sagesse. » Commentant la promesse semblable de saint Matthieu, où il cite lui-même ce verset de saint Luc, saint Thomas montre que le Seigneur exclut la stupeur des apôtres, simples pêcheurs, et promet **le don de sagesse pour ce qu’il faut dire, et l’éloquence pour la manière de le dire**, dont l’auteur est l’Esprit du Père. Mais saint Pierre ne demande-t-il pas d’être toujours prêts à rendre raison de notre espérance ? Saint Jean Chrysostome répond : **quand on a le temps de délibérer, on ne doit pas attendre le secours divin ; quand on ne l’a pas, comme les apôtres dans la persécution, on doit s’en remettre au Fils de Dieu** ; mais ce serait tenter Dieu que de ne pas réfléchir quand on le peut (Super Matthaeum, ch. 10, leçon 2)."
+      ]
+     },
+     {
+      "titre": "Ce que la Leçon et l’Évangile disent ensemble : dans la main de Dieu",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La Leçon place les âmes des justes « dans la main de Dieu » ; l’Évangile promet que pas un cheveu ne se perdra. Commentant la parole parallèle, « vos cheveux sont tous comptés », saint Thomas y voit **une providence qui s’étend jusqu’aux moindres choses**, et il remarque le mot : **ce qu’on veut garder pour soi, on le compte** ; les passereaux ne sont pas dits comptés, parce qu’ils ne durent pas, mais l’homme, dont l’âme ne périt pas, est ordonné à Dieu immédiatement (Super Matthaeum, ch. 10, leçon 2). Et le Seigneur ajoute : « Par votre patience, vous posséderez vos âmes. » **Posséder, c’est avoir une maîtrise paisible : par la patience, l’homme possède son âme en arrachant jusqu’à la racine les passions que soulève l’adversité** (II-II, q. 136, a. 2, ad 2). « Ils sont dans la paix »."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : la joie de saint Vincent sur le gril",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le bréviaire montre Vincent, diacre de Saragosse, prêchant pour son évêque empêché de parler, puis torturé à Valence par la prison, la faim et le chevalet, jusqu’à ce que son âme s’envolât vers la couronne. Saint Thomas se demande si l’homme fort se réjouit dans son acte. Il a de quoi se réjouir, **de l’acte même de la vertu et de sa fin**, et de quoi souffrir, dans l’âme, en voyant perdre sa vie, et dans son corps. La douleur sensible empêche ordinairement de sentir la joie spirituelle, **à moins que la surabondance de la grâce n’élève l’âme vers les choses divines plus fortement que les peines du corps ne l’affectent** : ainsi saint Tiburce, marchant pieds nus sur des charbons ardents, disait qu’il lui semblait marcher sur des roses. Du moins la force empêche-t-elle la raison d’être engloutie par la douleur (II-II, q. 123, a. 8)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Dieu éprouve pour faire paraître l’amour ; le diable tente pour perdre.",
+    "Dans la persécution, l’Esprit donne la parole ; mais quand on peut réfléchir, il ne faut pas tenter Dieu.",
+    "Dieu compte ce qu’il veut garder : par la patience, l’âme se possède en paix."
+   ],
+   "resolution": "Accueillir aujourd’hui une contrariété comme une épreuve où Dieu fait paraître mon amour, et la supporter sans plainte, en disant : « Je suis dans votre main. »",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I, q. 114, a. 2",
+     "detail": "Ce qu’est tenter, et comment Dieu éprouve ; texte latin, Corpus Thomisticum (I, q. 103-119) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth1103.html#33206"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 10, lect. 2",
+     "detail": "Commentaire de Matthieu 10, 17-31, passage parallèle à Luc 21, 12-18 (saint Thomas y cite Luc 21, 15) ; texte latin, Corpus Thomisticum (la page couvre Matthieu 6, 19 à 12) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cml0619.html#87356"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 136, a. 2, ad 2",
+     "detail": "« Par votre patience vous posséderez vos âmes » ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44502"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 123, a. 8",
+     "detail": "L’homme fort se réjouit-il dans son acte ? Texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44105"
+    },
+    {
+     "label": "Missel romain de 1962, saints Vincent et Anastase, martyrs (22 janvier)",
+     "detail": "IIIe classe, rouge ; collecte et postcommunion propres, le reste au commun de plusieurs martyrs (messe « Intret », C3 : leçon Sagesse 3, 1-8, évangile Luc 21, 9-19), avec Gloria. Données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-22.txt"
+    },
+    {
+     "label": "Missel romain de 1962, commun de plusieurs martyrs, messe « Intret »",
+     "detail": "Leçon et évangile, texte latin d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C3.txt"
+    },
+    {
+     "label": "Missel romain, saints Vincent et Anastase (texte français)",
+     "detail": "Traduction française de la collecte, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-22.txt"
+    },
+    {
+     "label": "Bréviaire romain, saints Vincent et Anastase (22 janvier)",
+     "detail": "Leçon de l’office, texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-22.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Sagesse 3, 1-8",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Sagesse"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 21, 9-19",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le sens de la fête",
+    "texte": "L’Église honore ensemble deux martyrs que séparent trois siècles. Le bréviaire rapporte que Vincent, né à Huesca, en Espagne, fut instruit dès l’enfance dans les saintes lettres par Valère, évêque de Saragosse, qui, gêné par un défaut de langue, lui confia la charge de prêcher l’Évangile. Dénoncé au gouverneur Dacien, sous Dioclétien et Maximien, il fut conduit à Valence ; après la prison, la faim, le chevalet et d’autres tourments, son âme s’envola vers la couronne du martyre. Anastase, moine persan, sous l’empereur Héraclius, visita les lieux saints de Jérusalem, puis souffrit courageusement la prison et les fouets à Césarée de Palestine pour la religion du Christ ; soumis à de nouveaux supplices par les Perses, il fut frappé de la hache sur l’ordre du roi Chosroès, avec soixante-dix autres chrétiens. Ses restes furent portés à Jérusalem, puis à Rome, au monastère des Eaux Salviennes. La collecte demande que, nous reconnaissant coupables, nous soyons délivrés par leur intercession."
+   }
+  },
+  "meditation": {
+   "titre": "Humilité et obéissance de Jésus-Christ",
+   "texte": [
+    "*Il s’est humilié lui-même en se faisant obéissant jusqu’à la mort.* (Phil. 2, 8.)",
+    "**I**",
+    "Comme preuve de son humilité, le Christ a voulu subir la mort de la croix. A vrai dire, il n’y a pas pour Dieu d’humilité, puisque la vertu d’humilité consiste en ce que l’on se renferme dans ses limites, qu’on ne s’étend pas à ce qui est au-dessus de soi, mais qu’on se soumet au supérieur. Il est clair que l’humilité ne saurait convenir à Dieu, qui n’a pas de supérieur, et qui est transcendant à tout ce qui n’est pas lui. Si quelqu’un, par humilité, se soumet à un égal ou à un inférieur, c’est parce que, sous quelque point de vue, il tient qu’un égal ou un inférieur, lui est supérieur.",
+    "Si l’humilité ne convient pas au Christ, à raison de sa nature divine, elle lui convient cependant selon sa nature humaine; et son humilité devient plus louable à cause de sa Divinité; car, la dignité de la personne ajoute à la louange de son humilité, par exemple, lorsque, pour quelque nécessité, il est expédient qu’un grand personnage subisse des misères. Or, aucune dignité humaine n’est comparable à celle de Dieu. Et donc, l’humilité de l’Homme-Dieu est d’autant plus louable, quand il subit l’abjection, qu’il a jugé utile de subir pour le salut de l’homme. Les hommes, par orgueil, étaient férus de gloire humaine. C’est pour détacher le cœur des hommes de cet amour de la gloire du monde, et pour leur faire aimer la gloire divine, que le Christ a voulu souffrir la mort, non pas quelconque, mais la plus abjecte : car, il y en a bien qui ne craignent pas la mort, mais qui reculent devant une mort ignominieuse. Mais le Christ a voulu donner cet exemple, pour animer les hommes à mépriser, même la mort honteuse.",
+    "Sans doute, on pouvait enseigner l’humilité par des paroles divines; mais les faits sont plus efficaces que les paroles, pour entraîner à l’action; et les exemples meuvent d’autant plus efficacement, qu’on a plus de certitude de l’excellence de celui qui les donne. Et bien qu’on puisse trouver de nombreux exemples d’humilité dans la vie des hommes, cependant il était plus expédient que l’homme fût excité par l’exemple de l’Homme-Dieu, que l’on sait n’avoir pu se tromper, et dont l’humilité est d’autant plus admirable que sa majesté est plus sublime.",
+    "**II**",
+    "Le Fils de Dieu incarné a souffert la mort, par obéissance au précepte de son Père, d’après l’enseignement de saint Paul. Il y a un précepte de Dieu aux hommes de pratiquer la vertu, et l’on obéit d’autant mieux à Dieu, qu’on pratique plus parfaitement la vertu; et, parmi les vertus, la principale est la charité, à laquelle se rapporte toutes les autres. Et le Christ, en accomplissant très exactement l’acte de charité, s’est montré parfaitement obéissant à Dieu. Nul acte de charité n’est plus parfait, que de supporter la mort par amour de quelqu’un, selon ce que le Christ dit lui-même : *Il n’y a pas de meilleure preuve d’amour que de donner sa vie pour ses amis.* (Jo, XV, 13.) Par conséquent, le Christ en souffrant la mort pour le salut des hommes, et à la gloire de Dieu le Père, s’est montré parfaitement obéissant, en accomplissant l’acte parfait de charité.",
+    "*(Cont., Gent, IV, 55.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "L’obéissance, signe de l’humilité",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Commentant le verset de l’Épître aux Philippiens, saint Thomas remarque que celui qui s’humilie est un homme très grand, puisqu’il est Dieu et homme : « Plus tu es grand, plus humilie-toi en toutes choses. » **Le mode de son humiliation et le signe de son humilité, c’est l’obéissance**, car **le propre des orgueilleux est de suivre leur propre volonté** : l’orgueilleux veut être haut, et ce qui est haut ne veut pas être réglé par un autre, mais régler les autres. Le Christ obéit non par sa volonté divine, qui est la règle, mais par sa volonté humaine, réglée en tout sur celle du Père : « Non pas comme je veux, mais comme vous voulez. » Et l’obéissance est grande **quand elle suit le commandement d’un autre contre son propre mouvement** : or la volonté tend à la vie et à l’honneur, et le Christ n’a refusé ni la mort, ni la plus ignominieuse (Super Phil., ch. 2, leçon 2)."
+      ],
+      "citation": {
+       "texte": "« Le propre des orgueilleux est de suivre leur propre volonté. »",
+       "ref": "Super Epistolam ad Philippenses, cap. 2, lect. 2",
+       "url": "https://www.corpusthomisticum.org/cpl.html#87837"
+      }
+     },
+     {
+      "titre": "Se soumettre à ce qui est de Dieu dans l’autre",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation dit que celui qui se soumet à un égal ou à un inférieur le tient, à quelque égard, pour supérieur. Saint Thomas précise comment. En l’homme, il faut distinguer ce qui est de Dieu, tout ce qui touche au salut et à la perfection, et ce qui est de l’homme, tout ce qui est défaut. **Chacun, selon ce qui est à lui, doit se soumettre à tout prochain quant à ce qui est de Dieu en lui.** L’humilité ne demande pas de soumettre les dons de Dieu reçus en soi à ceux qu’on voit chez autrui, ni de se croire plus pécheur que n’importe qui. Mais **on peut estimer qu’il y a dans le prochain quelque bien qu’on n’a pas, ou en soi quelque mal qui n’est pas en lui, et par là se soumettre à lui par humilité** (II-II, q. 161, a. 3)."
+      ]
+     },
+     {
+      "titre": "Obéissant par amour du Père",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation montre l’obéissance du Christ dans l’acte parfait de la charité. Saint Thomas donne trois raisons pour lesquelles il convenait qu’il souffrît par obéissance. Pour notre justification : **comme par la désobéissance d’un seul beaucoup ont été constitués pécheurs, ainsi par l’obéissance d’un seul beaucoup sont constitués justes**. Pour notre réconciliation, car sa mort fut un sacrifice très agréable à Dieu, et **l’obéissance vaut mieux que les victimes**. Pour sa victoire sur la mort et sur son auteur, car **le soldat ne peut vaincre s’il n’obéit à son chef** (III, q. 47, a. 2). Et il n’y a là qu’un seul mouvement : **il a souffert par charité et par obéissance, car il a accompli les préceptes de la charité par obéissance, et il a obéi par amour du Père qui commandait** (ibid., ad 3)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "L’obéissance est le signe de l’humilité ; l’orgueil suit sa propre volonté.",
+    "Je me soumets à ce qui est de Dieu en chacun, sans mépriser les dons reçus.",
+    "Le Christ a obéi par amour du Père : la charité et l’obéissance ne font qu’un."
+   ],
+   "resolution": "Accomplir aujourd’hui, promptement et sans discuter, une demande légitime qui contrarie ma volonté, en l’offrant par amour du Père.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 118-119",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme contre les Gentils, livre IV, ch. 55, n. 19-20 et 16",
+     "detail": "Référence imprimée par La Moelle (Cont. Gent, IV, 55), exacte : la partie I traduit les numéros 19 et 20, la partie II le numéro 16, fidèlement. Texte latin, Corpus Thomisticum (livre IV, ch. 27-78).",
+     "url": "https://www.corpusthomisticum.org/scg4027.html#27846"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Epistolam ad Philippenses, cap. 2, lect. 2",
+     "detail": "Commentaire de Philippiens 2, 8 ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cpl.html#87837"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 161, a. 3",
+     "detail": "L’homme doit-il par humilité se soumettre à tous ? Texte latin, Corpus Thomisticum (II-II, q. 155-169) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3155.html#45480"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 47, a. 2",
+     "detail": "Le Christ a souffert par obéissance (corps de l’article et réponse à la troisième objection) ; texte latin, Corpus Thomisticum (III, q. 46-52) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4046.html#48966"
+    }
+   ]
+  }
  }
 }
