@@ -4826,5 +4826,240 @@
     }
    ]
   }
+ },
+ "2027-01-23": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saint Raymond de Peñafort",
+    "qualite": "Confesseur",
+    "classe": "IIIe classe",
+    "couleur": "blanc",
+    "commemoraisons": [
+     "sainte Émérentienne, vierge et martyre"
+    ]
+   },
+   "propre": {
+    "lecon": {
+     "titre": "Leçon",
+     "reference": "Ecclésiastique 31, 8-11",
+     "incipit": "Lecture du livre de la Sagesse.",
+     "latin": [
+      "Beátus vir, qui invéntus est sine mácula, et qui post aurum non ábiit, nec sperávit in pecúnia et thesáuris. Quis est hic, et laudábimus eum? fecit enim mirabília in vita sua. Qui probátus est in illo, et perféctus est, erit illi glória ætérna: qui potuit tránsgredi, et non est transgréssus: fácere mala, et non fecit: ídeo stabilíta sunt bona illíus in Dómino, et eleemósynas illíus enarrábit omnis ecclésia sanctórum."
+     ],
+     "francais": [
+      "Heureux le riche qui sera trouvé sans tache, et qui n’est pas allé après l’or ! Qui est-il, pour que nous le proclamions heureux ? Car il a fait une chose merveilleuse parmi son peuple. Quel est celui qui a été éprouvé à ce sujet et trouvé sans reproche ? Que cette épreuve lui soit un sujet de gloire ! Qui a pu violer la loi et ne l’a pas violée, faire le mal et ne l’a pas fait ? Sa fortune sera affermie, et l’assemblée publiera ses bienfaits."
+     ],
+     "note": "Le missel lit cette leçon sous le titre de « livre de la Sagesse », comme il le fait pour l’Ecclésiastique. La Crampon, traduite sur le grec, s’écarte ici du latin en plusieurs points : elle lit « Heureux le riche » où le latin dit « Beatus vir » (heureux l’homme) ; elle n’a pas « nec speravit in pecunia et thesauris » (et qui n’a pas mis son espoir dans l’argent et les trésors) ; elle lit « parmi son peuple » pour « in vita sua » (dans sa vie), « Que cette épreuve lui soit un sujet de gloire ! » pour « erit illi gloria aeterna » (il aura une gloire éternelle), « Sa fortune sera affermie » pour « stabilita sunt bona illius in Domino » (ses biens sont affermis dans le Seigneur) et « l’assemblée publiera ses bienfaits » pour « eleemosynas illius enarrabit omnis ecclesia sanctorum » (toute l’assemblée des saints publiera ses aumônes). Le texte donné est celui de la Crampon 1923 ; les mots entre parenthèses sont traduits du latin par Ad Fontes."
+    },
+    "evangile": {
+     "reference": "Luc 12, 35-40",
+     "incipit": "En ce temps-là, Jésus dit à ses disciples :",
+     "latin": [
+      "In illo témpore: Dixit Iesus discípulis suis: Sint lumbi vestri præcíncti, et lucernæ ardéntes in mánibus vestris, et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis: ut, cum vénerit et pulsáverit, conféstim apériant ei. Beáti servi illi, quos, cum vénerit dóminus, invénerit vigilántes: amen, dico vobis, quod præcínget se, et fáciet illos discúmbere, et tránsiens ministrábit illis. Et si vénerit in secúnda vigília, et si in tértia vigília vénerit, et ita invénerit, beáti sunt servi illi. Hoc autem scitóte, quóniam, si sciret paterfamílias, qua hora fur veníret, vigiláret útique, et non síneret pérfodi domum suam. Et vos estóte paráti, quia, qua hora non putátis, Fílius hóminis véniet."
+     ],
+     "francais": [
+      "Ayez la ceinture aux reins et vos lampes allumées ! Soyez semblables à des hommes qui attendent le moment où leur maître reviendra des noces, afin que, dès qu’il arrivera et frappera à la porte, ils lui ouvrent aussitôt. Heureux ces serviteurs que le maître, à son retour, trouvera veillant ! Je vous le dis en vérité, il se ceindra, il les fera mettre à table, et s’approchera pour les servir. Qu’il arrive à la deuxième veille, qu’il arrive à la troisième, s’il les trouve ainsi, heureux ces serviteurs ! Mais sachez bien que si le père de famille savait à quelle heure le voleur doit venir, il veillerait et ne laisserait point percer sa maison. Vous aussi, tenez-vous prêts, car le Fils de l’homme viendra à l’heure que vous ne pensez pas."
+     ],
+     "note": "Le latin du missel porte « lucernae ardentes in manibus vestris » (des lampes allumées dans vos mains) ; la Crampon n’a pas « dans vos mains »."
+    }
+   },
+   "verset": {
+    "texte": "« Il se ceindra, il les fera mettre à table, et s’approchera pour les servir. »",
+    "ref": "Luc 12, 37"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Leçon, Ecclésiastique 31, 8-11, et Évangile, Luc 12, 35-40",
+    "verif": "Textes relus : saint Thomas, Somme théologique, I-II, q. 21, a. 2 ; II-II, q. 106, a. 2 ; III, q. 84, a. 6 ; Catena aurea in Lucam, cap. 12, lect. 10 (Corpus Thomisticum) ; messe de saint Raymond, messe « Os iusti » du commun des confesseurs non pontifes, oraison de sainte Émérentienne, leçons du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "La Leçon : « il pouvait transgresser, et ne l’a pas fait »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Qui est celui-là, et nous le louerons ? » La leçon loue le juste parce qu’il « pouvait transgresser la loi, et ne l’a pas transgressée ; faire le mal, et ne l’a pas fait ». Saint Thomas explique pourquoi la louange suit ce pouvoir. **Louer ou blâmer quelqu’un, ce n’est rien d’autre que lui imputer la bonté ou la malice de son acte.** Or un acte n’est imputé à son auteur que s’il est en son pouvoir, s’il a la maîtrise de son acte ; et cela se trouve dans tous les actes volontaires, **car c’est par la volonté que l’homme a la maîtrise de son acte**. Aussi n’y a-t-il raison de louange ou de faute que dans les actes volontaires (I-II, q. 21, a. 2). Le juste de la leçon n’est pas loué de n’avoir pas pu pécher, mais d’avoir pu et de ne l’avoir pas voulu."
+      ],
+      "citation": {
+       "texte": "« Louer ou blâmer, ce n’est rien d’autre qu’imputer à quelqu’un la bonté ou la malice de son acte. »",
+       "ref": "Somme théologique, I-II, q. 21, a. 2",
+       "url": "https://www.corpusthomisticum.org/sth2006.html#34495"
+      }
+     },
+     {
+      "titre": "L’Évangile : le maître qui sert ses serviteurs",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Il se ceindra, il les fera mettre à table, et s’approchera pour les servir. » Dans la Chaîne d’or, où saint Thomas recueille les Pères, saint Grégoire explique que le maître **se ceint, c’est-à-dire se prépare à rétribuer** ; Théophylacte, qu’il se ceint parce qu’il ne donne pas toute l’abondance de ses biens d’un coup, mais selon une mesure, **car qui peut contenir Dieu tel qu’il est ?** « Il les fera mettre à table » : **ils se reposeront tout entiers**, eux qui n’ont pas eu de repos ici-bas ; saint Denys parle d’une vie sans blessure, dans la lumière et la région des vivants, comblée de tous les dons. Le latin dit « en passant, il les servira » (transiens ministrabit) : selon Théophylacte, **il leur rend la pareille, les servant comme ils l’ont servi** ; selon saint Grégoire, il passe du jugement au royaume, **ou il nous fait passer de la vue de son humanité à la contemplation de sa divinité** (Catena in Lucam, ch. 12, leçon 10)."
+      ]
+     },
+     {
+      "titre": "Ce que la Leçon et l’Évangile disent ensemble : l’innocent et le pénitent",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La leçon loue celui qui a été « trouvé sans tache » ; l’Évangile proclame heureux les serviteurs que le maître trouve veillant, qu’il vienne à la deuxième ou à la troisième veille, c’est-à-dire, selon saint Grégoire, même à ceux qui ne se sont convertis que dans la jeunesse ou la vieillesse. Lequel doit davantage à Dieu ? Saint Thomas répond que l’action de grâces répond à la grâce reçue. **Par la grandeur du don, l’innocent est tenu à une plus grande reconnaissance**, car il a reçu de Dieu un don plus grand et plus continu. Mais **le pénitent y est plus tenu en ce que le don lui est fait plus gratuitement : lui qui méritait la peine, il reçoit la grâce** ; comme un petit don fait au pauvre est plus grand pour lui qu’un grand don fait au riche (II-II, q. 106, a. 2)."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : la seconde planche",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La collecte loue Dieu d’avoir choisi saint Raymond comme « ministre insigne du sacrement de pénitence » et de lui avoir fait traverser les flots de la mer ; le bréviaire raconte qu’il revint de Majorque à Barcelone sur son manteau étendu sur les eaux. Saint Thomas explique pourquoi l’on appelle la pénitence **« la seconde planche après le naufrage »**. Pour qui traverse la mer, **le premier remède est de se garder dans un navire intact ; le second, quand le navire est brisé, est de s’attacher à une planche**. De même, dans la mer de cette vie, **le premier remède est de garder l’intégrité ; le second, si on l’a perdue par le péché, est de revenir par la pénitence** (III, q. 84, a. 6). La collecte demande de « porter de dignes fruits de pénitence » et de parvenir « au port du salut éternel »."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La louange suit le pouvoir de la volonté : le juste pouvait faire le mal et ne l’a pas voulu.",
+    "Le maître se fera serviteur de ses serviteurs : ils se reposeront tout entiers en lui.",
+    "L’innocent doit plus par la grandeur du don, le pénitent par sa gratuité ; la pénitence est la planche après le naufrage."
+   ],
+   "resolution": "Préparer aujourd’hui une bonne confession par un examen sincère, et remercier Dieu nommément pour un péché dont il m’a gardé.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 21, a. 2",
+     "detail": "L’acte humain est louable ou blâmable en tant qu’il est volontaire ; texte latin, Corpus Thomisticum (I-II, q. 6-21) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2006.html#34495"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Catena aurea in Lucam, cap. 12, lect. 10",
+     "detail": "Les Pères sur Luc 12, 37-38 (saint Grégoire, Théophylacte, saint Denys, saint Cyrille), recueillis par saint Thomas ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/clc09.html#85873"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 106, a. 2",
+     "detail": "L’innocent est-il plus tenu que le pénitent de rendre grâces à Dieu ? Texte latin, Corpus Thomisticum (II-II, q. 106-108) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3106.html#43494"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 84, a. 6",
+     "detail": "La pénitence, « seconde planche après le naufrage » ; texte latin, Corpus Thomisticum (III, q. 84-90) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4084.html#51253"
+    },
+    {
+     "label": "Missel romain de 1962, saint Raymond de Peñafort (23 janvier)",
+     "detail": "IIIe classe, blanc ; collecte propre « Deus, qui beatum Raymundum », le reste au commun des confesseurs non pontifes (messe « Os iusti », C5), avec Gloria, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-23.txt"
+    },
+    {
+     "label": "Missel romain de 1962, messe « Os iusti » du commun des confesseurs non pontifes",
+     "detail": "Leçon et évangile, texte latin d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C5.txt"
+    },
+    {
+     "label": "Missel romain, saint Raymond de Peñafort (texte français)",
+     "detail": "Traduction française de la collecte, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-23.txt"
+    },
+    {
+     "label": "Bréviaire romain, office de saint Raymond de Peñafort",
+     "detail": "Vie du saint (leçons du deuxième nocturne et leçon abrégée), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-23.txt"
+    },
+    {
+     "label": "Missel et bréviaire romains, sainte Émérentienne, vierge et martyre (23 janvier)",
+     "detail": "Mémoire ; collecte « Indulgentiam nobis » du commun d’une vierge martyre et leçon de la mémoire, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-23o.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, Ecclésiastique 31, 8-11",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Eccl%C3%A9siastique"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 12, 35-40",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "Le bréviaire rapporte que Raymond, né à Barcelone de la noble famille de Peñafort, étudia à Bologne le droit civil et canonique, y reçut le grade de docteur et y enseigna les saints canons avec grand succès. Chanoine et prévôt de l’Église de Barcelone, il entra à quarante-cinq ans chez les Frères Prêcheurs. Confesseur de saint Pierre Nolasque, il fut à l’origine, avec lui et le roi Jacques Ier d’Aragon, de l’Ordre de Notre-Dame de la Merci pour le rachat des captifs, auquel il donna sa règle. Appelé à Rome par Grégoire IX, qui en fit son pénitencier et son confesseur, il réunit en un seul recueil de Décrétales les décrets des pontifes. Il refusa l’archevêché de Tarragone, déposa après deux ans le généralat de son Ordre, et l’on rapporte qu’il revint de Majorque à Barcelone sur son manteau étendu sur la mer. Il mourut presque centenaire en 1275. On fait aussi mémoire de sainte Émérentienne, sœur de lait de sainte Agnès, encore catéchumène, lapidée près du tombeau d’Agnès et baptisée dans son sang."
+   }
+  },
+  "meditation": {
+   "titre": "Les épousailles de la Mère de Dieu",
+   "texte": [
+    "*Marie, la mère de Jésus était fiancée à Joseph* (Matth., V, 18.)",
+    "Il convenait que la vierge, de qui le Christ devait naître, fût mariée, à cause du Christ lui-même, à cause de sa mère, et aussi à cause de nous.",
+    "A cause du Christ pour quatre raisons :",
+    "1° Afin qu’il ne fût rejeté par les non-croyants comme un enfant illégitime. « Qu’aurait-on pu reprocher aux Juifs ou à Hérode, dit saint Ambroise, si leurs persécutions s’étaient exercées sur un enfant, apparemment né de l’adultère?»",
+    "2° Afin que l’on fût à même de dresser la généalogie du Christ, comme on la dressait d’ordinaire, d’après la descendance paternelle. « Celui qui est venu dans le monde, dit encore saint Ambroise, est décrit à la manière du monde. On recherche celui à qui doit échoir, au Sénat, ou dans les autres assemblées, les honneurs dus à une famille. C’est de ce même usage que témoignent les Saintes Ecritures : on s’y enquiert toujours de l’origine des hommes dont on parle ».",
+    "3° Afin que le Christ fût gardé contre les embûches, que le démon n’aurait pas manqué de susciter avec plus de violence à l’enfant qui venait de naître. « N’est-ce pas pour cacher son enfantement au diable, écrit saint Ignace, que la Vierge fut mariée? »",
+    "4° Afin que le Christ fût élevé par les soins de saint Joseph, qui reçut dès lors le nom de Père nourricier.",
+    "Pareillement pour la Vierge elle-même, les épousailles avaient leur utilité.",
+    "1° La Vierge échappait ainsi à la peine de la lapidation. Saint Jérôme en fait la remarque, « les Juifs frappaient de cette peine tout adultère ».",
+    "2° Elle était aussi protégée contre l’infamie. « Elle s’est mariée, dit saint Ambroise, afin de n’être point marquée, comme si elle avait été coupable, du signe de l’infamie, qu’entraîne la profanation de la virginité ».",
+    "3° En outre, comme l’observe saint Jérôme, ses épousailles lui assuraient les services de saint Joseph.",
+    "Les épousailles de la Vierge avaient aussi pour nous leurs avantages.",
+    "1° Saint Joseph était en mesure d’attester que le Christ était né d’une vierge. D’après saint Ambroise, en effet, « personne ne témoigne avec plus de poids, de la pudeur d’une femme, qu’un mari, qui, s’il n’avait pas connu le mystère, aurait été en droit de s’affliger de l’injure qui lui était faite, et de venger son opprobre ».",
+    "2° L’affirmation de sa virginité par la Vierge, inspirait plus de créance : « La foi aux paroles de Marie, dit encore saint Ambroise, est plus assurée et tout motif de mensonge s’évanouit. Car, si la Vierge avait été mère sans être mariée, elle aurait paru vouloir cacher sa faute par un mensonge. Mariée, elle n’avait plus aucun motif de mentir, puisque l’enfantement, pour les femmes, est la récompense de leur mariage, et la gloire de leurs noces ». On voit que ces deux premières raisons viennent confirmer notre foi.",
+    "3° De plus, toute excuse était ainsi enlevée aux vierges qui, faute de s’être gardées, n’évitent point le déshonneur. C’est toujours saint Ambroise qui le remarque : « Il ne convenait pas de permettre aux vierges qui vivent dans une mauvaise réputation, de se voiler d’une excuse, à savoir que la Mère du Seigneur avait eu, elle aussi, sa réputation ternie ».",
+    "4° Les épousailles de la Vierge étaient, en outre, un symbole de celles de toute l’Eglise. Car, selon saint Augustin, l’Eglise, quoique vierge, a été unie cependant à un époux, le Christ.",
+    "5° On peut encore donner une cinquième raison des épousailles de la Mère du Seigneur : c’est que, en sa personne, la virginité et le mariage ont été réunis dans le même honneur : ce qui va contre les hérétiques qui se sont attaqués à l’une ou à l’autre.",
+    "*(III, q. 29, a. 1.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Un vrai mariage",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le mariage de Marie et de Joseph fut-il un vrai mariage ? Saint Thomas distingue deux perfections. La première est dans la forme du mariage, **une union indivisible des âmes, par laquelle chacun des époux est tenu de garder indivisiblement sa foi à l’autre** ; la seconde est dans sa fin, la génération et l’éducation des enfants. Quant à la première, **ce fut entièrement un vrai mariage**, car tous deux consentirent à l’union conjugale, non à l’union charnelle, sinon sous condition, s’il plaisait à Dieu : aussi l’ange appelle-t-il Marie « ton épouse ». Quant à la seconde, il ne fut pas consommé par l’union charnelle, mais il eut sa perfection dans l’éducation de l’enfant. Saint Augustin le dit : **tout le bien des noces fut accompli chez les parents du Christ, l’enfant, la fidélité et le sacrement** (III, q. 29, a. 2)."
+      ],
+      "citation": {
+       "texte": "« Tout le bien des noces fut accompli chez les parents du Christ : l’enfant, la fidélité et le sacrement. »",
+       "ref": "Somme théologique, III, q. 29, a. 2, citant saint Augustin",
+       "url": "https://www.corpusthomisticum.org/sth4027.html#48118"
+      }
+     },
+     {
+      "titre": "Joseph, juste et témoin",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation fait de Joseph le témoin le plus sûr de la virginité de Marie. Commentant saint Matthieu, saint Thomas montre que l’Évangéliste confirme le mode de la naissance par celui à qui l’ange le révèle, recommandé à deux titres : **il est juste, et donc ne mentirait pas ; il est l’époux, et donc ne souffrirait pas une faute en elle**. Et pourquoi, juste, ne voulut-il pas la dénoncer ? Selon saint Jean Chrysostome, la justice dont parle l’Évangile est la justice générale, **qui comprend toute vertu, la piété et la clémence** : parce qu’il était juste, c’est-à-dire pieux, il ne voulut pas la livrer. Saint Augustin ajoute qu’un péché caché ne doit pas être repris publiquement, mais par un autre remède (Super Matthaeum, ch. 1, leçon 4)."
+      ]
+     },
+     {
+      "titre": "La virginité et le mariage, chacun à sa place",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« En sa personne, la virginité et le mariage ont été réunis dans le même honneur. » Saint Thomas rappelle l’erreur de Jovinien, qui refusait de préférer la virginité au mariage. Elle est détruite **par l’exemple du Christ, qui choisit une mère vierge et garda lui-même la virginité**, par la doctrine de l’Apôtre, qui conseille la virginité comme un bien meilleur, et par la raison : le bien divin passe avant le bien humain, le bien de l’âme avant celui du corps, la vie contemplative avant la vie active. **La virginité est ordonnée au bien de l’âme selon la vie contemplative, qui est de penser aux choses de Dieu** ; le mariage, au bien du corps, la multiplication du genre humain (II-II, q. 152, a. 4). L’un n’est pas condamné par l’autre : dans la maison de Nazareth, chacun reçoit son honneur."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Le mariage de Marie et de Joseph fut vrai : union indivisible des âmes, fidélité, sacrement.",
+    "Joseph, juste et pieux, est le témoin sûr de la virginité de Marie.",
+    "La virginité, ordonnée aux choses de Dieu, passe avant le mariage, sans le condamner."
+   ],
+   "resolution": "Prier aujourd’hui saint Joseph pour une famille que je connais, et garder fidèlement la parole donnée à ceux qui me sont confiés.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 120-122",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée. Le verset d’ouverture est en Matthieu 1, 18, et non « V, 18 » comme l’imprime l’ouvrage.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 29, a. 1",
+     "detail": "Référence imprimée par La Moelle (III, q. 29, a. 1), exacte : corps de l’article, traduit fidèlement. Texte latin, Corpus Thomisticum (III, q. 27-39).",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48109"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 29, a. 2",
+     "detail": "Y eut-il un vrai mariage entre Marie et Joseph ? Texte latin, Corpus Thomisticum (III, q. 27-39) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4027.html#48118"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 1, lect. 4",
+     "detail": "Commentaire de Matthieu 1, 18-19 (reportatio) ; texte latin, Corpus Thomisticum (la page couvre les chapitres 1 et 2) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cma01.html#87327"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 152, a. 4",
+     "detail": "La virginité est-elle préférable au mariage ? Texte latin, Corpus Thomisticum (II-II, q. 146-154) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3146.html#45075"
+    }
+   ]
+  }
  }
 }
