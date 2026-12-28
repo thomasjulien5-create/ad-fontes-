@@ -5505,5 +5505,236 @@
     }
    ]
   }
+ },
+ "2027-01-26": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saint Polycarpe",
+    "qualite": "Évêque et Martyr",
+    "classe": "IIIe classe",
+    "couleur": "rouge",
+    "commemoraisons": []
+   },
+   "propre": {
+    "epitre": {
+     "titre": "Épître",
+     "reference": "I Jean 3, 10-16",
+     "incipit": "Mes bien-aimés :",
+     "latin": [
+      "Caríssimi: Omnis qui non est iustus, non est ex Deo, et qui non díligit fratrem suum: quóniam hæc est annuntiátio, quam audístis ab inítio, ut diligátis altérutrum. Non sicut Cain, qui ex malígno erat, et occídit fratrem suum. Et propter quid occídit eum? Quóniam ópera eius malígna erant: fratris autem eius iusta. Nolíte mirári fratres, si odit vos mundus. Nos scimus quóniam transláti sumus de morte ad vitam, quóniam dilígimus fratres. Qui non díligit, manet in morte: omnis qui odit fratrem suum, homicída est. Et scitis, quóniam omnis homicída non habet vitam ætérnam in semetípso manéntem. In hoc cognóvimus caritátem Dei, quóniam ille ánimam suam pro nobis pósuit: et nos debémus pro frátribus ánimas pónere."
+     ],
+     "francais": [
+      "Quiconque ne pratique pas la justice n’est pas de Dieu, non plus que celui qui n’aime pas son frère. Car le message que vous avez entendu dès le commencement, c’est que nous nous aimions les uns les autres ; non point comme Caïn, qui était du malin et qui tua son frère. Et pourquoi le tua-t-il ? Parce que ses œuvres étaient mauvaises, tandis que celles de son frère étaient justes. Ne vous étonnez pas, mes frères, si le monde vous hait. Nous, nous savons que nous sommes passés de la mort à la vie, parce que nous aimons nos frères. Celui qui n’aime pas demeure dans la mort. Quiconque hait son frère est un meurtrier, et vous savez qu’aucun meurtrier n’a la vie éternelle demeurant en lui. À ceci nous avons connu l’amour, c’est que Lui a donné sa vie pour nous. Nous aussi, nous devons donner notre vie pour nos frères."
+     ],
+     "note": "La leçon commence avec la seconde phrase du verset 10 ; la Crampon y fait précéder « C’est à cela que l’on reconnaît les enfants de Dieu et les enfants du diable », qui appartient au paragraphe précédent. Au verset 10, la Vulgate dit « quiconque n’est pas juste » (omnis qui non est iustus) ; au verset 11, « l’annonce » (annuntiatio), que la Crampon rend par « le message »."
+    },
+    "evangile": {
+     "reference": "Matthieu 10, 26-32",
+     "incipit": "En ce temps-là, Jésus dit à ses disciples :",
+     "latin": [
+      "In illo témpore: Dixit Iesus discípulis suis: Nihil est opértum, quod non revelábitur; et occúltum, quod non sciétur. Quod dico vobis in ténebris, dícite in lúmine: et quod in aure audítis, prædicáte super tecta. Et nolíte timére eos, qui occídunt corpus, ánimam autem non possunt occídere; sed pótius timéte eum, qui potest et ánimam et corpus pérdere in gehénnam. Nonne duo pásseres asse véneunt: et unus ex illis non cadet super terram sine Patre vestro? Vestri autem capílli cápitis omnes numeráti sunt. Nolíte ergo timére: multis passéribus melióres estis vos. Omnis ergo, qui confitébitur me coram homínibus, confitébor et ego eum coram Patre meo, qui in coelis est."
+     ],
+     "francais": [
+      "Il n’y a rien de caché qui ne se découvre, rien de secret qui ne finisse par être connu. Ce que je vous dis dans les ténèbres, dites-le au grand jour, et ce qui vous est dit à l’oreille, publiez-le sur les toits. Ne craignez pas ceux qui tuent le corps, et ne peuvent tuer l’âme ; craignez plutôt celui qui peut perdre l’âme et le corps dans la géhenne. Deux passereaux ne se vendent-ils pas un as ? Et il n’en tombe pas un sur la terre, sans la permission de votre Père. Les cheveux mêmes de votre tête sont tous comptés. Ne craignez donc point : vous êtes de plus de prix que beaucoup de passereaux. Celui donc qui m’aura confessé devant les hommes, moi aussi je le confesserai devant mon Père qui est dans les cieux."
+     ],
+     "note": "La leçon liturgique omet le début du verset 26, « Ne les craignez donc point. Car… », et commence à « Il n’y a rien de caché »."
+    }
+   },
+   "verset": {
+    "texte": "« Ne craignez pas ceux qui tuent le corps, et ne peuvent tuer l’âme. »",
+    "ref": "Matthieu 10, 28"
+   },
+   "commentaire": {
+    "mode": "synthese",
+    "portee": "Épître, I Jean 3, 10-16, et Évangile, Matthieu 10, 26-32",
+    "verif": "Textes relus : saint Thomas, Somme théologique, II-II, q. 26, a. 5 ; q. 34, a. 3-4 ; q. 3, a. 2 ; Super Matthaeum, cap. 10, lect. 2 (Corpus Thomisticum) ; messe de saint Polycarpe, commun d’un martyr pontife, leçons du bréviaire (saint Jérôme, Des hommes illustres) (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : donner sa vie pour ses frères",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Nous aussi, nous devons donner notre vie pour nos frères. » Le commentaire de cette épître ne nous est pas parvenu de saint Thomas, mais il pose dans la Somme la question que soulève ce verset : faut-il aimer le prochain plus que son propre corps ? Il répond par l’ordre de la charité : on doit aimer davantage ce qui a une plus pleine raison d’être aimé. Or **la société dans la pleine participation de la béatitude, qui est la raison d’aimer le prochain, est une plus grande raison d’aimer que la participation de la béatitude par rejaillissement, qui est la raison d’aimer son propre corps** ; aussi **devons-nous aimer le prochain, quant au salut de son âme, plus que notre propre corps** (II-II, q. 26, a. 5). Celui qui livre son corps pour le salut de son frère ne fait donc pas une folie : il suit l’ordre même de l’amour, et l’exemple de celui qui « a donné sa vie pour nous »."
+      ],
+      "citation": {
+       "texte": "« Nous devons aimer le prochain, quant au salut de son âme, plus que notre propre corps. »",
+       "ref": "Somme théologique, II-II, q. 26, a. 5",
+       "url": "https://www.corpusthomisticum.org/sth3025.html#40025"
+      }
+     },
+     {
+      "titre": "L’Évangile : ce que peuvent ceux qui tuent le corps",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Ne craignez pas ceux qui tuent le corps. » Saint Thomas voit trois obstacles qui pouvaient détourner les apôtres de prêcher : les injures, la crainte de la mort, l’affection charnelle. Contre la crainte de la mort, il donne trois raisons. **Le corps a en lui la nécessité de mourir** : celui qui le tue ne fait pas ce qui n’aurait pas eu lieu un jour. **La mort du corps, pour la gloire, est même désirable** : « Qui me délivrera de ce corps de mort ? » Et **elle est brève et passagère**. Puis : « ils ne peuvent tuer l’âme » : **comme le corps vit par l’âme, ainsi l’âme vit par Dieu, et Dieu est la vie de l’âme**. Il remarque aussi : « rien de caché qui ne se découvre » ; si la vérité des disciples ne paraît pas aussitôt, elle paraîtra plus tard (Super Matthaeum, ch. 10, leçon 2)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : la haine qui tue",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Saint Jean dit : « Quiconque hait son frère est un meurtrier » ; l’Évangile parle de ceux qui tuent le corps. Saint Thomas montre ce qu’est la haine du prochain. L’amour est dû au prochain selon ce qu’il tient de Dieu, la nature et la grâce, non selon ce qu’il tient de lui-même et du diable, le péché ; **on peut haïr le péché du frère, mais non sa nature ni sa grâce** ; et haïr son péché appartient encore à l’amour du frère (II-II, q. 34, a. 3). La haine est-elle plus grave que les actes qui nuisent au prochain ? **Du côté du désordre de celui qui pèche, elle est plus grave, car elle dérègle la volonté, d’où vient la racine du péché : s’il y a quelque faute dans les péchés extérieurs contre le prochain, elle vient tout entière de la haine intérieure** (a. 4). Caïn avait tué Abel dans son cœur avant de le frapper."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : confesser devant les hommes",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Saint Jérôme, au bréviaire, montre Polycarpe, disciple de saint Jean, répondant à Marcion qui lui demandait s’il le reconnaissait : « Je te reconnais pour le fils aîné du diable », puis livré au feu à Smyrne devant le peuple qui criait contre lui. « Celui qui m’aura confessé devant les hommes… » Saint Thomas précise quand la confession de la foi est nécessaire au salut. Comme tout précepte affirmatif, elle n’oblige pas à tout instant, mais selon le lieu et le temps : **quand, en l’omettant, on soustrairait à Dieu l’honneur qui lui est dû, ou au prochain l’utilité qu’on lui doit**, par exemple **si quelqu’un, interrogé sur la foi, se taisait, et laissait croire qu’il ne l’a pas ou qu’elle n’est pas vraie, ou détournait les autres de la foi par son silence** (II-II, q. 3, a. 2)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "L’ordre de la charité veut que le salut du frère passe avant notre propre corps.",
+    "Ceux qui tuent le corps ne peuvent rien sur l’âme, dont Dieu est la vie.",
+    "La haine dérègle la volonté et contient déjà le meurtre ; confesser la foi est un devoir quand se taire la trahirait."
+   ],
+   "resolution": "Ne pas me taire aujourd’hui si l’on attaque la foi devant moi, et renoncer intérieurement à toute rancune contre un frère.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 26, a. 5",
+     "detail": "Faut-il aimer le prochain plus que son propre corps ? Texte latin, Corpus Thomisticum (II-II, q. 25-26) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3025.html#40025"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 10, lect. 2",
+     "detail": "Commentaire direct de l’Évangile (Matthieu 10, 26-28) ; texte latin, Corpus Thomisticum (la page couvre Matthieu 6, 19 à 12) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cml0619.html#87356"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 34, a. 3-4",
+     "detail": "La haine du prochain est-elle toujours un péché, et le plus grave des péchés contre le prochain ? Texte latin, Corpus Thomisticum (II-II, q. 34-43) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3034.html#40472"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 3, a. 2",
+     "detail": "La confession de la foi est-elle nécessaire au salut ? Texte latin, Corpus Thomisticum (II-II, q. 1-16) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3001.html#38934"
+    },
+    {
+     "label": "Missel romain de 1962, saint Polycarpe, évêque et martyr (26 janvier)",
+     "detail": "IIIe classe, rouge ; épître propre I Jean 3, 10-16, le reste au commun d’un martyr pontife (C2-1, évangile au commun C2a-1), avec Gloria, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-26.txt"
+    },
+    {
+     "label": "Missel romain de 1962, commun d’un martyr pontife",
+     "detail": "Évangile Matthieu 10, 26-32, texte latin d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C2a-1.txt"
+    },
+    {
+     "label": "Missel romain, saint Polycarpe (texte français)",
+     "detail": "Traduction française de la collecte, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-26.txt"
+    },
+    {
+     "label": "Bréviaire romain, office de saint Polycarpe",
+     "detail": "Saint Jérôme, Des hommes illustres, ch. 17 (4e leçon), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-26.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, I Jean 3, 10-16",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/1_Jean"
+    },
+    {
+     "label": "Bible Crampon 1923, Matthieu 10, 26-32",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Matthieu"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "Saint Jérôme, dont le bréviaire lit le livre Des hommes illustres, rapporte que Polycarpe, disciple de l’apôtre Jean, fut ordonné par lui évêque de Smyrne, et devint le premier de toute l’Asie, parce qu’il avait eu pour maîtres quelques-uns des apôtres et plusieurs de ceux qui avaient vu le Seigneur. Venu à Rome sous l’empereur Antonin le Pieux, au temps du pape Anicet, pour des questions touchant le jour de Pâques, il y ramena à la foi beaucoup de fidèles séduits par Marcion et Valentin. Marcion l’ayant abordé en lui demandant : « Nous connais-tu ? », il répondit : « Je te reconnais pour être le fils aîné du diable. » Sous le règne de Marc Antonin et de Lucius Aurelius Commode, lors de la quatrième persécution après Néron, il fut livré au feu à Smyrne, devant le proconsul et le peuple qui criait contre lui. Il avait écrit aux Philippiens une épître qu’on lisait encore dans les Églises d’Asie. La collecte demande de ressentir la protection de celui dont nous célébrons la naissance au ciel."
+   }
+  },
+  "meditation": {
+   "titre": "La prière de Jésus-Christ au jardin",
+   "texte": [
+    "*Et s’en allant un peu plus loin, il se prosterna le visage contre terre, priant et disant : Mon Père...* (Matth., XXVI, 39.)",
+    "**I**",
+    "Trois conditions de la prière sont recommandées ici :",
+    "1° La solitude. *S’en allant un peu plus loin;* car, il se sépare même de ceux qu’il s’est choisi. Le Christ a dit lui-même, en saint Matthieu (VI, 26) : *Lorsque vous voudrez prier, entrez dans votre chambre, et la porte en étant fermée, priez votre Père dans le secret.* Cependant, il faut remarquer qu’il ne s’éloigne pas beaucoup, mais un peu, pour nous apprendre qu’il n’est jamais loin de ceux qui l’invoquent; et aussi pour que les Apôtres le voient prier et prennent exemple.",
+    "2° L’humilité. *Il se prosterna la face contre terre.* Il donne ainsi un exemple d’humilité : d’abord, parce que l’humilité est nécessaire à la prière; et aussi, à cause de la présomption de saint Pierre, qui avait dit : *S’il me faut mourir avec vous, je ne vous renierai point.* Et si le Christ se prosterne, c’est pour signifier qu’il ne devait pas se confier en soi-même.",
+    "3° La dévotion, quand il dit : *Mon Père.* Celui qui prie, doit prier par dévotion. C’est une condition nécessaire. Il dit : *Mon Père,* parce qu’il est Fils unique par nature, et non par adoption.",
+    "**II**",
+    "*Mon Père, s’il est possible, que ce calice s’éloigne de moi : néanmoins qu’il en soit, non comme je veux, mais comme vous voulez.*",
+    "Il s’agit ici du contenu de la prière. Le Christ a prié selon sa nature sensible, c’est-à-dire, en tant que sa prière exprimait le désir de sa nature sensible, comme une avocate de cette partie de lui-même, exposant à Dieu dans sa prière, ce qui était dans le désir de sa vie sensible.",
+    "Et cela, pour nous enseigner 3 choses :",
+    "*a*) La vérité de sa nature humaine, prise par lui avec tous ses sentiments naturels.",
+    "*b*) Pour nous apprendre que l’homme doit soumettre à la volonté divine ses désirs proprement humains. Saint Augustin explique : « Le Christ, dans son rôle d’homme, exprime la volonté foncière de l’homme, quand il dit : *Que ce calice s’éloigne de moi.* C’était là une volonté humaine, un vouloir propre et comme privé; mais parce qu’il veut être un homme au cœur droit et soumis à Dieu, il ajoute : *Cependant, que tout se fasse, non comme je veux, mais comme vous voulez.*",
+    "*(3 q. 21, a. 11.)*",
+    "*c*) Et en cela, il nous donne un modèle de la manière dont nous devons ordonner nos sentiments, de telle sorte, qu’ils ne soient pas en désaccord avec la règle divine. Ce n’est donc pas un mal, que nous ayons horreur de ce qui coûte fort à la nature, pourvu cependant, que nous restions dans l’ordre de la volonté divine.",
+    "Le Christ avait deux volontés : l’une qu’il tenait du Père, en tant que Dieu; l’autre en tant qu’il était homme; et celle-ci, il la soumettait en tout au Père, nous donnant ainsi un exemple de soumettre notre volonté à celle du Père. Il est dit en saint Jean (VI, 38) : *Je suis descendu du ciel, non pour faire ma volonté, mais la volonté de celui qui m’a envoyé, la volonté du père.*",
+    "*(Sur saint Matthieu, c. XXVI.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Une vraie tristesse",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Mon âme est triste jusqu’à la mort. » Saint Thomas montre que le Christ a connu une vraie tristesse. La joie de la contemplation divine était retenue dans son esprit par une disposition de la puissance divine, sans se répandre dans ses puissances sensibles, de sorte que la douleur sensible n’en était pas exclue. Or la tristesse est dans l’appétit sensible comme la douleur, avec une différence d’objet : **la douleur a pour objet la blessure perçue par le toucher, la tristesse le mal saisi au dedans, par la raison ou l’imagination**. L’âme du Christ pouvait saisir intérieurement quelque chose comme nuisible, **pour lui-même, sa passion et sa mort, et pour les autres, le péché des disciples ou des Juifs qui le mettaient à mort**. Aussi y eut-il en lui une vraie tristesse, d’une autre manière cependant qu’en nous (III, q. 15, a. 6)."
+      ],
+      "citation": {
+       "texte": "« Comme il y eut dans le Christ une vraie douleur, ainsi put-il y avoir en lui une vraie tristesse. »",
+       "ref": "Somme théologique, III, q. 15, a. 6",
+       "url": "https://www.corpusthomisticum.org/sth4002.html#47518"
+      }
+     },
+     {
+      "titre": "Deux volontés sans opposition",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation parle des deux volontés du Christ. Y avait-il entre elles une contrariété ? Saint Thomas répond par un exemple. **Si le roi veut que le voleur soit pendu pour le bien de la cité, et qu’un parent de celui-ci veuille, par amour privé, qu’il ne le soit pas, il n’y a pas contrariété de volontés**, à moins que la volonté du bien privé n’aille jusqu’à vouloir empêcher le bien public. De même, la volonté de la nature et celle de la sensibilité, dans le Christ, voulaient autre chose que la volonté divine et que sa volonté de raison ; mais **elles ne repoussaient pas la raison pour laquelle la volonté divine voulait la passion**, et elles n’empêchaient ni ne retardaient sa volonté de raison (III, q. 18, a. 6). L’effroi de la nature peut demeurer dans une âme entièrement soumise."
+      ]
+     },
+     {
+      "titre": "« S’il est possible »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le Christ demande sous condition : « s’il est possible ». Saint Thomas explique ce que l’on peut demander absolument. Il rapporte le mot de Socrate, selon Valère Maxime : ne demander aux dieux que de nous donner les biens, car eux savent ce qui est utile à chacun. C’est en partie vrai **des choses qui peuvent avoir une mauvaise issue et dont on peut bien ou mal user, comme les richesses, les honneurs, les royaumes, les brillants mariages**. Mais **il y a des biens dont l’homme ne peut mal user : ceux qui nous rendent heureux et par lesquels nous méritons la béatitude ; les saints les demandent absolument** : « Montrez-nous votre face, et nous serons sauvés » (II-II, q. 83, a. 5). Le reste se demande comme au jardin, en remettant tout à la volonté du Père."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Le Christ a connu une vraie tristesse, pour sa passion et pour le péché des hommes.",
+    "La volonté de la nature peut redouter ce que la raison, soumise à Dieu, accepte.",
+    "On demande absolument la grâce et le salut ; le reste, « s’il est possible »."
+   ],
+   "resolution": "Dire aujourd’hui, devant une épreuve redoutée, la prière du jardin : « Non comme je veux, mais comme vous voulez », et passer quelques minutes seul en prière.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 182-184",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; aucune correction du texte, ponctuation de l’édition conservée. Méditation du mardi de la Septuagésime, prise selon l’Avis placé en tête du tome I. La parole « Lorsque vous voudrez prier, entrez dans votre chambre » est en Matthieu 6, 6 (et non VI, 26).",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 21, a. 2",
+     "detail": "Référence imprimée par La Moelle (3 q. 21, a. 11), inexacte pour l’article : la question 21 n’a que quatre articles, et le passage traduit (partie II, a et b) est l’article 2 (corps de l’article, avec la citation de saint Augustin), traduit fidèlement. Texte latin, Corpus Thomisticum (III, q. 16-26).",
+     "url": "https://www.corpusthomisticum.org/sth4016.html#47805"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 26, lect. 5",
+     "detail": "Référence imprimée par La Moelle (Sur saint Matthieu, c. XXVI), exacte : commentaire de Matthieu 26, 39, source de la partie I et de la fin de la partie II, traduit fidèlement. Texte latin, Corpus Thomisticum (la page couvre les chapitres 26 à 28).",
+     "url": "https://www.corpusthomisticum.org/cml26.html#87406"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 15, a. 6",
+     "detail": "Y eut-il de la tristesse dans le Christ ? Texte latin, Corpus Thomisticum (III, q. 2-15) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4002.html#47518"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 18, a. 6",
+     "detail": "Y eut-il contrariété de volontés dans le Christ ? Texte latin, Corpus Thomisticum (III, q. 16-26) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4016.html#47730"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 83, a. 5",
+     "detail": "Faut-il demander quelque chose de déterminé dans la prière ? Texte latin, Corpus Thomisticum (II-II, q. 82-91) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3082.html#42498"
+    }
+   ]
+  }
  }
 }
