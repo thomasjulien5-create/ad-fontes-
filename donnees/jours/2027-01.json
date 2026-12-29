@@ -5736,5 +5736,227 @@
     }
    ]
   }
+ },
+ "2027-01-27": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saint Jean Chrysostome",
+    "qualite": "Évêque, Confesseur et Docteur",
+    "classe": "IIIe classe",
+    "couleur": "blanc",
+    "commemoraisons": []
+   },
+   "propre": {
+    "epitre": {
+     "titre": "Épître",
+     "reference": "II Timothée 4, 1-8",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Testíficor coram Deo, et Iesu Christo, qui iudicatúrus est vivos et mórtuos, per advéntum ipsíus et regnum eius: prǽdica verbum, insta opportúne, importune: árgue, óbsecra, íncrepa in omni patiéntia, et doctrína. Erit enim tempus, cum sanam doctrínam non sustinébunt, sed ad sua desidéria, coacervábunt sibi magistros, pruriéntes áuribus, et a veritáte quidem audítum avértent, ad fábulas autem converténtur. Tu vero vígila, in ómnibus labóra, opus fac Evangelístæ, ministérium tuum imple. Sóbrius esto. Ego enim iam delíbor, et tempus resolutiónis meæ instat. Bonum certámen certávi, cursum consummávi, fidem servávi. In réliquo repósita est mihi coróna iustítiæ, quam reddet mihi Dóminus in illa die, iustus iudex: non solum autem mihi, sed et iis, qui díligunt advéntum eius."
+     ],
+     "francais": [
+      "Je t’adjure devant Dieu et devant le Christ Jésus, qui doit juger les vivants et les morts, et par son apparition et son règne, prêche la parole, insiste à temps et à contretemps, reprends, menace, exhorte, avec une entière patience et toujours en instruisant. Car un temps viendra où les hommes ne supporteront plus la saine doctrine ; mais ils se donneront une foule de docteurs, suivant leurs convoitises et avides de ce qui peut chatouiller leurs oreilles ; ils les fermeront à la vérité pour les ouvrir à des fables. Mais toi, sois circonspect en toutes choses, endure la souffrance, fais l’œuvre d’un prédicateur de l’Évangile, sois tout entier à ton ministère. Car, pour moi, je sers déjà de libation, et le moment de mon départ est proche. J’ai combattu le bon combat, j’ai achevé ma course, j’ai gardé la foi ; il ne me reste plus qu’à recevoir la couronne de justice, que me donnera en ce jour-là le Seigneur, le juste Juge, et non seulement à moi, mais à tous ceux qui auront aimé son avènement."
+     ],
+     "note": "Au verset 5, la Crampon traduit sur le grec ; le latin du missel, que commente saint Thomas, dit : « Pour toi, veille, travaille en toutes choses, fais l’œuvre d’un évangéliste, remplis ton ministère. Sois sobre » (Tu vero vigila, in omnibus labora, opus fac Evangelistae, ministerium tuum imple. Sobrius esto). Traduction du latin par Ad Fontes."
+    },
+    "evangile": {
+     "reference": "Matthieu 5, 13-19",
+     "incipit": "En ce temps-là, Jésus dit à ses disciples :",
+     "latin": [
+      "In illo témpore: Dixit Iesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Ad níhilum valet ultra, nisi ut mittátur foras, et conculcétur ab homínibus. Vos estis lux mundi. Non potest cívitas abscóndi supra montem pósita. Neque accéndunt lucérnam, et ponunt eam sub módio, sed super candelábrum, ut lúceat ómnibus, qui in domo sunt. Sic luceat lux vestra coram homínibus, ut vídeant ópera vestra bona, et gloríficent Patrem vestrum, qui in cœlis est. Nolíte putáre, quóniam veni sólvere legem aut prophétas: non veni sólvere, sed adimplére. Amen, quippe dico vobis, donec tránseat cœlum et terra, iota unum aut unus apex non præteríbit a lege, donec ómnia fiant. Qui ergo sólverit unum de mandátis istis mínimis, et docúerit sic hómines, mínimus vocábitur in regno cœlórum: qui autem fécerit et docúerit, hic magnus vocábitur in regno cœlórum."
+     ],
+     "francais": [
+      "Vous êtes le sel de la terre. Si le sel s’affadit, avec quoi lui rendra-t-on sa saveur ? Il n’est plus bon à rien qu’à être jeté dehors et foulé aux pieds par les hommes. Vous êtes la lumière du monde. Une ville située au sommet d’une montagne ne peut être cachée ; et on n’allume pas une lampe pour la mettre sous le boisseau, mais sur le chandelier, et elle éclaire tous ceux qui sont dans la maison. Qu’ainsi votre lumière brille devant les hommes, afin que, voyant vos bonnes œuvres, ils glorifient votre Père qui est dans les cieux.",
+      "Ne pensez pas que je sois venu abolir la Loi ou les Prophètes ; je ne suis pas venu les abolir, mais les accomplir. Car, je vous le dis en vérité, jusqu’à ce que passent le ciel et la terre, un seul iota ou un seul trait de la Loi ne passera pas, que tout ne soit accompli. Celui donc qui aura violé un de ces moindres commandements, et appris aux hommes à faire de même, sera le moindre dans le royaume des cieux ; mais celui qui les aura pratiqués et enseignés, sera grand dans le royaume des cieux."
+     ]
+    }
+   },
+   "verset": {
+    "texte": "« Celui qui les aura pratiqués et enseignés, sera grand dans le royaume des cieux. »",
+    "ref": "Matthieu 5, 19"
+   },
+   "commentaire": {
+    "mode": "direct",
+    "portee": "Épître, II Timothée 4, 1-8, et Évangile, Matthieu 5, 13-19",
+    "verif": "Textes relus : saint Thomas, Super II Epistolam ad Timotheum, cap. 4, lect. 1 et 2 ; Super Matthaeum (reportatio), cap. 5, v. 19 ; Somme théologique, II-II, q. 177, a. 1 (Corpus Thomisticum) ; messe de saint Jean Chrysostome, commun des docteurs, leçon du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : veiller, et travailler",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Pour toi, veille, travaille en toutes choses, fais l’œuvre d’un évangéliste. » Saint Thomas montre l’ordre de ces trois mots, dans le latin que lit le missel. D’abord la sollicitude : **veille**, comme les bergers qui gardaient leur troupeau pendant la nuit ; mais **la sollicitude sans travail est vaine**, aussi l’Apôtre ajoute-t-il : **veille, mais de manière à faire quelque chose**, c’est-à-dire travaille, et cela en toutes choses, auprès de tout genre d’hommes, comme il est dit : « Prêchez l’Évangile à toute créature. » Enfin il dit en quoi travailler : évangéliser, **œuvre noble, puisque c’est pour cela que le Christ a été envoyé**. Et il éclaire le début de la leçon : le Christ jugera **les vivants et les morts**, c’est-à-dire ceux qui seront trouvés vivants à son avènement, ou bien **les bons, qui vivent de la vie de la grâce, et les méchants** (Super II Tim., ch. 4, leçon 1)."
+      ],
+      "citation": {
+       "texte": "« La sollicitude sans le travail est vaine. »",
+       "ref": "Super II Epistolam ad Timotheum, cap. 4, lect. 1",
+       "url": "https://www.corpusthomisticum.org/ct2.html#87911"
+      }
+     },
+     {
+      "titre": "L’Évangile : les plus petits commandements",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Celui qui aura violé un de ces moindres commandements… » Saint Thomas rapporte plusieurs lectures. Selon saint Jean Chrysostome, **ces plus petits commandements sont ceux du Christ**, qu’il va donner : petits par humilité, comme il se dit lui-même petit, ou parce que les transgresser est une faute moindre ; **mais plus grands à observer, car la loi disait : « Tu ne tueras pas », et le Christ : « Ne te mets pas en colère »**. Selon saint Augustin et saint Jérôme, ce sont les observances les moindres de la loi. Et que veut dire « le moindre dans le royaume des cieux » ? Saint Augustin l’entend de la vie éternelle, où **ne sera personne qui n’ait été grand** ; saint Grégoire, de l’Église, **car celui dont la vie est méprisée voit sa prédication méprisée** (Super Matthaeum, ch. 5, v. 19)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : la couronne de justice",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’Évangile promet d’être grand dans le royaume ; l’Apôtre attend « la couronne de justice, que me donnera le Seigneur, le juste Juge ». Comment parler de justice, objecte saint Thomas, si « la vie éternelle est une grâce de Dieu » ? Il répond : **elle est grâce quant à la racine du mérite, justice quant à l’acte qui procède de la volonté** ; ou encore, c’est la couronne donnée aux justes selon leurs œuvres justes. Cette couronne est double. **La principale, la récompense essentielle, n’est rien d’autre que la joie de la vérité : Dieu est donc notre couronne.** La seconde, l’auréole, est due à certaines œuvres particulières, celles des martyrs, des vierges, des docteurs (Super II Tim., ch. 4, leçon 2). Celui qui pratique et enseigne la loi du Christ reçoit à la fois Dieu même et l’éclat propre de son œuvre."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : la Bouche d’or",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le bréviaire rapporte que Jean d’Antioche fut appelé Chrysostome « à cause du fleuve d’or de son éloquence », et saint Pie X en a fait le patron des prédicateurs. Saint Thomas explique cette grâce de la parole. Les grâces données gratuitement sont pour l’utilité des autres ; or **la connaissance reçue de Dieu ne peut servir à autrui que par la parole**. L’Esprit Saint donne donc de parler avec efficacité, de trois manières : **pour instruire l’intelligence, en enseignant ; pour mouvoir l’affection, en faisant écouter volontiers la parole de Dieu ; pour faire aimer ce que signifient les paroles et vouloir l’accomplir, en fléchissant l’auditeur**. Mais l’Esprit se sert de la langue de l’homme comme d’un instrument, et c’est lui qui achève l’œuvre au dedans : **si l’Esprit Saint ne remplit le cœur des auditeurs, la voix des docteurs résonne en vain aux oreilles du corps**, dit saint Grégoire (II-II, q. 177, a. 1)."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La vigilance doit devenir travail : l’œuvre d’évangéliser est celle pour laquelle le Christ fut envoyé.",
+    "Les commandements du Christ, petits par humilité, sont plus grands à observer ; la vie méprisée rend la parole méprisée.",
+    "La couronne est grâce dans sa racine et justice dans l’acte ; Dieu même est notre couronne."
+   ],
+   "resolution": "Avant de parler aujourd’hui de Dieu à quelqu’un, demander à l’Esprit Saint de toucher son cœur, et mettre d’abord en pratique ce que je voudrais dire.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super II Epistolam ad Timotheum, cap. 4, lect. 1",
+     "detail": "Commentaire direct de l’Épître (II Timothée 4, 1 et 5) ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/ct2.html#87911"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super Matthaeum, cap. 5, v. 19",
+     "detail": "Commentaire direct de l’Évangile (Matthieu 5, 19), reportatio ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/cma0510.html#87573"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super II Epistolam ad Timotheum, cap. 4, lect. 2",
+     "detail": "Commentaire de II Timothée 4, 8 : la couronne de justice ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/ct2.html#87912"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 177, a. 1",
+     "detail": "La grâce de la parole ; texte latin, Corpus Thomisticum (II-II, q. 171-178) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3171.html#46048"
+    },
+    {
+     "label": "Missel romain de 1962, saint Jean Chrysostome, évêque, confesseur et docteur (27 janvier)",
+     "detail": "IIIe classe, blanc ; collecte propre « Ecclesiam tuam, quaesumus, Domine », le reste au commun des docteurs (messe « In medio », C4a), avec Gloria, d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-27.txt"
+    },
+    {
+     "label": "Missel romain de 1962, commun des docteurs, messe « In medio »",
+     "detail": "Épître et évangile, texte latin d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C4a.txt"
+    },
+    {
+     "label": "Missel romain, saint Jean Chrysostome (texte français)",
+     "detail": "Traduction française de la collecte, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-27.txt"
+    },
+    {
+     "label": "Bréviaire romain, office de saint Jean Chrysostome",
+     "detail": "Leçon de l’office, texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-27.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, II Timothée 4, 1-8",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/2_Timoth%C3%A9e"
+    },
+    {
+     "label": "Bible Crampon 1923, Matthieu 5, 13-19",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Matthieu"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "Le bréviaire rapporte que Jean d’Antioche, surnommé Chrysostome, « Bouche d’or », à cause du fleuve d’or de son éloquence, fut ordonné prêtre de l’Église d’Antioche, puis, à la mort de Nectaire, placé malgré lui sur le siège de Constantinople par les soins de l’empereur Arcadius. Il s’éleva avec une grande force contre la corruption des mœurs et la vie licencieuse des grands, et s’attira de violentes haines ; il blessa l’impératrice Eudoxie en lui reprochant d’avoir pris l’argent de la veuve Callitrope et le champ d’une autre veuve. Envoyé en exil, tandis que les veuves et les pauvres pleuraient le départ de leur père commun, il y souffrit beaucoup et ramena pourtant bien des âmes à la foi. Tous admirent le nombre, la piété et la beauté de ses sermons et de ses écrits. Son corps repose dans la basilique Vaticane, et saint Pie X l’a donné pour patron aux prédicateurs. La collecte demande que la grâce céleste fasse croître l’Église qu’il a illuminée par ses mérites et sa doctrine."
+   }
+  },
+  "meditation": {
+   "titre": "Des bonnes œuvres",
+   "texte": [
+    "*Que si on élève sur ce fondement un édifice d’or, d’argent, de pierres précieuses, de bois, de foin, de paille, l’ouvrage de chacun apparaîtra.* (I Cor., III, 12.)",
+    "**I**",
+    "Les œuvres de l’homme qui s’inspire des choses spirituelles et divines sont comparées à l’or, l’argent, les pierres précieuses, autant de matières solides, brillantes, précieuses. Mais c’est en ce sens que l’on désigne les œuvres de la contemplation et de l’amour de Dieu. Il est dit dans l’Apocalypse (III, 18) : *Je vous conseille d’acheter de moi l’or éprouvé au feu,* c’est-à-dire, la sagesse avec la charité. L’argent, ce sont les actes d’adhésion de l’homme aux vérités spirituelles, qu’il faut croire, aimer et contempler. La Glose rapporte l’argent à l’amour du prochain. Les pierres précieuses désignent les œuvres diverses des vertus et qui font l’ornement de l’âme.",
+    "Mais les œuvres humaines, par lesquelles l’homme poursuit les biens corporels pour se les procurer, sont comparées à la paille; car, ce sont des œuvres méprisables. Elles brillent, mais sont facilement réduites en cendres. Elles diffèrent entre elles cependant; car, les unes ont plus de stabilité, les autres sont plus facilement détruites. Les hommes eux-mêmes, parmi les créatures charnelles, sont plus dignes, et se conservent par succession : ils sont comparés au bois. La chair de l’homme est plus facilement corrompue par la maladie et par la mort : elle est comparée au foin. Tout ce qui appartient à la gloire passe très facilement, et on le compare à la paille.",
+    "Ainsi donc, édifier sur le fondement l’or, l’argent, les pierres précieuses, c’est édifier sur le fondement de la foi, tout ce qui appartient à la contemplation de la sagesse des choses divines, et de l’amour de Dieu, au culte des Saints, au secours du prochain et à la pratique des vertus. Mais surédifier le bois, le foin, la paille, c’est bâtir avec de l’humain, avec le culte de la chair et de la gloire extérieure.",
+    "**II**",
+    "Il arrive que l’homme se laisse séduire par les choses corporelles, de trois manières :",
+    "*a*) S’il en fait sa fin. C’est un péché mortel. Par là, l’homme ne bâtit pas sur le vrai fondement; détruisant le vrai, il bâtit sur un autre. La fin est le fondement des désirs.",
+    "*b*) Celui qui veut user des choses, en les ordonnant totalement à la gloire de Dieu, celui-là ne bâtit pas avec le bois, le foin ou la paille, mais avec l’or, l’argent et les pierres précieuses.",
+    "*c*) Il en est qui ne mettent pas leur fin dans ces choses, et qui ne les désirent pas non plus contre Dieu, mais qui les convoitent plus qu’ils ne devraient, de telle sorte qu’ils sont alourdis pour les choses de Dieu : ceux-là pèchent véniellement.",
+    "Et c’est là proprement bâtir avec le bois, le foin, la paille; parce que toutes les œuvres qui relèvent de vues temporelles sont entachées de fautes vénielles, à cause de cet amour trop ardent qu’on a pour elles. Et cet amour, selon qu’il est plus ou moins adhérent, est comparé au bois, au foin, à la paille.",
+    "*(Sur la 1re Epître aux Corinthiens, c. III.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Ce que le feu consumera",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation compare au bois, au foin et à la paille l’amour trop ardent des choses temporelles. Saint Thomas reprend cette image dans la Somme. Il écarte deux lectures : ce ne sont pas les péchés mortels, car celui qui bâtit ainsi « sera sauvé comme à travers le feu », alors que ceux qui font les œuvres de la chair n’hériteront pas du royaume ; ce ne sont pas non plus les bonnes œuvres mêlées de faiblesse, car toute bonne œuvre se rapporte à la charité et appartient à l’or. **Ce sont les péchés véniels qui se mêlent aux soins des choses terrestres** : comme ces matières sont amassées dans la maison sans appartenir à la substance de l’édifice, et peuvent brûler sans que l’édifice soit détruit, **ainsi les péchés véniels se multiplient dans l’homme, l’édifice spirituel demeurant**, et ils sont purifiés par le feu de la tribulation en cette vie ou du purgatoire après elle (I-II, q. 89, a. 2)."
+      ],
+      "citation": {
+       "texte": "« Les péchés véniels se multiplient dans l’homme, l’édifice spirituel demeurant. »",
+       "ref": "Somme théologique, I-II, q. 89, a. 2",
+       "url": "https://www.corpusthomisticum.org/sth2085.html#37388"
+      }
+     },
+     {
+      "titre": "La fin, fondement des désirs",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« La fin est le fondement des désirs. » Saint Thomas montre que **tout ce que l’homme désire, il le désire pour la fin dernière**. Car tout ce qu’il désire, il le désire comme un bien, soit comme le bien parfait, soit comme ce qui y tend : tout commencement est ordonné à son achèvement. Et la fin dernière meut l’appétit comme le premier moteur meut les autres : **les biens seconds ne meuvent l’appétit que par rapport au premier désirable**. Faut-il donc toujours penser à la fin ? Non : **la force de la première intention, qui regarde la fin dernière, demeure dans tout désir, même si l’on ne pense pas à la fin en acte ; comme celui qui marche sur une route n’a pas besoin de penser au but à chaque pas** (I-II, q. 1, a. 6 et ad 3). C’est ainsi qu’on peut ordonner « totalement à la gloire de Dieu » les plus humbles occupations."
+      ]
+     },
+     {
+      "titre": "Le malade qui aime la santé",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Celui qui bâtit en bois et en paille perd-il quelque chose de sa charité ? Saint Thomas répond que le péché véniel ne la diminue ni directement ni par mérite. **La charité regarde la fin dernière, et le péché véniel est un désordre dans ce qui mène à la fin** ; or l’amour de la fin ne diminue pas parce qu’on commet quelque désordre dans les moyens, **comme il arrive que des malades, qui aiment beaucoup la santé, se conduisent mal dans l’observation de leur régime**. Et Dieu ne se détourne pas de l’homme plus que l’homme ne se détourne de lui. Mais il ajoute qu’on peut parler d’une diminution indirecte : **les péchés véniels, et la cessation des œuvres de charité, disposent à sa perte** (II-II, q. 24, a. 10). Le foin n’abat pas la maison, mais il prépare l’incendie."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Les péchés véniels sont la paille amassée dans la maison : ils brûleront, l’édifice demeurant.",
+    "La fin dernière meut tous nos désirs ; sa première intention demeure à chaque pas.",
+    "Le péché véniel n’ôte pas la charité, mais il dispose à la perdre."
+   ],
+   "resolution": "Offrir dès le matin à la gloire de Dieu le travail de la journée, et retrancher une attache précise qui m’alourdit pour les choses de Dieu.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 184-186",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; ponctuation de l’édition conservée, à l’exception d’un point fautif après « temporelles », supprimé. Méditation du mercredi de la Septuagésime, prise selon l’Avis placé en tête du tome I.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super I Epistolam ad Corinthios, cap. 3, lect. 2",
+     "detail": "Référence imprimée par La Moelle (Sur la 1re Épître aux Corinthiens, c. III), exacte : commentaire de I Corinthiens 3, 12, traduit fidèlement. Texte latin, Corpus Thomisticum (la page couvre les chapitres 1 à 7, partie authentique du commentaire).",
+     "url": "https://www.corpusthomisticum.org/c1c.html#86242"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 89, a. 2",
+     "detail": "Les péchés véniels sont-ils signifiés par le bois, le foin et la paille ? Texte latin, Corpus Thomisticum (I-II, q. 85-89) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2085.html#37388"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 1, a. 6",
+     "detail": "L’homme veut-il tout ce qu’il veut pour la fin dernière ? (corps de l’article et réponse à la troisième objection) ; texte latin, Corpus Thomisticum (I-II, q. 1-5) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2001.html#33450"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 24, a. 10",
+     "detail": "La charité peut-elle diminuer ? Texte latin, Corpus Thomisticum (II-II, q. 23-24) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3023.html#39864"
+    }
+   ]
+  }
  }
 }
