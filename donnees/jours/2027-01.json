@@ -5958,5 +5958,242 @@
     }
    ]
   }
+ },
+ "2027-01-28": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saint Pierre Nolasque",
+    "qualite": "Confesseur",
+    "classe": "IIIe classe",
+    "couleur": "blanc",
+    "commemoraisons": [
+     "sainte Agnès, vierge et martyre (seconde fête)"
+    ]
+   },
+   "propre": {
+    "epitre": {
+     "titre": "Épître",
+     "reference": "I Corinthiens 4, 9-14",
+     "incipit": "Mes frères :",
+     "note": "Le missel commence au milieu du verset 9, à « Spectaculum facti sumus » (« nous avons été en spectacle ») ; la Crampon donne le verset entier. La leçon se conclut par une formule propre à la liturgie, « in Christo Iesu, Domino nostro », que le texte de saint Paul n’a pas à cet endroit : ces derniers mots sont traduits du latin par Ad Fontes. Au verset 14, le fichier de Divinum Officium porte « confúndant », coquille corrigée ici en « confúndam », leçon de la Vulgate.",
+     "latin": [
+      "Fratres: Spectáculum facti sumus mundo et Angelis et homínibus. Nos stulti propter Christum, vos autem prudéntes in Christo: nos infírmi, vos autem fortes: vos nóbiles, nos autem ignóbiles. Usque in hanc horam et esurímus, et sitímus, et nudi sumus, et cólaphis cǽdimur, et instábiles sumus, et laborámus operántes mánibus nostris: maledícimur, et benedícimus: persecutiónem pátimur, et sustinémus: blasphemámur, et obsecrámus: tamquam purgaménta huius mundi facti sumus, ómnium peripséma usque adhuc. Non ut confúndam vos, hæc scribo, sed ut fílios meos caríssimos móneo: in Christo Iesu, Dómino nostro."
+     ],
+     "francais": [
+      "Car il semble que Dieu nous ait fait paraître, nous les Apôtres, comme les derniers des hommes, comme des condamnés à mort, puisque nous avons été en spectacle au monde, aux anges et aux hommes. Nous, nous sommes insensés à cause du Christ, et vous, vous êtes sages en Jésus-Christ ; nous, nous sommes faibles, et vous, vous êtes forts ; vous, vous êtes en honneur, et nous dans le mépris ! À cette heure encore, nous souffrons la faim, la soif, la nudité ; nous sommes meurtris de coups, nous n’avons ni feu ni lieu, et nous nous fatiguons à travailler de nos propres mains ; maudits, nous bénissons ; persécutés, nous le supportons ; calomniés, nous supplions ; nous sommes jusqu’à présent comme les balayures du monde, le rebut des hommes. Ce n’est pas pour vous faire honte que j’écris ces choses ; mais je vous avertis comme mes enfants bien-aimés, dans le Christ Jésus notre Seigneur."
+     ]
+    },
+    "evangile": {
+     "reference": "Luc 12, 32-34",
+     "incipit": "En ce temps-là, Jésus dit à ses disciples :",
+     "note": "Au verset 32, l’édition de Wikisource imprime « il a plus à votre Père », coquille manifeste corrigée en « il a plu ».",
+     "latin": [
+      "In illo témpore: Dixit Iesus discípulis suis: Nolíte timére, pusíllus grex, quia complácuit Patri vestro dare vobis regnum. Véndite quæ possidétis, et date eleemósynam. Fácite vobis sácculos, qui non veteráscunt, thesáurum non deficiéntem in cœlis: quo fur non apprópiat, neque tínea corrúmpit. Ubi enim thesáurus vester est, ibi et cor vestrum erit."
+     ],
+     "francais": [
+      "Ne craignez point, petit troupeau, car il a plu à votre Père de vous donner le royaume. Vendez ce que vous avez, et donnez l’aumône. Faites-vous des bourses que le temps n’use pas, un trésor inépuisable dans les cieux, où les voleurs n’ont point d’accès, et où les mites ne rongent point. Car là où est votre trésor, là aussi sera votre cœur."
+     ]
+    }
+   },
+   "verset": {
+    "texte": "« Car là où est votre trésor, là aussi sera votre cœur. »",
+    "ref": "Luc 12, 34"
+   },
+   "commentaire": {
+    "mode": "direct",
+    "portee": "Épître, I Corinthiens 4, 9-14, et Évangile, Luc 12, 32-34",
+    "verif": "Textes relus : saint Thomas, Super I Epistolam ad Corinthios, cap. 4, lect. 2 ; Somme théologique, II-II, q. 186, a. 3 ; q. 188, a. 1 et 6 ; III, q. 48, a. 4 (Corpus Thomisticum) ; messe de saint Pierre Nolasque, messe « Iustus ut palma » du commun des confesseurs non pontifes et leçons du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : qui sont les vrais méprisés ?",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Vous, vous êtes en honneur, et nous dans le mépris ! » Saint Thomas lit ce cri de l’Apôtre avec une pointe d’ironie : les Corinthiens s’estiment dignes d’honneur parce qu’ils ne souffrent pas d’outrages, et les Apôtres passent pour méprisables. **Et pourtant, selon la vérité des choses, c’est l’inverse : seuls sont méprisables ceux qui méprisent Dieu**, selon la parole : « Ceux qui me méprisent seront méprisés. » Puis il pose une objection : le psaume dit « Je n’ai pas vu le juste abandonné », et voici les Apôtres affamés, assoiffés, nus. Il répond qu’**ils souffraient sans être abandonnés, car la providence divine réglait en eux l’abondance et la disette, autant qu’il leur était utile pour l’exercice de la vertu**, comme l’Apôtre le dit : « Je sais être rassasié et avoir faim ; je puis tout en celui qui me fortifie » (Super I Cor., ch. 4, leçon 2).",
+       "Enfin, sur les derniers mots, « le rebut de tous jusqu’à présent », il note que cet opprobre a un terme : **un jour il cessera**, et les impies diront eux-mêmes, au livre de la Sagesse : « Voilà ceux dont nous faisions un objet de dérision : comment sont-ils comptés parmi les fils de Dieu ? »"
+      ],
+      "citation": {
+       "texte": "« Seuls sont méprisables ceux qui méprisent Dieu. »",
+       "ref": "Super I Epistolam ad Corinthios, cap. 4, lect. 2",
+       "url": "https://www.corpusthomisticum.org/c1c.html#86245"
+      }
+     },
+     {
+      "titre": "L’Évangile : « Vendez ce que vous avez »",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le Seigneur dit au petit troupeau : « Vendez ce que vous avez, et donnez l’aumône », et le bréviaire rapporte que Pierre Nolasque vendit son patrimoine avant de tout dépenser pour les captifs. Saint Thomas explique pourquoi ce dépouillement est le premier pas de la perfection. **Pour parvenir à la charité parfaite, il faut retirer totalement son affection des choses du monde** ; or la possession attire le cœur vers ce qu’il possède. Il cite saint Augustin : **« Les biens de la terre sont aimés plus étroitement quand on les a acquis que quand on les désirait »** ; refuser ce qui manque, c’est repousser une chose étrangère, arracher ce que l’on possède, c’est se couper un membre. **C’est pourquoi le premier fondement pour acquérir la charité parfaite est la pauvreté volontaire** (II-II, q. 186, a. 3). L’Évangile en donne la raison dernière : « Là où est votre trésor, là aussi sera votre cœur. »"
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : un ordre pour les captifs",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’Apôtre qui accepte d’être « le rebut du monde » et le disciple qui vend tout pour donner l’aumône dessinent le portrait d’un religieux. Saint Thomas explique que les ordres religieux, tous ordonnés à la perfection de la charité, se distinguent d’abord par l’œuvre de charité qu’ils servent : **l’un est ordonné à recevoir les pèlerins, un autre à visiter ou à racheter les captifs** (II-II, q. 188, a. 1). Et parmi les ordres voués à la vie active, il établit un rang : **parmi les œuvres de la vie active, racheter les captifs l’emporte sur recevoir les hôtes** (II-II, q. 188, a. 6). L’Ordre de Notre-Dame de la Merci, fondé par saint Pierre Nolasque avec saint Raymond de Peñafort et le roi Jacques d’Aragon, a reçu ce que le Docteur angélique tient pour la plus haute des œuvres extérieures de miséricorde."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : se donner soi-même en rançon",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le bréviaire rapporte que Pierre Nolasque aimait à répéter qu’il désirait se vendre lui-même pour la délivrance des captifs, et que ses religieux s’engageaient, par un quatrième vœu, à demeurer en otage s’il le fallait. La collecte rattache cette œuvre à une autre délivrance : « délivrés de la servitude du péché ». Saint Thomas explique que l’homme était doublement captif : **par la servitude du péché**, car « celui qui commet le péché est esclave du péché », et **par la dette de la peine**. La passion du Christ fut comme un prix qui nous a libérés de l’une et de l’autre : **le Christ a satisfait, non en donnant de l’argent ou quelque chose de semblable, mais en donnant ce qu’il y avait de plus grand, lui-même, pour nous. C’est pourquoi la passion du Christ est appelée notre rédemption** (III, q. 48, a. 4). Le rédempteur des captifs imitait ainsi, autant qu’un homme le peut, le Rédempteur."
+      ],
+      "citation": {
+       "texte": "« Le Christ a satisfait, non en donnant de l’argent, mais en donnant ce qu’il y avait de plus grand, lui-même, pour nous. »",
+       "ref": "Somme théologique, III, q. 48, a. 4",
+       "url": "https://www.corpusthomisticum.org/sth4046.html#49031"
+      }
+     }
+    ]
+   },
+   "essentiel": [
+    "Seuls sont méprisables ceux qui méprisent Dieu ; l’opprobre des justes aura un terme.",
+    "La pauvreté volontaire est le premier fondement de la charité parfaite.",
+    "Racheter les captifs est la plus haute des œuvres actives de miséricorde, à l’image du Christ qui s’est donné lui-même."
+   ],
+   "resolution": "Aujourd’hui, retrancher une dépense superflue et en donner le prix à une œuvre qui secourt des chrétiens captifs ou persécutés, en priant pour eux.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super I Epistolam ad Corinthios, cap. 4, lect. 2",
+     "detail": "Commentaire direct de l’Épître (I Corinthiens 4, 10-13) ; texte latin, Corpus Thomisticum (la page couvre les chapitres 1 à 7, partie authentique du commentaire) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/c1c.html#86245"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 186, a. 3",
+     "detail": "La pauvreté est-elle requise pour la perfection de la vie religieuse ? Texte latin, Corpus Thomisticum (II-II, q. 183-189) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3183.html#46434"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 188, a. 1",
+     "detail": "La diversité des ordres religieux selon leurs fins, dont le rachat des captifs ; texte latin, Corpus Thomisticum (II-II, q. 183-189) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3183.html#46570"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 188, a. 6",
+     "detail": "Le rang des ordres religieux ; « racheter les captifs l’emporte sur recevoir les hôtes » ; texte latin, Corpus Thomisticum (II-II, q. 183-189) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3183.html#46617"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 48, a. 4",
+     "detail": "La passion du Christ a-t-elle opéré notre salut par mode de rédemption ? Texte latin, Corpus Thomisticum (III, q. 46-52) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4046.html#49031"
+    },
+    {
+     "label": "Missel romain de 1962, saint Pierre Nolasque, confesseur (28 janvier)",
+     "detail": "IIIe classe, blanc ; collecte propre « Deus, qui in tuae caritatis exemplum », le reste au commun des confesseurs non pontifes (messe « Iustus ut palma »), avec Gloria ; mémoire de sainte Agnès (seconde fête), d’après les données libres du projet Divinum Officium (texte latin) ; rang et mémoire vérifiés sur le calendrier de 1962.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-28.txt"
+    },
+    {
+     "label": "Missel romain de 1962, Commun des confesseurs non pontifes, messe « Iustus ut palma »",
+     "detail": "Épître (I Corinthiens 4, 9-14) et évangile (Luc 12, 32-34), d’après les données libres du projet Divinum Officium (texte latin).",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C5-1.txt"
+    },
+    {
+     "label": "Missel romain, saint Pierre Nolasque et mémoire de sainte Agnès (texte français)",
+     "detail": "Traductions françaises de la collecte et de l’oraison de la mémoire, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-28.txt"
+    },
+    {
+     "label": "Bréviaire romain, leçons du 28 janvier",
+     "detail": "Vie de saint Pierre Nolasque (4e à 6e leçons, et leçon unique abrégée) et collecte, texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-28.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, I Corinthiens 4, 9-14",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit et conclusion liturgiques traduits du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/1_Corinthiens"
+    },
+    {
+     "label": "Bible Crampon 1923, Luc 12, 32-34",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Luc"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "Pierre Nolasque, rapporte le bréviaire, naquit de noble race près de Carcassonne et se distingua dès l’enfance par une charité singulière envers le prochain. Orphelin dans son adolescence, il vendit son patrimoine et se retira en Espagne, à Barcelone ; quand il eut dépensé tout son avoir pour racheter les chrétiens tombés en servitude chez les infidèles, il aimait à répéter qu’il désirait se vendre lui-même pour leur délivrance, ou prendre leurs chaînes à leur place. Une nuit, la Vierge lui fit entendre qu’il serait agréable à son Fils et à elle-même de voir naître un ordre voué à la libération des captifs ; avec saint Raymond de Peñafort et le roi Jacques Ier d’Aragon, avertis la même nuit, il fonda l’Ordre de Notre-Dame de la Merci, dont les religieux s’engageaient, par un quatrième vœu, à demeurer en otage si la délivrance des chrétiens le demandait. Il mourut la nuit de Noël 1256, en récitant le psaume : « Le Seigneur a envoyé la rédemption à son peuple. » La collecte demande que, délivrés de la servitude du péché, nous jouissions de la liberté perpétuelle dans la patrie céleste. La messe fait aussi mémoire de sainte Agnès, dont l’Église célébrait autrefois en ce jour une seconde fête : l’oraison demande d’imiter par une vie sainte celle dont nous honorons la solennité."
+   }
+  },
+  "meditation": {
+   "titre": "La récompense",
+   "texte": [
+    "*Chacun recevra sa récompense particulière selon son travail.* (I Cor., III, 8.)",
+    "**I**",
+    "Cette récompense est commune à tous, et propre à chacun.",
+    "*a*) Elle est commune, parce que c’est le même objet de vision et de jouissance pour tous : Dieu. *Vous trouverez vos délices dans le Tout-Puissant,* dit Job (XXII, 26). Et Isaïe dit aussi : *En ce jour-là, le Seigneur des armées sera une couronne de gloire, et un bouquet de fleurs, et de réjouissance, pour le reste de son peuple.* (XXVIII, 5.) C’est pourquoi saint Matthieu rapporte qu’il fut donné un denier à tous les ouvriers de la vigne.",
+    "*b*) Elle est propre à chacun cependant, parce que l’un verra plus clairement qu’un autre, et jouira plus pleinement selon sa capacité. C’est pourquoi saint Jean dit : *Dans la maison de mon Père, il y a plusieurs demeures.* (Joan., XIV, 2.) Et c’est pourquoi il est dit : *Chacun recevra sa récompense particulière.*",
+    "On montre ensuite ce qu’il faut entendre par la mesure particulière de la récompense, selon cette parole : *Chacun selon son travail.* Cela ne signifie nullement l’égalité dans la quantité de travail, en vue de la récompense; car, il est dit en saint Paul (2 Cor., IV, 17) : *Le moment si court et si léger des afflictions que nous souffrons en cette vie produit en nous le poids éternel d’une gloire souveraine et incomparable.* Mais on veut désigner l’égalité de proportion, en ce sens que plus nous aurons travaillé, plus notre récompense sera grande.",
+    "**II**",
+    "Mais le plus grand travail peut s’entendre de trois manières :",
+    "1° Sous le rapport de la charité, qui en est la forme, et à laquelle correspond la gloire essentielle qui récompense, c’est-à-dire, la vision et la jouissance de Dieu. En saint Jean, il est dit : *Celui qui m’aime sera aimé de mon Père, et je l’aimerai aussi, et je me découvrirai moi-même à lui.* (XIV, 21.) Par où l’on voit que celui qui travaille en vertu d’une plus grande charité, malgré que son travail soit moindre par la quantité, recevra cependant davantage de gloire essentielle.",
+    "2° Sous le rapport de l’espèce d’œuvre accomplie. Dans les choses humaines, celui-là gagne davantage qui fait une œuvre plus noble, comme l’architecte par rapport au manœuvre, bien que l’architecte peine moins corporellement. De même dans les choses divines, celui qui fait une œuvre plus noble reçoit une récompense plus grande, par quelque prérogative de gloire accidentelle, bien que, peut-être, il ait moins peiné corporellement. Ainsi, il y a une auréole pour les docteurs, les vierges, les martyrs.",
+    "3° Sous le rapport de la quantité de travail; et cela de trois manières :",
+    "*a*) Parfois un plus grand travail mérite une récompense plus grande, surtout du côté de la rémission de la peine; par exemple, les jeûnes plus longs, les pèlerinages plus lointains… Récompense plus grande aussi par la joie ressentie d’un plus grand travail.",
+    "*b*) Parfois le travail est plus pénible, par manque d’élan de la volonté. Ce que nous faisons volontiers, nous devient moins pénible. Et dans ce cas, la quantité de travail n’augmente pas la récompense; mais la diminue, au contraire. C’est en ce sens qu’Isaïe (40, 36) a pu dire : *Ils prendront des ailes comme l’aigle, ils courront sans se fatiguer et ils marcheront sans qu’ils se lassent.* Et il avait dit auparavant : *La jeunesse se lasse et succombe; sa vigueur a des affaiblissements.*",
+    "*(Sur la 1re Epître aux Corinthiens, c. III.)*"
+   ],
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Voir Dieu plus ou moins parfaitement",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation dit que la récompense est commune, puisque tous voient le même Dieu, et propre à chacun, puisque « l’un verra plus clairement qu’un autre ». Saint Thomas en donne la raison dans la Somme. **Parmi ceux qui voient Dieu dans son essence, l’un le verra plus parfaitement que l’autre** ; non par une image de Dieu plus parfaite, car cette vision ne passe par aucune image, mais parce que l’intelligence de l’un aura une plus grande capacité de voir. Or cette capacité ne vient pas de la nature : elle vient de la lumière de gloire. Et qui en recevra davantage ? **Celui qui a plus de charité, car là où la charité est plus grande, le désir est plus grand ; et le désir rend en quelque sorte celui qui désire apte et prêt à recevoir ce qu’il désire.** Aussi celui qui aura plus de charité verra Dieu plus parfaitement et sera plus heureux (I, q. 12, a. 6). Les « plusieurs demeures » se mesurent à l’amour."
+      ],
+      "citation": {
+       "texte": "« Le désir rend en quelque sorte celui qui désire apte et prêt à recevoir ce qu’il désire. »",
+       "ref": "Somme théologique, I, q. 12, a. 6",
+       "url": "https://www.corpusthomisticum.org/sth1003.html#28728"
+      }
+     },
+     {
+      "titre": "La charité, racine du mérite",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Celui qui travaille en vertu d’une plus grande charité… recevra davantage de gloire essentielle. » Saint Thomas l’établit en traitant du mérite. **La vie éternelle consiste dans la jouissance de Dieu ; or le mouvement de l’âme vers cette jouissance est l’acte propre de la charité**, qui ordonne à cette fin les actes de toutes les autres vertus. C’est pourquoi **le mérite de la vie éternelle appartient d’abord à la charité**, aux autres vertus ensuite, selon que la charité les commande. Il ajoute une seconde raison : **ce que nous faisons par amour, nous le faisons de la manière la plus volontaire** ; et puisque le mérite demande que l’acte soit volontaire, il est attribué principalement à la charité (I-II, q. 114, a. 4). Le même travail, accompli avec plus d’amour, vaut davantage devant Dieu."
+      ]
+     },
+     {
+      "titre": "La peine qui vient de la volonté",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation distingue deux sortes de « plus grand travail ». Saint Thomas fait la même distinction en répondant à une objection : la charité, qui rend tout facile, semblerait diminuer le mérite. Une œuvre peut être pénible de deux manières. **D’abord par la grandeur de l’œuvre, et cette grandeur du labeur augmente le mérite** : la charité ne diminue pas ce labeur, elle fait au contraire entreprendre les plus grandes œuvres. **Ensuite par la défaillance de celui qui agit, car est pénible à chacun ce qu’il ne fait pas d’une volonté prompte ; et ce labeur-là diminue le mérite, et la charité l’enlève** (I-II, q. 114, a. 4, ad 2). Ailleurs il donne la règle générale : **ce qui fait le mérite et la vertu, c’est le bien plus que le difficile** ; il ne faut donc pas que tout ce qui est plus difficile soit plus méritoire, mais seulement ce qui est plus difficile de telle sorte qu’il soit aussi meilleur (II-II, q. 27, a. 8, ad 3). L’aigle d’Isaïe court sans se fatiguer : c’est la charité qui lui donne des ailes."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Tous les élus voient le même Dieu, mais chacun selon la mesure de sa charité.",
+    "Le mérite appartient d’abord à la charité, parce que ce que l’on fait par amour est le plus volontaire.",
+    "La peine qui vient de la lâcheté de la volonté n’ajoute rien au mérite : le bien compte plus que le difficile."
+   ],
+   "resolution": "Faire aujourd’hui de bon cœur, sans traîner ni me plaindre, le devoir qui me coûte le plus, en l’offrant à Dieu par amour.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 186-188",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; ponctuation de l’édition conservée. Méditation du jeudi de la Septuagésime, prise selon l’Avis placé en tête du tome I. Le texte annonce, au 3°, « trois manières » et n’en donne que deux, comme saint Thomas (« dupliciter ») ; la référence « Isaïe (40, 36) » est inexacte : il s’agit d’Isaïe 40, 31, et 40, 30 pour la seconde citation.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Super I Epistolam ad Corinthios, cap. 3, lect. 2",
+     "detail": "Référence imprimée par La Moelle (Sur la 1re Épître aux Corinthiens, c. III), exacte : commentaire de I Corinthiens 3, 8, traduit fidèlement. Texte latin, Corpus Thomisticum (la page couvre les chapitres 1 à 7, partie authentique du commentaire).",
+     "url": "https://www.corpusthomisticum.org/c1c.html#86242"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I, q. 12, a. 6",
+     "detail": "Parmi ceux qui voient Dieu dans son essence, l’un le voit-il plus parfaitement que l’autre ? Texte latin, Corpus Thomisticum (I, q. 3-14) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth1003.html#28728"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 114, a. 4",
+     "detail": "La grâce est-elle principe du mérite principalement par la charité ? (corps de l’article et réponse à la deuxième objection) ; texte latin, Corpus Thomisticum (I-II, q. 109-114) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2109.html#38683"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 27, a. 8, ad 3",
+     "detail": "Le bien compte plus que le difficile pour le mérite ; texte latin, Corpus Thomisticum (II-II, q. 27-33) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3027.html#40154"
+    }
+   ]
+  }
  }
 }
