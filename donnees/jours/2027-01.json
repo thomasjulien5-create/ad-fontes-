@@ -6195,5 +6195,232 @@
     }
    ]
   }
+ },
+ "2027-01-29": {
+  "textes": {
+   "liturgie": {
+    "nom": "Saint François de Sales",
+    "qualite": "Évêque, Confesseur et Docteur",
+    "classe": "IIIe classe",
+    "couleur": "blanc",
+    "commemoraisons": []
+   },
+   "propre": {
+    "epitre": {
+     "titre": "Épître",
+     "reference": "II Timothée 4, 1-8",
+     "incipit": "Mon bien-aimé :",
+     "latin": [
+      "Caríssime: Testíficor coram Deo, et Iesu Christo, qui iudicatúrus est vivos et mórtuos, per advéntum ipsíus et regnum eius: prǽdica verbum, insta opportúne, importune: árgue, óbsecra, íncrepa in omni patiéntia, et doctrína. Erit enim tempus, cum sanam doctrínam non sustinébunt, sed ad sua desidéria, coacervábunt sibi magistros, pruriéntes áuribus, et a veritáte quidem audítum avértent, ad fábulas autem converténtur. Tu vero vígila, in ómnibus labóra, opus fac Evangelístæ, ministérium tuum imple. Sóbrius esto. Ego enim iam delíbor, et tempus resolutiónis meæ instat. Bonum certámen certávi, cursum consummávi, fidem servávi. In réliquo repósita est mihi coróna iustítiæ, quam reddet mihi Dóminus in illa die, iustus iudex: non solum autem mihi, sed et iis, qui díligunt advéntum eius."
+     ],
+     "francais": [
+      "Je t’adjure devant Dieu et devant le Christ Jésus, qui doit juger les vivants et les morts, et par son apparition et son règne, prêche la parole, insiste à temps et à contretemps, reprends, menace, exhorte, avec une entière patience et toujours en instruisant. Car un temps viendra où les hommes ne supporteront plus la saine doctrine ; mais ils se donneront une foule de docteurs, suivant leurs convoitises et avides de ce qui peut chatouiller leurs oreilles ; ils les fermeront à la vérité pour les ouvrir à des fables. Mais toi, sois circonspect en toutes choses, endure la souffrance, fais l’œuvre d’un prédicateur de l’Évangile, sois tout entier à ton ministère. Car, pour moi, je sers déjà de libation, et le moment de mon départ est proche. J’ai combattu le bon combat, j’ai achevé ma course, j’ai gardé la foi ; il ne me reste plus qu’à recevoir la couronne de justice, que me donnera en ce jour-là le Seigneur, le juste Juge, et non seulement à moi, mais à tous ceux qui auront aimé son avènement."
+     ],
+     "note": "Au verset 5, la Crampon traduit sur le grec ; le latin du missel, que commente saint Thomas, dit : « Pour toi, veille, travaille en toutes choses, fais l’œuvre d’un évangéliste, remplis ton ministère. Sois sobre » (Tu vero vigila, in omnibus labora, opus fac Evangelistae, ministerium tuum imple. Sobrius esto). Traduction du latin par Ad Fontes."
+    },
+    "evangile": {
+     "reference": "Matthieu 5, 13-19",
+     "incipit": "En ce temps-là, Jésus dit à ses disciples :",
+     "latin": [
+      "In illo témpore: Dixit Iesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Ad níhilum valet ultra, nisi ut mittátur foras, et conculcétur ab homínibus. Vos estis lux mundi. Non potest cívitas abscóndi supra montem pósita. Neque accéndunt lucérnam, et ponunt eam sub módio, sed super candelábrum, ut lúceat ómnibus, qui in domo sunt. Sic luceat lux vestra coram homínibus, ut vídeant ópera vestra bona, et gloríficent Patrem vestrum, qui in cœlis est. Nolíte putáre, quóniam veni sólvere legem aut prophétas: non veni sólvere, sed adimplére. Amen, quippe dico vobis, donec tránseat cœlum et terra, iota unum aut unus apex non præteríbit a lege, donec ómnia fiant. Qui ergo sólverit unum de mandátis istis mínimis, et docúerit sic hómines, mínimus vocábitur in regno cœlórum: qui autem fécerit et docúerit, hic magnus vocábitur in regno cœlórum."
+     ],
+     "francais": [
+      "Vous êtes le sel de la terre. Si le sel s’affadit, avec quoi lui rendra-t-on sa saveur ? Il n’est plus bon à rien qu’à être jeté dehors et foulé aux pieds par les hommes. Vous êtes la lumière du monde. Une ville située au sommet d’une montagne ne peut être cachée ; et on n’allume pas une lampe pour la mettre sous le boisseau, mais sur le chandelier, et elle éclaire tous ceux qui sont dans la maison. Qu’ainsi votre lumière brille devant les hommes, afin que, voyant vos bonnes œuvres, ils glorifient votre Père qui est dans les cieux.",
+      "Ne pensez pas que je sois venu abolir la Loi ou les Prophètes ; je ne suis pas venu les abolir, mais les accomplir. Car, je vous le dis en vérité, jusqu’à ce que passent le ciel et la terre, un seul iota ou un seul trait de la Loi ne passera pas, que tout ne soit accompli. Celui donc qui aura violé un de ces moindres commandements, et appris aux hommes à faire de même, sera le moindre dans le royaume des cieux ; mais celui qui les aura pratiqués et enseignés, sera grand dans le royaume des cieux."
+     ]
+    }
+   },
+   "verset": {
+    "texte": "« Qu’ainsi votre lumière brille devant les hommes, afin que, voyant vos bonnes œuvres, ils glorifient votre Père qui est dans les cieux. »",
+    "ref": "Matthieu 5, 16"
+   },
+   "commentaire": {
+    "mode": "direct",
+    "portee": "Épître, II Timothée 4, 1-8, et Évangile, Matthieu 5, 13-19",
+    "verif": "Textes relus : saint Thomas, Super II Epistolam ad Timotheum, cap. 4, lect. 1 ; Somme théologique, II-II, q. 132, a. 1 ; q. 157, a. 4 ; III, q. 42, a. 4 (Corpus Thomisticum) ; messe de saint François de Sales, commun des docteurs, leçons du bréviaire (Divinum Officium) ; Crampon 1923 (Wikisource).",
+    "sections": [
+     {
+      "titre": "L’Épître : des fables, et la sobriété",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "« Ils fermeront leurs oreilles à la vérité pour les ouvrir à des fables. » Saint Thomas définit le mot : **la fable est un assemblage de choses étonnantes où manque la vérité** ; c’est ce que veulent entendre ceux qui ont « la démangeaison des oreilles », et il rappelle l’avis de l’Apôtre : « Évite les fables ineptes et vaines. » La saine doctrine, au contraire, est celle **qui n’a aucun mélange de fausseté**. Puis, au prédicateur qui doit veiller et travailler, l’Apôtre donne une règle de mesure : « Sois sobre », selon le latin que lit le missel. Saint Thomas l’entend d’abord de la sobriété du corps, qui convient au prédicateur, car l’ivresse est ennemie de la sagesse ; **mais plutôt, la sobriété est mise ici pour la discrétion**, comme dans la parole de saint Paul devant Festus : « Je dis des paroles de vérité et de sobriété » (Super II Tim., ch. 4, leçon 1)."
+      ],
+      "citation": {
+       "texte": "« La fable est un assemblage de choses étonnantes où manque la vérité. »",
+       "ref": "Super II Epistolam ad Timotheum, cap. 4, lect. 1",
+       "url": "https://www.corpusthomisticum.org/ct2.html#87911"
+      }
+     },
+     {
+      "titre": "L’Évangile : que votre lumière brille",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Le Seigneur veut qu’on voie nos bonnes œuvres ; il dira pourtant : « Gardez-vous de pratiquer votre justice devant les hommes. » Saint Thomas lève la difficulté en traitant de la gloire. **Que quelqu’un connaisse et approuve son propre bien n’est pas un péché** ; et **ce n’est pas non plus un péché de vouloir que ses biens soient approuvés par d’autres**, car il est dit : « Que votre lumière brille devant les hommes. » Le désir de la gloire ne devient vicieux que s’il est vain : quand on cherche la gloire de ce qui n’existe pas ou de ce qui passe, ou auprès d’hommes dont le jugement n’est pas sûr, ou sans la rapporter à sa vraie fin (II-II, q. 132, a. 1). Il ajoute que Dieu ne cherche pas sa gloire pour lui-même, mais pour nous, et qu’**ainsi l’homme peut louablement désirer sa gloire pour l’utilité des autres**, selon la parole : « Qu’ils voient vos bonnes œuvres, et qu’ils glorifient votre Père » (ibid., ad 1)."
+      ]
+     },
+     {
+      "titre": "Ce que l’Épître et l’Évangile disent ensemble : la doctrine écrite au cœur",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "L’Épître est une lettre où l’Apôtre transmet par écrit à son disciple la charge de prêcher ; l’Évangile rapporte la parole du Christ, qui n’a rien écrit. Saint Thomas montre qu’il convenait que le Christ n’écrive pas sa doctrine. D’abord à cause de sa dignité : **au maître le plus excellent convenait la manière d’enseigner la plus excellente, qui est d’imprimer la doctrine dans le cœur des auditeurs** ; car les écrits eux-mêmes ont pour fin cette impression dans les cœurs. Ensuite parce que sa doctrine dépasse ce que les lettres peuvent contenir. Enfin **pour que la doctrine parvienne à tous dans un certain ordre : il a enseigné lui-même ses disciples, qui ont ensuite enseigné les autres de vive voix et par écrit** (III, q. 42, a. 4). Les docteurs de l’Église prolongent cet ordre : ils sont la lumière posée sur le chandelier, qui éclaire toute la maison."
+      ]
+     },
+     {
+      "titre": "À la lumière de la fête : la douceur qui rend maître de soi",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La collecte demande que nous soyons « pénétrés de la douceur » de l’amour de Dieu, et le bréviaire loue la douceur des Constitutions que saint François de Sales donna à la Visitation. Saint Thomas ne fait pas de la mansuétude la plus grande des vertus, car elle éloigne du mal plus qu’elle ne fait atteindre le bien ; mais il lui reconnaît une excellence propre : **la colère, que modère la mansuétude, empêche plus que tout l’âme de juger librement de la vérité ; c’est pourquoi la mansuétude rend l’homme plus que toute autre maître de lui-même** (II-II, q. 157, a. 4). Et elle prépare à connaître Dieu, ajoute-t-il, parce qu’**il appartient à la mansuétude de ne pas contredire les paroles de la vérité**, ce que beaucoup font sous le coup de la colère (ibid., ad 1). Ainsi s’explique que la douceur de l’évêque de Genève ait ramené tant d’âmes à la foi catholique."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "La fable plaît parce qu’elle étonne ; la saine doctrine n’a aucun mélange de fausseté.",
+    "Laisser voir ses bonnes œuvres n’est pas vanité quand on cherche la gloire du Père et le bien des autres.",
+    "La mansuétude rend l’homme maître de lui-même et l’ouvre à la vérité."
+   ],
+   "resolution": "Aujourd’hui, devant une contradiction ou une parole blessante, me taire le temps que la colère tombe, puis répondre avec douceur.",
+   "sources": [
+    {
+     "label": "Saint Thomas d’Aquin, Super II Epistolam ad Timotheum, cap. 4, lect. 1",
+     "detail": "Commentaire direct de l’Épître (II Timothée 4, 3-5) ; texte latin, Corpus Thomisticum ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/ct2.html#87911"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 132, a. 1",
+     "detail": "Le désir de la gloire est-il un péché ? (corps de l’article et réponse à la première objection, qui citent Matthieu 5, 16) ; texte latin, Corpus Thomisticum (II-II, q. 123-140) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3123.html#44376"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, III, q. 42, a. 4",
+     "detail": "Le Christ devait-il mettre sa doctrine par écrit ? Texte latin, Corpus Thomisticum (III, q. 40-45) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth4040.html#48729"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, II-II, q. 157, a. 4",
+     "detail": "La clémence et la mansuétude sont-elles les plus grandes des vertus ? (corps de l’article et réponse à la première objection) ; texte latin, Corpus Thomisticum (II-II, q. 155-169) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth3155.html#45346"
+    },
+    {
+     "label": "Missel romain de 1962, saint François de Sales, évêque, confesseur et docteur (29 janvier)",
+     "detail": "IIIe classe, blanc ; collecte propre « Deus, qui ad animarum salutem », le reste au commun des docteurs (messe « In medio », C4a), avec Gloria, d’après les données libres du projet Divinum Officium (texte latin) ; rang vérifié sur le calendrier de 1962.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Latin/Sancti/01-29.txt"
+    },
+    {
+     "label": "Missel romain de 1962, commun des docteurs, messe « In medio »",
+     "detail": "Épître et évangile, texte latin d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Latin/Commune/C4a.txt"
+    },
+    {
+     "label": "Missel romain, saint François de Sales (texte français)",
+     "detail": "Traduction française de la collecte, d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/missa/Francais/Sancti/01-29.txt"
+    },
+    {
+     "label": "Bréviaire romain, leçons du 29 janvier",
+     "detail": "Vie de saint François de Sales (4e à 6e leçons, et leçon unique abrégée), texte français d’après les données libres du projet Divinum Officium.",
+     "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/master/web/www/horas/Francais/Sancti/01-29.txt"
+    },
+    {
+     "label": "Bible Crampon 1923, II Timothée 4, 1-8",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/2_Timoth%C3%A9e"
+    },
+    {
+     "label": "Bible Crampon 1923, Matthieu 5, 13-19",
+     "detail": "Texte relevé sur l’édition de Wikisource ; incipit liturgique traduit du missel.",
+     "url": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Matthieu"
+    }
+   ],
+   "fete": {
+    "titre": "Le saint du jour",
+    "texte": "François naquit, rapporte le bréviaire, au château de Sales, en Savoie, de parents pieux et nobles. Il étudia la philosophie et la théologie à Paris, puis reçut à Padoue le doctorat en l’un et l’autre droit ; il renouvela à Lorette le vœu de virginité qu’il avait fait à Paris. Ayant refusé une haute charge au Sénat de Savoie, il devint prêtre et prévôt de l’Église de Genève, et l’évêque Granier l’envoya prêcher dans le Chablais pour arracher ses habitants au calvinisme : il entreprit cette mission d’un cœur joyeux, échappa à bien des embûches, et ramena, dit-on, soixante-douze mille hérétiques à la foi catholique. Évêque de Genève à la mort de Granier, il se distingua par son zèle pour la discipline, son amour de la paix et sa miséricorde envers les pauvres ; il fonda l’Ordre de la Visitation de la Bienheureuse Vierge Marie, dont les Constitutions sont pleines de sagesse, de discrétion et de douceur, et il écrivit des ouvrages qui tracent un chemin sûr et facile vers la perfection chrétienne. Il mourut à Lyon le 28 décembre 1622, à cinquante-cinq ans ; Pie IX l’a déclaré docteur de l’Église. La collecte rappelle qu’il « se fit tout à tous » pour le salut des âmes."
+   }
+  },
+  "meditation": {
+   "titre": "Nécessité de se tenir sur ses gardes",
+   "texte": [
+    "*C’est pourquoi, que celui donc qui croit être ferme prenne garde à ne pas tomber.* (I Cor., X, 12).",
+    "**I**",
+    "Par l’exemple des Juifs, dont le châtiment fut de périr au désert, nous sommes avertis de prendre garde à ne pas tomber. Cette parole de l’Ecriture implique quatre avertissements pour le Sage, à savoir : La multitude de ceux qui tombent : *c’est pourquoi…* l’insécurité de ceux qui sont debout : *que celui qui croit être ferme…* la nécessité de se tenir en garde : *qu’il prenne garde…* la facilité de la chute : *à ne pas tomber…*",
+    "Saint Paul dit donc : *C’est pourquoi,* comme s’il disait : Les Juifs, si comblés cependant des bienfaits de Dieu, ont péri malgré cela, à cause de leurs péchés. *C’est pourquoi,* à cause de ce souvenir, *que celui qui croit,* qui conjecture, *être ferme,* être établi dans la grâce et la charité, *prenne garde, et soit très attentif à ne pas tomber,* soit en péchant, soit en faisant pécher les autres. *Comment es-tu tombé du ciel, Lucifer?* (Is., XIV, 12.) *Mille tomberont à vos côtés et dix mille à votre droite.* (Ps., 90, 7.) *Ayez donc soin de vous conduire avec une grande circonspection.* (Eph., V, 15.)",
+    "**II**",
+    "Il faut remarquer que bien des causes nous poussent à tomber :",
+    "*a*) La faiblesse. C’est ainsi que tombent facilement, les enfants, les infirmes, les vieillards. *Dans leur faiblesse, ils tomberont,* dit Isaïe (XL, 33). Et les chutes morales arrivent par tiédeur, et par inconstance dans les bonnes œuvres.",
+    "*b*) Le poids des péchés. De même que les ânes succombent sous les trop lourdes charges. *Ceux qui commettent l’iniquité sont tombés. Ils ont été poussés et ils n’ont pu se tenir debout.* (Ps., 36, 13.) Et cela arrive par les négligences à se repentir.",
+    "*c*) La multitude des séductions. Comme il arrive pour un arbre, par l’effort de plusieurs; ou pour une maison… C’est comme un assaut de forces nombreuses.",
+    "*d*) Les chemins glissants. Comme il arrive au voyageur qui tombe dans la boue. *Prenez bien garde de ne point faire de fautes par la langue, de peur que vous ne tombiez.* (Ez., XXVIII, 30.)",
+    "*e*) La variété des pièges. Comme l’oiseau qui se prend dans les filets. *Le juste tombe sept fois par jour.* (Prov., XXIV, 16.) Et cela arrive par la corruption des créatures.",
+    "*f*) L’ignorance de ses devoirs. Comme les aveugles qui tombent facilement. *Si un aveugle conduit un autre aveugle, ils tomberont dans la fosse.* (Matth., XV.) C’est ce qui arrive quand on néglige d’apprendre le nécessaire.",
+    "*g*) L’exemple de ceux qui tombent. Comme les Anges, à l’exemple de Lucifer. *Le juste qui tombe devant le méchant est une fontaine troublée avec le pied, et une source qu’on a corrompue.* (Prov., XXV, 26.) Cela arrive par l’imitation des mauvais.",
+    "*h*) La pesanteur de la chair. *Le corps corrompu alourdit l’âme; c’est comme une pierre au cou d’un nageur. Une montagne se détruit en tombant* dit Job. (XIV, 18.)",
+    "Et ceci arrive par une chair trop bien nourrie.",
+    "*(Sur la 1re Epître aux Corinthiens, c. X.)*"
+   ],
+   "reserve": "Cette méditation ne repose pas sur une œuvre de saint Thomas : le commentaire « Sur la 1re Épître aux Corinthiens » que La Moelle cite pour le chapitre X appartient à la partie (du chapitre 7, verset 10, au chapitre 10) que le Corpus Thomisticum attribue à Pierre de Tarentaise (Petrus de Tarantasia, le futur pape Innocent V), commentaire peut-être abrégé par Nicolas de Gorran, et que les éditions anciennes avaient inséré dans le commentaire de saint Thomas pour combler une lacune. Le texte de La Moelle est donné tel quel ; le commentaire d’Ad Fontes, lui, ne s’appuie que sur des œuvres authentiques.",
+   "commentaire": {
+    "sections": [
+     {
+      "titre": "Celui qui croit être ferme",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation glose : « celui qui croit, qui conjecture, être ferme ». Saint Thomas explique pourquoi l’on ne peut que conjecturer. Sauf révélation particulière, **nul ne peut savoir avec certitude qu’il a la grâce**, car la certitude suppose qu’on puisse juger d’une chose par son principe ; or le principe de la grâce est Dieu même, **qui, à cause de son excellence, nous est inconnu**. On peut seulement le connaître par conjecture, à certains signes : **si l’on se sent prendre plaisir en Dieu et mépriser les choses du monde, et si l’on n’a conscience d’aucun péché mortel**. Mais cette connaissance demeure imparfaite, et il cite l’Apôtre : « Ma conscience ne me reproche rien, mais je ne suis pas justifié pour cela » (I-II, q. 112, a. 5). D’où la vigilance : on se tient debout sans le savoir avec certitude."
+      ],
+      "citation": {
+       "texte": "« Le principe de la grâce, et son objet, est Dieu même, qui, à cause de son excellence, nous est inconnu. »",
+       "ref": "Somme théologique, I-II, q. 112, a. 5",
+       "url": "https://www.corpusthomisticum.org/sth2109.html#38563"
+      }
+     },
+     {
+      "titre": "Même en état de grâce, demander d’être gardé",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "Pourquoi celui qui est debout peut-il encore tomber ? Saint Thomas répond que l’homme en état de grâce n’a pas besoin d’une autre grâce habituelle, mais qu’**il a besoin d’être mû par Dieu pour bien agir**. Car la nature, guérie par la grâce quant à l’esprit, **garde une corruption et une infection quant à la chair**, par laquelle elle sert la loi du péché ; et il demeure dans l’intelligence **une certaine obscurité d’ignorance** : nous ne savons pas ce qu’il faut demander, et nous ne nous connaissons pas parfaitement nous-mêmes. **Il nous est donc nécessaire d’être dirigés et protégés par Dieu, qui sait tout et peut tout** ; c’est pourquoi les enfants de Dieu disent encore : « Ne nous laissez pas succomber à la tentation » (I-II, q. 109, a. 9). La pesanteur de la chair et l’ignorance des devoirs, que nomme la méditation, sont précisément ces deux blessures."
+      ]
+     },
+     {
+      "titre": "Toutes les chutes ne viennent pas du démon",
+      "source": "Saint Thomas d’Aquin",
+      "paragraphes": [
+       "La méditation énumère des causes de chute fort diverses : faiblesse, poids des péchés, séductions, chair trop nourrie. Saint Thomas avertit de ne pas tout imputer au tentateur. Le démon est cause indirecte de tous nos péchés, parce qu’il a poussé le premier homme, d’où est venue une pente vers tous les péchés ; mais **il n’est pas la cause directe de tout péché : beaucoup se commettent par le libre arbitre et la corruption de la chair**. Il cite Origène : **même si le démon n’existait pas, les hommes auraient l’appétit de la nourriture et des plaisirs de la chair**, où naît beaucoup de désordre si la raison ne le refrène ; et refréner cet appétit relève du libre arbitre (I, q. 114, a. 3). La vigilance porte donc d’abord sur nous-mêmes."
+      ]
+     }
+    ]
+   },
+   "essentiel": [
+    "Nul ne sait avec certitude qu’il est en grâce ; il n’en a que des signes, ce qui appelle la vigilance.",
+    "La chair blessée et l’ignorance demeurent : même le juste doit demander d’être gardé.",
+    "Beaucoup de chutes ne viennent pas du démon mais de nous-mêmes : c’est d’abord soi qu’il faut garder."
+   ],
+   "resolution": "Repérer la cause de ma chute la plus fréquente parmi celles de la méditation, et prendre aujourd’hui une précaution précise pour l’éviter, en demandant à Dieu de me garder.",
+   "sources": [
+    {
+     "label": "La Moelle de saint Thomas d’Aquin, R. P. Mézard, O.P., tome I, p. 188-190",
+     "detail": "Traduction « par un religieux du même Ordre », P. Lethielleux, 1930 ; exemplaire numérisé par la Bibliothèque Saint Libère. Texte transcrit sur les images du scan, l’OCR d’archive.org étant très fautif ; ponctuation de l’édition conservée, à l’exception d’un point manquant après « péchés », rétabli, et de la lettre « c) » imprimée par erreur au lieu de « e) » pour la cinquième cause, corrigée. Méditation du vendredi de la Septuagésime, prise selon l’Avis placé en tête du tome I. Références bibliques inexactes dans l’édition : « Isaïe (XL, 33) » est Isaïe 40, 30 ; « Ps., 36, 13 » est le psaume 35, 13 de la Vulgate ; « Ez., XXVIII, 30 » est l’Ecclésiastique (Siracide) 28, 30, comme le porte le latin ; la citation de Matthieu est 15, 14.",
+     "url": "https://archive.org/details/la-moelle-de-saint-thomas-d-aquin-tome-1-000000942"
+    },
+    {
+     "label": "Pierre de Tarentaise, Super I Epistolam ad Corinthios, cap. 10, lect. 3",
+     "detail": "Référence imprimée par La Moelle (Sur la 1re Épître aux Corinthiens, c. X), à corriger quant à l’auteur : ce passage appartient à la partie du commentaire (I Corinthiens 7, 10 à 10, 33) que le Corpus Thomisticum attribue à Pierre de Tarentaise ; commentaire de I Corinthiens 10, 12, traduit fidèlement. Texte latin, Corpus Thomisticum.",
+     "url": "https://www.corpusthomisticum.org/x1c.html#90340"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 112, a. 5",
+     "detail": "L’homme peut-il savoir qu’il a la grâce ? Texte latin, Corpus Thomisticum (I-II, q. 109-114) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2109.html#38563"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I-II, q. 109, a. 9",
+     "detail": "L’homme déjà en état de grâce a-t-il besoin du secours de la grâce pour faire le bien et éviter le péché ? Texte latin, Corpus Thomisticum (I-II, q. 109-114) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth2109.html#38432"
+    },
+    {
+     "label": "Saint Thomas d’Aquin, Somme théologique, I, q. 114, a. 3",
+     "detail": "Tous les péchés viennent-ils de la tentation du démon ? Texte latin, Corpus Thomisticum (I, q. 103-119) ; traduction d’Ad Fontes.",
+     "url": "https://www.corpusthomisticum.org/sth1103.html#33214"
+    }
+   ]
+  }
  }
 }
